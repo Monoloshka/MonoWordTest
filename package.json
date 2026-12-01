@@ -63,12 +63,14 @@
       "synopsis": "Translation guessing game",
       "maintainer": "Monoloshka (Dmitriy Yakovenko)",
       "desktop": {
-        "Comment[ru]": "Игра на угадывание перевода слов",
-        "Comment[uk]": "Гра на вгадування перекладу слів",
-        "Comment[kk]": "Сөздердің аудармасын табу ойыны",
-        "Comment[de]": "Spiel zum Erraten von Wortübersetzungen",
-        "Comment[fr]": "Jeu pour deviner la traduction des mots",
-        "Comment[es]": "Juego para adivinar la traducción de palabras"
+        "entry": {
+          "Comment[ru]": "Игра на угадывание перевода слов",
+          "Comment[uk]": "Гра на вгадування перекладу слів",
+          "Comment[kk]": "Сөздердің аудармасын табу ойыны",
+          "Comment[de]": "Spiel zum Erraten von Wortübersetzungen",
+          "Comment[fr]": "Jeu pour deviner la traduction des mots",
+          "Comment[es]": "Juego para adivinar la traducción de palabras"
+        }
       },
       "executableName": "monowordtest"
     },
