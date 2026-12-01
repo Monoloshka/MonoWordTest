@@ -15,7 +15,7 @@ jobs:
     runs-on: ubuntu-24.04
     steps:
       - uses: actions/checkout@v7
-      - run: sudo apt-get update -qq && sudo apt-get install -y -qq debhelper python3-pil lintian nodejs curl
+      - run: sudo apt-get update -qq && sudo apt-get install -y -qq build-essential debhelper python3-pil lintian nodejs curl
       - run: dpkg-buildpackage -b -us -uc
       - run: lintian --fail-on error ../monowordtest_*.deb
       - run: sudo apt-get install -y ../monowordtest_*.deb

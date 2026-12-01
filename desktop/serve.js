@@ -76,7 +76,7 @@ async function loadVisitorData(o, log) {
   const list = result.files.map((f, i) => ({ name: f.name, rel: f.rel, v: fileEntries[i].etag.replace(/"/g, '') }));
   const cfg = { noimage: o.noimage, nosound: o.nosound, nokeyboard: o.nokeyboard, nomouse: o.nomouse, font: cleanFontName(o.font),
     lang: lang.code, langText: lang.text, initialOpen: list.length > 0, served: true };
-  const json = v => JSON.stringify(v).replace(/ /g, '\\u2028').replace(/ /g, '\\u2029');
+  const json = v => JSON.stringify(v).replace(/\u2028/g, '\\u2028').replace(/\u2029/g, '\\u2029');
   const native = localeDir();
   // plain ES5 like the page itself; getFiles() returns a minimal "then"-able so even browsers without Promise work
   const script =
