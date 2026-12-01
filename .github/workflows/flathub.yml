@@ -23,8 +23,9 @@ jobs:
       - name: Lint the manifest
         run: flatpak run --command=flatpak-builder-lint org.flatpak.Builder manifest packaging/flatpak/io.github.Monoloshka.MonoWordTest.yml
       - name: Build
+        # no --sandbox here: it forbids the local "type: dir" source; the Flathub submission uses the git source
         run: |
-          dbus-run-session flatpak run org.flatpak.Builder --user --force-clean --sandbox --install-deps-from=flathub \
+          dbus-run-session flatpak run org.flatpak.Builder --user --force-clean --install-deps-from=flathub \
             --mirror-screenshots-url=https://dl.flathub.org/media/ --repo=flatpak-repo flatpak-build packaging/flatpak/io.github.Monoloshka.MonoWordTest.yml
       - name: Lint the build result (must pass for Flathub)
         run: flatpak run --command=flatpak-builder-lint org.flatpak.Builder repo flatpak-repo
