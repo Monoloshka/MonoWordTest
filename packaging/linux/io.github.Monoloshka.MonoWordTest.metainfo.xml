@@ -1,0 +1,109 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!-- AppStream metadata: shown by Flathub, GNOME Software, KDE Discover, AppImageHub and the Snap Store listing. -->
+<component type="desktop-application">
+  <id>io.github.Monoloshka.MonoWordTest</id>
+  <metadata_license>CC0-1.0</metadata_license>
+  <!-- Code: Unlicense; SheetJS: Apache-2.0; the built-in word list (unknown origin) and the ad banners are not free. -->
+  <project_license>Unlicense AND Apache-2.0 AND LicenseRef-proprietary</project_license>
+
+  <name>MonoWordTest</name>
+  <summary>Guess the translation of words</summary>
+  <summary xml:lang="ru">Угадывайте перевод слов</summary>
+  <summary xml:lang="uk">Вгадуйте переклад слів</summary>
+  <summary xml:lang="kk">Сөздердің аудармасын табыңыз</summary>
+  <summary xml:lang="de">Errate die Übersetzung von Wörtern</summary>
+  <summary xml:lang="fr">Devinez la traduction des mots</summary>
+  <summary xml:lang="es">Adivina la traducción de las palabras</summary>
+
+  <developer id="io.github.monoloshka">
+    <name>Monoloshka (Dmitriy Yakovenko)</name>
+  </developer>
+
+  <description>
+    <p>
+      MonoWordTest is a small vocabulary game: it shows a word and several possible
+      translations, and you pick the right one. A wrong answer turns red, the right one green,
+      and the next word follows automatically or when you press Next.
+    </p>
+    <p>Features:</p>
+    <ul>
+      <li>Built-in Russian ↔ English dictionary</li>
+      <li>Your own dictionaries: text files with “word - translation” lines, CSV and spreadsheets (.xlsx, .xls, .ods)</li>
+      <li>Pictures as questions</li>
+      <li>2 to 10 answer options, either side of a line as the question</li>
+      <li>Optional score of correct and wrong answers</li>
+      <li>Keyboard control, light and dark theme</li>
+      <li>Interface languages can be added from translation files</li>
+    </ul>
+    <p>
+      The start screen shows a small advertisement (built into the app, nothing is downloaded).
+      The game itself never shows ads.
+    </p>
+  </description>
+
+  <launchable type="desktop-id">io.github.Monoloshka.MonoWordTest.desktop</launchable>
+  <provides>
+    <binary>monowordtest</binary>
+  </provides>
+
+  <url type="homepage">https://github.com/Monoloshka/MonoWordTest</url>
+  <url type="bugtracker">https://github.com/Monoloshka/MonoWordTest/issues</url>
+  <url type="vcs-browser">https://github.com/Monoloshka/MonoWordTest</url>
+  <url type="translate">https://github.com/Monoloshka/MonoWordTest/tree/main/languages</url>
+  <url type="donation">https://nowpayments.io/donation/monoloshka</url>
+
+  <categories>
+    <category>Education</category>
+    <category>Languages</category>
+  </categories>
+  <keywords>
+    <keyword>vocabulary</keyword>
+    <keyword>translation</keyword>
+    <keyword>dictionary</keyword>
+    <keyword>quiz</keyword>
+    <keyword>flashcards</keyword>
+    <keyword>English</keyword>
+    <keyword>Russian</keyword>
+  </keywords>
+
+  <branding>
+    <color type="primary" scheme_preference="light">#f4f3ee</color>
+    <color type="primary" scheme_preference="dark">#d97757</color>
+  </branding>
+
+  <screenshots>
+    <screenshot type="default">
+      <caption>A question with one wrong and the right answer</caption>
+      <image>https://raw.githubusercontent.com/Monoloshka/MonoWordTest/main/packaging/linux/screenshots/2-game.png</image>
+    </screenshot>
+    <screenshot>
+      <caption>Start screen with the game options</caption>
+      <image>https://raw.githubusercontent.com/Monoloshka/MonoWordTest/main/packaging/linux/screenshots/1-start.png</image>
+    </screenshot>
+    <screenshot>
+      <caption>Dark theme</caption>
+      <image>https://raw.githubusercontent.com/Monoloshka/MonoWordTest/main/packaging/linux/screenshots/3-dark.png</image>
+    </screenshot>
+  </screenshots>
+
+  <requires>
+    <display_length compare="ge">360</display_length>
+  </requires>
+  <supports>
+    <control>keyboard</control>
+    <control>pointing</control>
+    <control>touch</control>
+  </supports>
+
+  <content_rating type="oars-1.1">
+    <content_attribute id="money-advertising">moderate</content_attribute>
+  </content_rating>
+
+  <releases>
+    <release version="0.0.1" date="2026-12-02">
+      <description>
+        <p>First release.</p>
+      </description>
+    </release>
+  </releases>
+</component>

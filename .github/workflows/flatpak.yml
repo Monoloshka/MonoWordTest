@@ -34,7 +34,7 @@ jobs:
           sudo apt-get install -y -qq flatpak flatpak-builder elfutils
           flatpak remote-add --user --if-not-exists flathub https://flathub.org/repo/flathub.flatpakrepo
           for attempt in 1 2 3 4; do
-            if flatpak install --user -y flathub org.freedesktop.Platform//24.08 org.freedesktop.Sdk//24.08 org.electronjs.Electron2.BaseApp//24.08; then exit 0; fi
+            if flatpak install --user -y flathub org.freedesktop.Platform//25.08 org.freedesktop.Sdk//25.08 org.electronjs.Electron2.BaseApp//25.08; then exit 0; fi
             echo "flatpak install failed (attempt $attempt of 4)"; sleep $((attempt * 20))
           done
           exit 1

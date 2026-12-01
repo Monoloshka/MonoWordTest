@@ -2,7 +2,7 @@
 # Optional convenience launcher for Flatpak users. Grants only directories explicitly named
 # by existing --open / --lang paths and the parent directory of --log (not the whole host filesystem).
 set -euo pipefail
-APP_ID="io.github.monowordtest"
+APP_ID="io.github.Monoloshka.MonoWordTest"
 declare -A access=()
 args=("$@")
 add_path() {

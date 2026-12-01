@@ -31,6 +31,28 @@ jobs:
       - run: sudo apt-get update && sudo apt-get install -y rpm libarchive-tools
       - run: npm install --no-audit --no-fund
       - run: npx electron-builder --linux AppImage deb pacman tar.gz --${{ matrix.arch }} --publish never
+      # AppImageHub / software centres: put the AppStream metadata into the AppImage and name the desktop entry
+      # after the app ID it points to. electron-builder cannot do this itself, so the x64 AppImage is unpacked and
+      # packed again with appimagetool (AppImageHub only tests x86_64; the arm64 AppImage stays as built).
+      - name: AppImage with AppStream metadata (x64)
+        if: matrix.arch == 'x64'
+        run: |
+          set -e
+          ID=io.github.Monoloshka.MonoWordTest
+          IMG=$(ls dist/MonoWordTest-*-linux-x86_64.AppImage dist/MonoWordTest-*-linux-x64.AppImage 2>/dev/null | head -1)
+          [ -n "$IMG" ] || { echo "no x64 AppImage found"; ls dist; exit 1; }
+          sudo apt-get install -y -qq appstream desktop-file-utils
+          curl -fsSL -o appimagetool https://github.com/AppImage/appimagetool/releases/download/continuous/appimagetool-x86_64.AppImage
+          chmod +x appimagetool "$IMG"
+          "$IMG" --appimage-extract >/dev/null
+          DESK=$(ls squashfs-root/*.desktop | head -1)
+          mv "$DESK" "squashfs-root/$ID.desktop"
+          install -Dm644 packaging/linux/$ID.metainfo.xml "squashfs-root/usr/share/metainfo/$ID.appdata.xml"
+          rm -f "$IMG"
+          ARCH=x86_64 ./appimagetool --no-appstream squashfs-root "$IMG"
+          appstreamcli validate --no-net "squashfs-root/usr/share/metainfo/$ID.appdata.xml"
+          desktop-file-validate "squashfs-root/$ID.desktop"
+          rm -rf squashfs-root appimagetool
       - name: rpm (separate step so a failure cannot lose the other formats)
         continue-on-error: true
         run: |

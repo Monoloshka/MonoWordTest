@@ -28,6 +28,9 @@ jobs:
           mkdir out && (cd stage && zip -qr "../out/MonoWordTest-${VER}-web.zip" .)
           zip -qr "out/MonoWordTest-${VER}-languages.zip" languages
           cp MonoWordTest.html "out/MonoWordTest-${VER}.html"
+          # itch.io "HTML" upload: a zip with index.html at its root (the one-file build, so nothing else is needed)
+          mkdir itch && cp MonoWordTest.html itch/index.html
+          (cd itch && zip -q "../out/MonoWordTest-${VER}-itch-html5.zip" index.html)
       - uses: actions/upload-artifact@v7
         with:
           retention-days: 3

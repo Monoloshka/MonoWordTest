@@ -7,4 +7,5 @@ sounds/*.mp3 usr/share/monowordtest/sounds
 vendor/xlsx.full.min.js usr/share/monowordtest/vendor
 languages/*.json usr/share/monowordtest/languages
 debian/launcher/monowordtest usr/games
-packaging/linux/monowordtest.desktop usr/share/applications
+packaging/linux/io.github.Monoloshka.MonoWordTest.desktop usr/share/applications
+packaging/linux/io.github.Monoloshka.MonoWordTest.metainfo.xml usr/share/metainfo

@@ -17,7 +17,8 @@ const wine=underWine();
 app.disableHardwareAcceleration();
 if(wine){app.commandLine.appendSwitch('no-sandbox');app.commandLine.appendSwitch('disable-gpu');}
 if(process.platform==='linux'){
- app.commandLine.appendSwitch('no-sandbox');
+ // In the Flathub build zypak (zypak-wrapper) runs Chromium's sandbox inside the Flatpak sandbox, so it stays on there.
+ if(!process.env.ZYPAK_BIN)app.commandLine.appendSwitch('no-sandbox');
  // The game needs no GPU. Run without the SwiftShader/Vulkan GPU process (it crashes on some systems/VMs/live sessions)
  // and without /dev/shm for shared memory (unusable on some systems).
  app.commandLine.appendSwitch('disable-gpu');

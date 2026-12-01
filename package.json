@@ -19,7 +19,7 @@
     "electron-builder": "^25.1.8"
   },
   "build": {
-    "appId": "io.github.monowordtest",
+    "appId": "io.github.Monoloshka.MonoWordTest",
     "productName": "MonoWordTest",
     "artifactName": "MonoWordTest-${version}-${os}-${arch}.${ext}",
     "directories": {
@@ -72,12 +72,21 @@
       },
       "executableName": "monowordtest"
     },
+    "snap": {
+      "summary": "Guess the translation of words",
+      "grade": "stable",
+      "confinement": "strict",
+      "plugs": [
+        "default",
+        "removable-media"
+      ]
+    },
     "flatpak": {
       "runtime": "org.freedesktop.Platform",
-      "runtimeVersion": "24.08",
+      "runtimeVersion": "25.08",
       "sdk": "org.freedesktop.Sdk",
       "base": "org.electronjs.Electron2.BaseApp",
-      "baseVersion": "24.08",
+      "baseVersion": "25.08",
       "files": [
         [
           "build/locale",

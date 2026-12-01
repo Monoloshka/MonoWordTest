@@ -54,9 +54,9 @@ Examples:
   monowordtest --lang ~/lang/ru.json
 
 Flatpak:
-  flatpak run io.github.monowordtest [OPTIONS]
+  flatpak run io.github.Monoloshka.MonoWordTest [OPTIONS]
   Flatpak can only read files explicitly granted to its sandbox:
-  flatpak run --filesystem=/home/you/vocab:ro io.github.monowordtest --open /home/you/vocab
+  flatpak run --filesystem=/home/you/vocab:ro io.github.Monoloshka.MonoWordTest --open /home/you/vocab
 `;}
 function readLanguage(value){
   if(!value) return {code:null,text:null};

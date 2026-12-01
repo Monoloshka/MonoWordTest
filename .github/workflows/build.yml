@@ -51,6 +51,21 @@ jobs:
           merge-multiple: true
           path: release
       - run: ls -la release
+      - uses: actions/checkout@v7
+        with: { path: src }
+      # AUR (monowordtest-bin): PKGBUILD + .SRCINFO with the real checksums of this release.
+      # Push the two files of aur-monowordtest-bin-<version>.tar.gz to ssh://aur@aur.archlinux.org/monowordtest-bin.git
+      - name: AUR package files
+        continue-on-error: true
+        run: |
+          set -e
+          V="${GITHUB_REF_NAME#v}"
+          X=$(sha256sum "release/MonoWordTest-$V-linux-x64.tar.gz" | cut -d' ' -f1)
+          A=$(sha256sum "release/MonoWordTest-$V-linux-arm64.tar.gz" | cut -d' ' -f1)
+          curl -fsSL -o src.tar.gz "https://github.com/${{ github.repository }}/archive/refs/tags/$GITHUB_REF_NAME.tar.gz"
+          S=$(sha256sum src.tar.gz | cut -d' ' -f1)
+          python3 src/tools/make_aur.py --version "$V" --x64 "$X" --arm64 "$A" --src "$S" --out aur
+          tar czf "release/aur-monowordtest-bin-$V.tar.gz" -C aur PKGBUILD .SRCINFO
       - uses: softprops/action-gh-release@v3
         with:
           files: release/*

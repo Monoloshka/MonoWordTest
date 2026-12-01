@@ -1,0 +1,79 @@
+# Flathub manifest: builds MonoWordTest from source, offline (Flathub builders have no network).
+# Local test build:   see "Flathub" in README.md (or the "Build Flathub manifest" workflow).
+# For the Flathub submission replace the "type: dir" source by the git source shown below it.
+app-id: io.github.Monoloshka.MonoWordTest
+runtime: org.freedesktop.Platform
+runtime-version: '25.08'
+sdk: org.freedesktop.Sdk
+base: org.electronjs.Electron2.BaseApp
+base-version: '25.08'
+command: monowordtest
+separate-locales: false
+finish-args:
+  - --share=ipc
+  - --socket=wayland
+  - --socket=fallback-x11
+  - --env=ELECTRON_OZONE_PLATFORM_HINT=auto
+  # sound effects
+  - --socket=pulseaudio
+  # only for "--open https://..." (dictionaries given by URL on the command line); the game itself never goes online
+  - --share=network
+  # Files are opened through the file chooser portal, so no --filesystem access is requested.
+
+modules:
+  - name: monowordtest
+    buildsystem: simple
+    build-commands:
+      # Embedded data and gettext catalogues, regenerated from their sources (pure Python, no Pillow needed;
+      # about.js needs Pillow for the icon and is used as committed).
+      - python3 tools/build_ads.py
+      - python3 tools/build_sounds.py
+      - python3 tools/build_dictionary.py
+      - python3 tools/make_po.py
+
+      # Electron runtime (upstream release zip) -> /app/main, renamed so it starts the bundled app.
+      - cp -a electron /app/main
+      - mv /app/main/electron /app/main/monowordtest
+      - rm -f /app/main/chrome-sandbox /app/main/resources/default_app.asar
+
+      # The application
+      - install -d /app/main/resources/app/desktop /app/main/resources/app/sounds /app/main/resources/app/vendor /app/main/resources/app/build
+      - install -m 644 index.html ads.js about.js sounds.js dictionary.js package.json /app/main/resources/app/
+      - install -m 644 desktop/*.js /app/main/resources/app/desktop/
+      - install -m 644 sounds/*.mp3 /app/main/resources/app/sounds/
+      - install -m 644 vendor/xlsx.full.min.js /app/main/resources/app/vendor/
+      - install -m 644 build/icon.png /app/main/resources/app/build/
+      - cp -r build/locale /app/share/locale
+
+      # Launcher, desktop entry, icons, AppStream metadata
+      - install -Dm755 monowordtest.sh /app/bin/monowordtest
+      - install -Dm644 packaging/linux/${FLATPAK_ID}.desktop /app/share/applications/${FLATPAK_ID}.desktop
+      - install -Dm644 packaging/linux/${FLATPAK_ID}.metainfo.xml /app/share/metainfo/${FLATPAK_ID}.metainfo.xml
+      - for s in 16 24 32 48 64 128 256 512; do install -Dm644 build/icons/${s}x${s}.png /app/share/icons/hicolor/${s}x${s}/apps/${FLATPAK_ID}.png; done
+    sources:
+      - type: dir
+        path: ../..
+        skip: [.git, .flatpak-builder, flatpak-build, flatpak-repo, node_modules, dist]
+      # Flathub submission instead of the "dir" source above:
+      # - type: git
+      #   url: https://github.com/Monoloshka/MonoWordTest.git
+      #   tag: v0.0.1
+      #   commit: <full commit hash of the tag>
+
+      - type: archive
+        only-arches: [x86_64]
+        url: https://github.com/electron/electron/releases/download/v33.4.11/electron-v33.4.11-linux-x64.zip
+        sha256: 212d431c7c916292311c797cd91f84467c5abd6e6983cf24b162efff64cee8a9
+        dest: electron
+        strip-components: 0
+      - type: archive
+        only-arches: [aarch64]
+        url: https://github.com/electron/electron/releases/download/v33.4.11/electron-v33.4.11-linux-arm64.zip
+        sha256: e865132767e0930f5fef8ee146b9dd83c7f8fb95ed533c4de99e7057d5de5b61
+        dest: electron
+        strip-components: 0
+
+      - type: script
+        dest-filename: monowordtest.sh
+        commands:
+          - exec zypak-wrapper /app/main/monowordtest "$@"

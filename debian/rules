@@ -16,7 +16,7 @@ override_dh_auto_build:
 override_dh_auto_install:
 	set -e; for s in 16 24 32 48 64 128 256 512; do \
 	  install -D -m 644 build/icons/$${s}x$${s}.png \
-	    debian/monowordtest/usr/share/icons/hicolor/$${s}x$${s}/apps/monowordtest.png; \
+	    debian/monowordtest/usr/share/icons/hicolor/$${s}x$${s}/apps/io.github.Monoloshka.MonoWordTest.png; \
 	done
 
 override_dh_auto_test:

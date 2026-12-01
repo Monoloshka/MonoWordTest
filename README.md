@@ -112,7 +112,7 @@ Android caches launcher icons.
 ## Languages in Flatpak (gettext)
 
 Inside a Flatpak the app also gets its languages from the standard gettext location (in addition to files the user imports):
-`/app/share/locale/<lang>/LC_MESSAGES/monowordtest.mo` (on the host e.g. `/var/lib/flatpak/app/io.github.monowordtest/x86_64/master/<hash>/files/share/locale/ru/LC_MESSAGES/`).
+`/app/share/locale/<lang>/LC_MESSAGES/monowordtest.mo` (on the host e.g. `/var/lib/flatpak/app/io.github.Monoloshka.MonoWordTest/x86_64/master/<hash>/files/share/locale/ru/LC_MESSAGES/`).
 The English source text is the `msgid`; the language's own name and flag are stored as `X-MWT-Name` / `X-MWT-Flag` header lines.
 
 `python3 tools/make_po.py` (Python only, no gettext tools needed) converts `languages/*.json` into `po/*.po` + `po/monowordtest.pot`
@@ -124,7 +124,7 @@ the app simply has English plus the imported language files; a missing string fa
 ## Linux / desktop command line
 
 The native Electron Linux packages (AppImage, deb, rpm, pacman and tarball) use the `monowordtest` executable name.
-For Flatpak, use `flatpak run io.github.monowordtest` or the helper script below. Options can be combined:
+For Flatpak, use `flatpak run io.github.Monoloshka.MonoWordTest` or the helper script below. Options can be combined:
 
 ```sh
 monowordtest --help
@@ -146,10 +146,10 @@ Flatpak is sandboxed: files outside the app's granted directories are not visibl
 For example:
 
 ```sh
-packaging/linux/monowordtest-flatpak --open ~/vocab --log ~/.var/app/io.github.monowordtest/monowordtest.log
+packaging/linux/monowordtest-flatpak --open ~/vocab --log ~/.var/app/io.github.Monoloshka.MonoWordTest/monowordtest.log
 ```
 
-Or grant access explicitly with `flatpak run --filesystem=/home/you/vocab:ro io.github.monowordtest --open /home/you/vocab`.
+Or grant access explicitly with `flatpak run --filesystem=/home/you/vocab:ro io.github.Monoloshka.MonoWordTest --open /home/you/vocab`.
 The application cannot bypass Flatpak's file permissions.
 
 ## Keyboard, zoom, reload, copy
@@ -217,7 +217,7 @@ Commit the generated `ads.js` (run `python3 tools/build_ads.py` after changing a
 | `luci-app-monowordtest_*_all.ipk`, `luci-app-monowordtest-*.apk` | OpenWrt (every CPU architecture) | See "OpenWrt" below |
 | `...-web.zip` | Any browser, incl. ReactOS and Win 9x/2000 with an old browser | Plain files |
 
-Not built by CI: AUR (`packaging/aur/PKGBUILD` template), Nix (`packaging/nix/default.nix` template), `.tazpkg`.
+Not built by CI: Nix (`packaging/nix/default.nix` template), `.tazpkg`.
 Windows 95/98/Me/2000 have no modern runtime: use the web zip in an old browser, or a native port.
 Wine/Proton: the exe detects Wine and turns off GPU acceleration and the Chromium sandbox automatically.
 None of these CI builds have been run yet; expect to fix small things on the first run (experimental jobs are allowed to fail without stopping the rest).
@@ -226,7 +226,7 @@ None of these CI builds have been run yet; expect to fix small things on the fir
 
 Besides the Electron `.deb` built by CI, `debian/` builds a native Debian/Ubuntu/Mint package the Debian way
 (`debhelper`, `dpkg-buildpackage`). It installs the web version to `/usr/share/monowordtest` and a `monowordtest`
-command (and menu entry) that opens it in the default browser via `xdg-open`, so it does not need Electron.
+command (and menu entry, icons and AppStream data under the app ID) that opens it in the default browser via `xdg-open`, so it does not need Electron.
 The embedded data files (`dictionary.js`, `ads.js`, `about.js`, `sounds.js`) are regenerated from their sources during the build.
 
 ```sh
@@ -240,6 +240,31 @@ sudo apt install ../monowordtest_0.0.1-1_all.deb
 It is **not** suitable for Debian main as it is: the ads (third-party banners, referral links), the Claude/ChatGPT logos,
 the minified SheetJS and the word list of unknown origin are not DFSG-free (see `debian/copyright`).
 The Electron command-line options (`--open`, `--lang`, `--log` ...) are not available in this package.
+
+## Stores and repositories
+
+Everything that a store reads about the app comes from two files in `packaging/linux/`:
+`io.github.Monoloshka.MonoWordTest.metainfo.xml` (AppStream: description, screenshots, release notes, age rating) and
+`io.github.Monoloshka.MonoWordTest.desktop`. The app ID is `io.github.Monoloshka.MonoWordTest` on every Linux store
+(Flathub demands `io.github.<owner>.<repo>`); Android and iOS keep `io.github.monowordtest`.
+Screenshots: `packaging/linux/screenshots/` (1280x720). On a new release add a `<release>` line to the metainfo file.
+Check it with `appstreamcli validate --no-net packaging/linux/io.github.Monoloshka.MonoWordTest.metainfo.xml`.
+
+The metainfo declares the start-screen ads (OARS `money-advertising: moderate`) and the licence honestly as
+`Unlicense AND Apache-2.0 AND LicenseRef-proprietary` (the built-in word list of unknown origin and the ad banners are not free),
+so stores show the app as partly proprietary.
+
+| Store | What is prepared | What you do |
+|-------|------------------|-------------|
+| **Flathub** | `packaging/flatpak/io.github.Monoloshka.MonoWordTest.yml`: builds from source offline (Electron 33.4.11 release zip with checksum, runtime 25.08, zypak sandbox, file chooser portal, no filesystem access); workflow `flathub.yml` builds it and runs `flatpak-builder-lint` | Tag a release, replace the `type: dir` source by the git source (tag + commit) shown in the manifest, then open a pull request against `flathub/flathub` (branch `new-pr`) as described on docs.flathub.org/docs/for-app-authors/submission |
+| **KDE Discover** / GNOME Software | they read the same AppStream data: from Flathub, from the Snap Store, and from the Debian package (`debian/` installs it to `/usr/share/metainfo`) | nothing extra |
+| **Snap Store** | `package.json` -> `build.snap`: strict confinement, stable grade, summary, plugs `default` + `removable-media`; built by `linux-snap.yml` | `snapcraft register monowordtest` once, then `snapcraft upload --release=stable MonoWordTest-<v>-linux-*.snap`; fill in the store listing (description, screenshots, licence) from the metainfo file |
+| **AppImageHub** | `linux.yml` puts the metainfo into the x64 AppImage and names its desktop entry after the app ID; `packaging/appimagehub/MonoWordTest` is the submission file | After the first GitHub Release with the AppImage: fork `AppImage/appimage.github.io`, copy `packaging/appimagehub/MonoWordTest` to `data/MonoWordTest`, open a pull request; their CI then tests the AppImage |
+| **AUR** (`monowordtest-bin`) | `tools/make_aur.py` writes `PKGBUILD` and `.SRCINFO` with the real checksums; on a tag the release job attaches them as `aur-monowordtest-bin-<v>.tar.gz` | Once: create an AUR account with an SSH key. Each release: `git clone ssh://aur@aur.archlinux.org/monowordtest-bin.git`, unpack the two files into it, `git commit` and `git push` |
+| **Launchpad PPA** | `tools/make_ppa.sh` makes signed source packages of `debian/` for jammy, noble (also Linux Mint 22) and resolute | Once: Launchpad account, GPG key uploaded there, a PPA named `monowordtest`. Each release: `sh tools/make_ppa.sh`, then `dput ppa:<you>/monowordtest ../ppa-build/<file>_source.changes` for each release. Note that Launchpad's terms ask for open-source software in PPAs |
+| **itch.io** | `web.yml` builds `MonoWordTest-<v>-itch-html5.zip` (index.html at its root, plays in the browser on itch.io); `tools/itch_push.sh` uploads it and the desktop builds with butler | Create the project page (Kind: HTML, viewport 960x680, "Mobile friendly", fullscreen button), `butler login`, then `sh tools/itch_push.sh <you>/monowordtest <folder with the release files>` |
+
+Store account names, passwords, signing keys and API keys are never stored in this repository.
 
 ## OpenWrt (LuCI: Services > MonoWordTest)
 
@@ -343,9 +368,10 @@ can be run again alone:
 | `windows-10-11.yml`, `windows-7-8.yml`, `windows-msi.yml`, `windows-xp-vista.yml` | Windows packages |
 | `macos.yml` | `.app` zip, `.dmg`, `.pkg` |
 | `linux.yml`, `linux-snap.yml`, `flatpak.yml` | Linux packages |
+| `flathub.yml` | the Flathub manifest, built and linted the way Flathub does it (manual only) |
 | `openwrt.yml` | `.ipk` and `.apk` |
 | `android.yml`, `ios.yml` | Android `.apk`, unsigned iOS `.ipa` |
-| `build.yml` ("Build packages") | all of the above except Flatpak and iOS at once; a tag `v*` also attaches everything to a GitHub Release |
+| `build.yml` ("Build packages") | all of the above except Flatpak, Flathub and iOS at once; a tag `v*` also attaches everything (plus the AUR files) to a GitHub Release |
 
 `.github/actions/generate` is the shared first step: it regenerates `dictionary.js`, `ads.js`, `about.js`, `sounds.js`, `MonoWordTest.html` and the gettext files.
 

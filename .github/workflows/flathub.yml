@@ -1,0 +1,35 @@
+name: Build Flathub manifest
+
+# Builds packaging/flatpak/io.github.Monoloshka.MonoWordTest.yml exactly as Flathub would (offline, from source)
+# and runs Flathub's linter on the manifest and on the result. Manual: Actions tab -> "Build Flathub manifest" -> Run workflow.
+on:
+  workflow_dispatch:
+
+permissions:
+  contents: read
+
+jobs:
+  flathub:
+    name: Flathub build + lint (x86_64)
+    runs-on: ubuntu-24.04
+    steps:
+      - uses: actions/checkout@v7
+      - name: Install flatpak and org.flatpak.Builder (flatpak-builder + flatpak-builder-lint)
+        run: |
+          set -e
+          sudo apt-get update -qq && sudo apt-get install -y -qq flatpak
+          flatpak remote-add --user --if-not-exists flathub https://flathub.org/repo/flathub.flatpakrepo
+          flatpak install --user -y --noninteractive flathub org.flatpak.Builder
+      - name: Lint the manifest
+        # the local "type: dir" source is expected here and is replaced by a git source for the submission
+        run: flatpak run --command=flatpak-builder-lint org.flatpak.Builder manifest packaging/flatpak/io.github.Monoloshka.MonoWordTest.yml || true
+      - name: Build
+        run: |
+          flatpak run org.flatpak.Builder --user --force-clean --sandbox --install-deps-from=flathub \
+            --mirror-screenshots-url=https://dl.flathub.org/media/ --repo=flatpak-repo flatpak-build packaging/flatpak/io.github.Monoloshka.MonoWordTest.yml
+      - name: Lint the build result (must pass for Flathub)
+        run: flatpak run --command=flatpak-builder-lint org.flatpak.Builder repo flatpak-repo
+      - name: Bundle
+        run: flatpak build-bundle flatpak-repo MonoWordTest-flathub.flatpak io.github.Monoloshka.MonoWordTest
+      - uses: actions/upload-artifact@v7
+        with: { retention-days: 7, name: MonoWordTest-flathub, path: MonoWordTest-flathub.flatpak }
