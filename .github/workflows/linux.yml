@@ -49,6 +49,8 @@ jobs:
           mv "$DESK" "squashfs-root/$ID.desktop"
           install -Dm644 packaging/linux/$ID.metainfo.xml "squashfs-root/usr/share/metainfo/$ID.appdata.xml"
           rm -f "$IMG"
+          # electron-builder leaves directories with mode 0700: other users would get "Permission denied"
+          chmod -R a+rX squashfs-root
           ARCH=x86_64 ./appimagetool --no-appstream squashfs-root "$IMG"
           appstreamcli validate --no-net "squashfs-root/usr/share/metainfo/$ID.appdata.xml"
           desktop-file-validate "squashfs-root/$ID.desktop"
