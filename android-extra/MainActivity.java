@@ -7,7 +7,7 @@ import com.getcapacitor.BridgeActivity;
 /**
  * Capacitor's activity plus one tiny JavaScript bridge, window.MWTAndroid.exit(), used by the page's
  * "Exit" button: a web page cannot close an Android app by itself.
- * Exit removes all tasks of the app (also a SecretActivity opened earlier) and ends the process.
+ * Exit removes all tasks of the app and ends the process.
  */
 public class MainActivity extends BridgeActivity {
     @Override

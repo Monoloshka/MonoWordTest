@@ -48,23 +48,10 @@ jobs:
           # our MainActivity adds window.MWTAndroid.exit() for the Exit button
           JAVA_DIR=android/app/src/main/java/io/github/monowordtest
           [ -f "$JAVA_DIR/MainActivity.java" ] || { echo "MainActivity.java not where expected:"; find android/app/src/main/java -name '*.java'; exit 1; }
-          cp android-extra/MainActivity.java android-extra/SecretActivity.java android-extra/AppProcess.java "$JAVA_DIR/"
+          cp android-extra/MainActivity.java android-extra/AppProcess.java "$JAVA_DIR/"
           npx cap sync android
-          mkdir -p android/app/src/main/assets/public
-          cp android-extra/secret.html android/app/src/main/assets/public/secret.html
           # languages/*.json become built-in languages of the Android app (window.MWT_NATIVE_LANGS)
           python3 tools/build_android_langs.py android/app/src/main/assets/public
-          # Register the hidden, exported activity without adding a launcher icon.
-          python3 - <<'PYMANIFEST'
-          from pathlib import Path
-          p = Path("android/app/src/main/AndroidManifest.xml")
-          s = p.read_text()
-          # own (empty) task affinity: SecretActivity never shares a task with the game, so Exit cannot reveal it
-          entry = '        <activity android:name=".SecretActivity" android:exported="true" android:label="Secret" android:taskAffinity="" />\n'
-          if ".SecretActivity" not in s:
-              s = s.replace("    </application>", entry + "    </application>")
-          p.write_text(s)
-          PYMANIFEST
           for f in index.html dictionary.js about.js ads.js sounds.js; do
             test -s "android/app/src/main/assets/public/$f" || { echo "missing in the app assets: $f"; exit 1; }
           done

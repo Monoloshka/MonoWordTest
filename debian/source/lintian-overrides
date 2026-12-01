@@ -12,7 +12,6 @@ monowordtest source: source-is-missing [MonoWordTest.html]
 # Hand-written source; the long line is an inline SVG logo.
 monowordtest source: source-is-missing [index.html]
 # Hand-written sources for the Android and Electron builds; not installed.
-monowordtest source: source-is-missing [android-extra/secret.html]
 monowordtest source: source-is-missing [tools/after-pack.js]
 monowordtest source: source-contains-prebuilt-javascript-object [tools/after-pack.js]
 # SheetJS Community Edition 0.18.5, shipped minified by upstream on purpose.

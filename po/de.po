@@ -207,8 +207,5 @@ msgstr "Zufällig (2–10)"
 msgid "Not enough unique answers: {n} of {wanted}. Add more dictionary entries or choose fewer options."
 msgstr "Nicht genügend eindeutige Antworten: {n} von {wanted}. Fügen Sie Wörter hinzu oder wählen Sie weniger Optionen."
 
-msgid "Oh, you found the secret page!"
-msgstr "Oh, du hast die Geheimseite gefunden!"
-
 msgid "About data (about.js) was not found next to this page."
 msgstr "Die Daten für „Über“ (about.js) wurden neben dieser Seite nicht gefunden."

@@ -69,7 +69,6 @@
       "Copied": "Copié",
       "Random (2–10)": "Aléatoire (2–10)",
       "Not enough unique answers: {n} of {wanted}. Add more dictionary entries or choose fewer options.": "Pas assez de réponses uniques : {n} sur {wanted}. Ajoutez des entrées au dictionnaire ou choisissez moins de réponses.",
-      "Oh, you found the secret page!": "Oh, vous avez trouvé la page secrète !",
       "About data (about.js) was not found next to this page.": "Les données « À propos » (about.js) sont introuvables à côté de cette page."
     }
   }

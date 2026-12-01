@@ -207,8 +207,5 @@ msgstr ""
 msgid "Not enough unique answers: {n} of {wanted}. Add more dictionary entries or choose fewer options."
 msgstr ""
 
-msgid "Oh, you found the secret page!"
-msgstr ""
-
 msgid "About data (about.js) was not found next to this page."
 msgstr ""

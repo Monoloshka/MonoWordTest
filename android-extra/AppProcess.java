@@ -12,8 +12,7 @@ import java.util.List;
 /**
  * Makes "closed" really mean "gone from RAM".
  *
- * - exitAll(): used by the Exit button. Removes EVERY task of this app (the game and the hidden
- *   SecretActivity may live in different tasks, so finishing only the current activity could reveal the other one).
+ * - exitAll(): used by the Exit button. Removes every task of this app, so nothing of it stays in Recents.
  * - created()/destroyed(): when the last activity of the app is destroyed for good (Back, Exit, swiped away
  *   from Recents) the process is killed. Home / app switching only stops activities, so nothing is killed then.
  *
