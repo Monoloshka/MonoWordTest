@@ -27,6 +27,11 @@ jobs:
         run: |
           dbus-run-session flatpak run org.flatpak.Builder --user --force-clean --install-deps-from=flathub \
             --mirror-screenshots-url=https://dl.flathub.org/media/ --repo=flatpak-repo flatpak-build packaging/flatpak/io.github.Monoloshka.MonoWordTest.yml
+      - name: Commit the mirrored screenshots and icons (as Flathub's own build does)
+        run: |
+          sudo apt-get install -y -qq ostree
+          mkdir -p flatpak-build/files/share/app-info/media
+          ostree commit --repo=flatpak-repo --canonical-permissions --branch=screenshots/$(uname -m) flatpak-build/files/share/app-info/media
       - name: Lint the build result (must pass for Flathub)
         run: flatpak run --command=flatpak-builder-lint org.flatpak.Builder repo flatpak-repo
       - name: Bundle
