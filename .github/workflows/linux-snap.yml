@@ -42,7 +42,7 @@ jobs:
           echo "::warning::Snap Store unreachable - the .snap was skipped in this run (re-run the job later)"
           echo "ok=false" >> "$GITHUB_OUTPUT"
       - if: steps.snapcraft.outputs.ok != 'false'
-        run: npm install --no-audit --no-fund
+        run: npm ci --no-audit --no-fund
       - if: steps.snapcraft.outputs.ok != 'false'
         run: npx electron-builder --linux snap --x64 --publish never
       - if: steps.snapcraft.outputs.ok != 'false'

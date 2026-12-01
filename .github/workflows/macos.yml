@@ -24,7 +24,7 @@ jobs:
       - uses: ./.github/actions/generate
       - uses: actions/setup-node@949feb2413d6458794dcd2491c4babbbce0c15c1 # v7
         with: { node-version: '${{ env.NODE_VERSION }}' }
-      - run: npm install --no-audit --no-fund
+      - run: npm ci --no-audit --no-fund
       - run: npx electron-builder --mac zip dmg --x64 --arm64 --publish never
       - name: .pkg x64 (optional)
         continue-on-error: true

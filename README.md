@@ -253,6 +253,10 @@ Commit the generated `ads.js` (run `python3 tools/build_ads.py` after changing a
 | `luci-app-monowordtest_*_all.ipk`, `luci-app-monowordtest-*.apk` | OpenWrt (every CPU architecture) | See "OpenWrt" below |
 | `...-web.zip` | Any browser, incl. ReactOS and Win 9x/2000 with an old browser | Plain files |
 
+> **Security note on the Windows 7/8/8.1 and XP/Vista builds.** They use Electron 22 (2023) and NW.js 0.14.7 (Chromium 50, 2016),
+> the last versions that run on those systems, and they no longer receive security fixes. Open only dictionaries and spreadsheets
+> you trust there; on Windows 10/11 use the regular build, which ships a current Electron.
+
 Not built by CI: Nix (`packaging/nix/default.nix` template), `.tazpkg`.
 Windows 95/98/Me/2000 have no modern runtime: use the web zip in an old browser, or a native port.
 Wine/Proton: the exe detects Wine and turns off GPU acceleration and the Chromium sandbox automatically.
@@ -414,6 +418,7 @@ can be run again alone:
 | `macos.yml` | `.app` zip, `.dmg`, `.pkg` |
 | `linux.yml`, `linux-snap.yml`, `flatpak.yml` | Linux packages (`linux.yml` also tests `--serve` headless) |
 | `debian.yml` | the native Debian package from `debian/`: lintian, install, `--serve` test with the system Node.js |
+| `lockfile.yml` | manual: regenerates `package-lock.json` (exact versions with integrity hashes; every build installs it with `npm ci`) |
 | `flathub.yml` | the Flathub manifest, built and linted the way Flathub does it (manual only) |
 | `openwrt.yml` | `.ipk` and `.apk` |
 | `android.yml`, `ios.yml` | Android `.apk`, unsigned iOS `.ipa` |

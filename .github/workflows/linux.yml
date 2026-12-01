@@ -29,7 +29,7 @@ jobs:
       - name: Icons (all sizes from build/icon.png)
         run: sudo apt-get update -qq && sudo apt-get install -y python3-pil && python3 tools/make_icons.py
       - run: sudo apt-get update && sudo apt-get install -y rpm libarchive-tools
-      - run: npm install --no-audit --no-fund
+      - run: npm ci --no-audit --no-fund
       - run: npx electron-builder --linux AppImage deb pacman tar.gz --${{ matrix.arch }} --publish never
       # Web server mode (--serve) must work without any graphical session: test it on the headless runner,
       # from the source tree with Node.js and through the packaged launcher (Electron as plain Node.js).
