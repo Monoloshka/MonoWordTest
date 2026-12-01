@@ -87,7 +87,6 @@ glaze (глэйз) - глазурь
 прояснить - clarify
 преломить - refract
 скобяной - hard
-состоять - consist, be, occupy  work
 приезжать - arrive (эрайв)
 неисполнение - nonfulfillment
 восставший - insurgent, revolted
@@ -101,7 +100,6 @@ glaze (глэйз) - глазурь
 втайне - in secret
 энтузиаст - enthusiast
 дополнить - add supply complete fill up, enlarge
-зато - but  instead in return on the other hand, therefore
 подделка - forgery counterfeit
 опубликовать - publish
 совпадающий - coincident, concurrent
@@ -135,7 +133,6 @@ glaze (глэйз) - глазурь
 пролив - strait (стрэйт)
 голландка - Dutchwoman
 отдыхать - rest relax
-восхититься - be delighted  admire
 хрустящий - crisp, crunchy
 частота - frequency
 задом наперед - back to front
@@ -153,7 +150,6 @@ glaze (глэйз) - глазурь
 неустрашимый - intrepid dauntless
 искриться - sparkle scintillate
 презренный - contemptible despicable
-усовершенствовать - perfect  improve polish up
 добыча - catch, pillage, prey
 румб - rhumb
 истомлять - tire fatigue weary
@@ -181,8 +177,6 @@ glaze (глэйз) - глазурь
 лектор - lecturer
 псалтырь - Psalter
 фальсифицированный - adulterate
-комиссия - commission  committee
-проторенный - beaten  trodden
 однородный - homogeneous
 крестьянка - countrywoman country girl, farmer's wife
 дробящий - brisant
@@ -190,7 +184,6 @@ glaze (глэйз) - глазурь
 подсадить - help, plant
 затвердевать - harden
 изобретательный - inventive resourceful
-натравливать - set  incite
 богема - bohemia
 перегруппировка - regrouping
 нитрат - nitrate
@@ -198,7 +191,6 @@ glaze (глэйз) - глазурь
 хищный - rapacious predatory, of prey
 утихать - subside abate, cease, calm down
 резьба - carving (кавын)
-запнуться - stumble  falter, pause hesitate
 росистый - dewy
 инфляционный - inflationary
 стычка - skirmish
@@ -210,7 +202,6 @@ glaze (глэйз) - глазурь
 загрызть - bite to death kill
 наживать - earn gain profit amass, make, get catch
 жниво - stubble
-позавидовать - envy  be envious
 полновесный - weighty
 филиппины - Philippines
 сговорчивый - compliant amenable
@@ -243,7 +234,6 @@ glaze (глэйз) - глазурь
 натуральный - natural
 строчка - line, seam
 латынь - Latin
-ускользать - slip  escape
 дупло - hollow, cavity
 поодаль - at some distance
 округлый - roundish
@@ -251,7 +241,6 @@ glaze (глэйз) - глазурь
 лихой - bold daring, dashing, nimble, smart
 отплатить - pay requite
 насос - pump
-односторонний - one-sided  unilateral
 повязка - bandage, band armlet
 интуиция - intuition
 лесопильня - sawmill
@@ -282,7 +271,6 @@ glaze (глэйз) - глазурь
 поругание - abuse affront
 мотоциклист - motorcyclist
 пулеметный - machine-gun, cartridge
-провожать - see  accompany, follow
 ресторан - restaurant
 ящерица - lizard
 отставной - retired
@@ -367,7 +355,6 @@ glaze (глэйз) - глазурь
 кисть - brush, tassel, cluster bunch, hand
 правнук - great-grandson
 колдовской - voodoo, witching
-пусть - let  may, even
 покойницкая - mortuary
 сиреневый - lilac
 сковорода - frying pan
@@ -441,7 +428,6 @@ glaze (глэйз) - глазурь
 трактат - treatise
 безветрие - calm
 собор - cathedral, council, diet
-сдирать - tear off  strip, flay
 масса - mass, bulk, multitude
 статистик - statistician
 одевать - dress
@@ -449,7 +435,6 @@ glaze (глэйз) - глазурь
 многочисленность - multiplicity
 автоматический - automatic
 традиция - tradition
-щелкнуть - click, snap  crack, chatter, warble sing, fillip, crack
 германия - Germany
 подследственный - on trial
 социалист - socialist
@@ -507,7 +492,6 @@ glaze (глэйз) - глазурь
 обдуманный - deliberate
 выставлять напоказ - show off
 прогорклый - rancid
-переходить - cross go over, pass  proceed, turn, exceed transgress
 оформлять - form shape, get up, mount, legalize, adjust
 покупательница - buyer, customer
 болт - bolt
@@ -527,7 +511,6 @@ glaze (глэйз) - глазурь
 довольно - enough sufficient, rather pretty fairly
 минимальный - minimal
 преуспеть - succeed, thrive prosper
-распадаться - fall to pieces, decay, disintegrate, break up  split
 антонина - Antonia
 выпалывать - weed
 душеприказчица - executrix
@@ -570,7 +553,6 @@ glaze (глэйз) - глазурь
 переходить вброд - ford
 гребля - rowing
 несообразный - incompatible, absurd foolish
-предугадать - guess  foresee
 знаток - expert, connoisseur
 посетительница - visitor caller
 оглобля - shaft
@@ -683,7 +665,6 @@ glaze (глэйз) - глазурь
 антураж - entourage (антюраж)
 большевизм - Bolshevism
 в придачу - to boot
-благоговение - awe  reverence respect
 обеспокоить - upset worry, disturb bother trouble
 цветная капуста - cauliflower
 гастролировать - tour give performance on a tour
@@ -720,7 +701,6 @@ glaze (глэйз) - глазурь
 затевать - start undertake, conceive, resolve
 планета - planet
 хочешь не хочешь - willy-nilly
-затечь - flow, swell, be numb asleep  bloodshot
 углеводород - hydrocarbon
 новость - news, novelty
 истец - plaintiff
@@ -751,7 +731,6 @@ glaze (глэйз) - глазурь
 львиный зев - snapdragon
 дипломат - diplomat
 несказанный - indescribable
-обхватывать - clasp  embrace infold
 израиль - Israel
 отнекиваться - deny disavow
 обьяснительный - explanatory
@@ -886,7 +865,6 @@ glaze (глэйз) - глазурь
 приверженный - attached
 теория - theory
 секанс - secant
-корыстолюбивый - greedy  mercenary
 сберкасса - savings bank
 тир - shooting gallery rifle range
 боевой порядок - battle array
@@ -925,7 +903,6 @@ glaze (глэйз) - глазурь
 сейсмичный - seismic
 белобрысый - flaxen-haired
 орудовать - handle operate
-убеждать - convince  persuade
 злоба - malice, rancor, rancour, spite
 косынка - kerchief
 подсластить - sweeten
@@ -936,7 +913,6 @@ glaze (глэйз) - глазурь
 скрести - scrape, scratch
 спортсменка - sportswoman
 утаивать - conceal hide, embezzle
-обследование - inspection, inquiry  investigation
 тачать - seam sew
 заклинание - conjuration incantation, exorcism
 откупоривать - uncork, open
@@ -1000,7 +976,6 @@ glaze (глэйз) - глазурь
 розга - rod
 переезд - passage, crossing, move removal
 убористый - close
-пятилетний - five-year  of five
 мужичий - peasant's rustic
 сплутовать - trick cheat
 эстетический - aesthetic
@@ -1069,7 +1044,6 @@ glaze (глэйз) - глазурь
 точить зуб - have a grudge against
 солонка - saltcellar
 струп - scab
-достояние - property  fortune
 отважиться - venture dare
 пятиться - back
 часовой мастер - watchmaker
@@ -1144,7 +1118,6 @@ glaze (глэйз) - глазурь
 отречение - disavowal, renunciation, abdication
 банкет - banquet
 арктика - Arctic
-рассечь - cut  dissect hew cleave, swish
 пигментация - pigmentation
 сгрести - rake up, shovel
 европеец - European
@@ -1165,7 +1138,6 @@ glaze (глэйз) - глазурь
 красноречие - eloquence
 нотариус - notary
 жестянщик - tinsmith
-совещание - conference  meeting, deliberation consultation
 диаметр - diameter
 арбитраж - arbitration
 исландия - Iceland
@@ -1386,7 +1358,6 @@ glaze (глэйз) - глазурь
 обвораживать - charm fascinate
 настурция - nasturtium
 автономный - autonomous
-замахнуться - lift one's arm  threaten
 сколько времени - how long?, what's the time?
 счет - account, bill, count
 утопический - utopian
@@ -1440,7 +1411,6 @@ glaze (глэйз) - глазурь
 супруг - husband
 енисей - Yenisei
 подивиться - wonder
-разгрызть - gnaw  nibble, bite, crack
 башня - turret
 отплачивать - pay requite
 троекратный - repeated three times
@@ -1452,7 +1422,6 @@ glaze (глэйз) - глазурь
 лепесток - petal
 четырехгранник - tetrahedron
 выполаскивать - rinse, gargle
-переговаривать - talk over  discuss
 прижигать - cauterize, sear
 необитаемый - uninhabited, desert
 сети - mesh, toils
@@ -1513,7 +1482,6 @@ glaze (глэйз) - глазурь
 облатка - wafer, capsule
 химик - chemist
 точка зрения - point of view standpoint angle
-подразумевать - mean  imply
 свисать - hang down, slouch
 жемчужный - pearl
 слепец - blind man
@@ -1590,7 +1558,6 @@ glaze (глэйз) - глазурь
 ванька-встанька - tumbler
 прозаик - prose writer
 хвала - praise
-предупреждать - forestall anticipate  prevent, warn, give notice
 гагарка - auk, razor-bill
 площадной - vulgar
 спориться - succeed get along
@@ -1598,7 +1565,6 @@ glaze (глэйз) - глазурь
 диабет - diabetes
 вламываться - break in
 муслин - muslin
-прическа - hairdo  coiffure
 данила - Daniel
 ягодица - buttock
 подозревать - suspect
@@ -1611,7 +1577,6 @@ glaze (глэйз) - глазурь
 расколотый - cleft, cloven, riven
 параллакс - parallax
 егор - George
-винить - blame  accuse
 карантин - quarantine
 мягкий - soft, smooth sleek, tender, mild gentle, lenient, easy
 озабоченность - solicitude
@@ -1637,7 +1602,6 @@ glaze (глэйз) - глазурь
 воцариться - accede to the throne, set in, be restored
 примешать - add mix
 противоположность - contrast opposition, antithesis
-обьединить - unite  join, rally
 мазурка - mazurka
 столица - capital
 голландец - Dutchman
@@ -1759,10 +1723,8 @@ glaze (глэйз) - глазурь
 карниз - cornice
 натощак - on an empty stomach
 сбываться - come true
-обхватить - clasp  embrace infold
 графиня - countess
 обуза - burden load
-привидение - ghost specter  apparition
 правдивый - truthful
 корейский - Korean
 доверчивый - trusting trustful, confidential
@@ -1784,7 +1746,6 @@ glaze (глэйз) - глазурь
 фельдмаршал - field marshal
 дамка - king
 расшифровка - decoding
-условие - condition  term, stipulation, proviso, agreement contract
 шифр - cipher code, pressmark
 связист - signalman
 родственники - innards, kinsfolk
@@ -1881,7 +1842,6 @@ glaze (глэйз) - глазурь
 народник - populist
 лаванда - lavender
 бюджетный - budget
-подарить - give  present
 уголь - charcoal, coal
 неадекватность - inadequacy
 изделия - ware, wares
@@ -1892,7 +1852,6 @@ glaze (глэйз) - глазурь
 аргентинка - Argentine
 желаемый - wishful
 вывестись - disappear
-индийский - Indian  Hindu
 волонтер - volunteer
 торговля - trade commerce, traffic, business
 фехтование - fencing
@@ -2008,7 +1967,6 @@ glaze (глэйз) - глазурь
 облагать - impose, tax, fine
 заячья губа - harelip
 поднять на ноги - alarm
-малочисленный - small  few
 синод - synod
 безветренный - calm
 крысий - rat
@@ -2108,7 +2066,6 @@ glaze (глэйз) - глазурь
 предсказание - prediction, forecast, prophecy
 дюйм - inch
 сперматический - seminal
-приложить - apply  put, enclose, affix
 избрать - choose, elect
 кривошип - crank
 поторопить - hasten hurry up
@@ -2149,7 +2106,6 @@ glaze (глэйз) - глазурь
 ковка - forging, shoeing
 мастика - mastic
 уплата - payment
-запечатлеть - embody render impress  retain, mark seal
 аллегория - allegory
 бездействующий - dormant, inactive
 руководиться - follow conform
@@ -2169,7 +2125,6 @@ glaze (глэйз) - глазурь
 трибунал - tribunal
 ножницы - scissors, disproportion
 бездействовать - be inactive idle
-подсчитать - count  compute
 невозвратимый - irretrievable irreparable
 ворота - gate
 гниль - rottenness
@@ -2212,11 +2167,9 @@ glaze (глэйз) - глазурь
 катастрофический - catastrophic
 предостерегающий - admonitory, monitory
 мучительный - painful agonizing
-полакомиться - enjoy relish  eat with delight, be fond of dainties
 сообщество - community, company
 склеротический - sclerotic
 пепельный - ashy
-разлука - separation  parting
 чахнуть - wither shrivel, grow stunted
 озорство - mischief, outrage excess
 настоятельный - urgent pressing instant
@@ -2323,7 +2276,6 @@ glaze (глэйз) - глазурь
 диалект - dialect
 индокитай - Indo-China
 всучить - foist
-пожелать - wish  desire, love
 усмешка - smile grin
 сострадание - compassion
 похоронить - bury
@@ -2447,7 +2399,6 @@ glaze (глэйз) - глазурь
 соучастие - complicity
 посредничество - mediation
 гранильный - lapidary
-нахватать - snatch  pick up
 скрежет - gnash
 беззвучный - soundless, silent, mute
 баллистический - ballistic
@@ -2509,7 +2460,6 @@ glaze (глэйз) - глазурь
 сафьяновый - morocco
 гомологический - homologous
 приближение - approach, approximation
-разгар - heat thick  height  swing
 расписание - timetable, schedule
 отчуждать - alienate expropriate
 охотник - hunter, volunteer, lover
@@ -2543,7 +2493,6 @@ glaze (глэйз) - глазурь
 скатываться - slither
 загрузить - load embark
 баск - Basque
-искривить - bend  crook, distort disfigure
 тебя - thee
 косоглазие - squint, squinting, strabismus
 подоходный - income
@@ -2571,7 +2520,6 @@ glaze (глэйз) - глазурь
 обсуждать - discuss
 вторично - once more for the second time
 пробовать - try, taste
-драгоценный - precious  costly valuable
 мысль - thought idea, intention
 американский - american, yankee
 пробил его час - his hour has struck
@@ -2589,7 +2537,6 @@ glaze (глэйз) - глазурь
 примечательный - notable remarkable
 нервнобольной - neurotic
 яичко - testicle
-прогулка - walk  stroll ride
 треугольник - triangle
 возликовать - exult
 разгладить - smooth, iron press
@@ -2670,7 +2617,6 @@ glaze (глэйз) - глазурь
 лавина - avalanche
 угроза - threat menace
 замужество - marriage
-раскланиваться - bow  greet, take leave
 ваниль - vanilla
 приписать - ascribe attribute, add
 грудная клетка - thorax chest
@@ -2678,7 +2624,6 @@ glaze (глэйз) - глазурь
 напильник - file
 концентрический - concentric
 перед - before
-угощать - treat  entertain
 замерзать - freeze congeal, be frozen
 хижина - hut cabin
 перевод - remittance, rendering, rending, rendition
@@ -2688,7 +2633,6 @@ glaze (глэйз) - глазурь
 румянец - ruddiness, blush
 благонамеренный - well-meaning well-meant
 блистательный - brilliant splendid magnificent
-скупиться - be stingy  stint
 вездесущий - omnipresent, ubiquitous
 прокаженный - leper, leprous
 уран - uranus
@@ -2735,7 +2679,6 @@ glaze (глэйз) - глазурь
 боярышник - hawthorn
 случайность - chance fortuity
 бесшумный - noiseless quiet
-испытать - try  test, experience undergo feel
 великодушие - magnanimity
 милли - milli
 подход - approach
@@ -2771,7 +2714,6 @@ glaze (глэйз) - глазурь
 чувствительный - feeling, sensitive, sensory
 восприимчивый - sensitive, susceptible
 поганка - grebe, toadstool
-высыпаться - sleep one's fill  have a good night's rest
 разбрестись - disperse
 квас - quass
 улыбнуться - smile
@@ -2815,7 +2757,6 @@ glaze (глэйз) - глазурь
 издание - publication, edition, issue
 жидкость - liquid, scantiness
 богиня - goddess
-запечатлевать - embody render impress  retain, mark seal
 инициалы - initials
 послужить - serve, work, be
 беспричинный - groundless, unfounded
@@ -2841,7 +2782,6 @@ glaze (глэйз) - глазурь
 предписание - order instruction direction
 стетоскоп - stethoscope
 поливка - watering, flushing
-вспотеть - sweat  perspire
 пролегать - run
 послушный - obedient, docile
 искоренить - extirpate
@@ -2864,7 +2804,6 @@ glaze (глэйз) - глазурь
 исповедь - confession
 литой - cast
 парикмахер - hairdresser barber
-откликаться - respond  answer, comment
 день за день - day after day
 вынужденный - forced, of necessity
 обои - wallpaper
@@ -2878,7 +2817,6 @@ glaze (глэйз) - глазурь
 аллигатор - alligator
 коптильня - smokehouse
 пьянство - drunkenness
-обьединять - unite  join, rally
 вспыльчивый - quick-tempered
 символический - symbolic
 почерстветь - grow stale, harden
@@ -3019,7 +2957,6 @@ glaze (глэйз) - глазурь
 восполнять - fill, make up
 козленок - kid
 герцог - duke
-путевка - pass  permit
 венозный - venous
 харя - mug phiz
 омлет - omelet
@@ -3067,7 +3004,6 @@ glaze (глэйз) - глазурь
 расцарапать - scratch
 закрадываться - creep in
 синдикат - syndicate
-проседь - grayish  grizzly
 местность - region district locality place
 бегемот - hippopotamus
 свинец - lead
@@ -3178,12 +3114,10 @@ glaze (глэйз) - глазурь
 перестрелка - skirmish
 ожесточать - harden, exasperate
 попенять - blame
-вдумываться - ponder  reflect  dive
 томность - languor
 ликвидировать - closeout, liquidate
 критический - critical
 шайка - gang
-обильный - abundant  plentiful rich
 спутница - fellow traveler, companion
 праведник - righteous
 от души - from one's heart
@@ -3269,7 +3203,6 @@ glaze (глэйз) - глазурь
 преступник - criminal delinquent
 сарай - shed, barn
 служанка - maidservant
-кусать - bite  sting
 тряска - jolting
 блудный сын - prodigal son
 военно-полицейский - provost
@@ -3284,10 +3217,8 @@ glaze (глэйз) - глазурь
 растопить - light kindle, melt
 червь - worm
 трехгодичный - three years', triennial
-кричать - cry  shout, scream
 ведьма - witch hag
 специя - spice
-щипнуть - pinch tweak  nip, bite, twitch, pluck, browse
 перестать - stop cease quit
 подрубать - cut, hem
 цемент - cement
@@ -3320,7 +3251,6 @@ glaze (глэйз) - глазурь
 далматский - dalmatian
 тривиальный - trivial
 светский - secular worldly, of high society
-упрочить - consolidate  stabilize
 лепной - plastic
 вытянутый - prolate, splay
 множимое - multiplicand
@@ -3356,7 +3286,6 @@ glaze (глэйз) - глазурь
 срочный - urgent pressing, timed
 паломничество - pilgrimage
 отвинчивать - unscrew unfasten
-прочитать прочесть - read recite, give  deliver lecture, teach
 звездообразный - asteroid, stellated
 задрапировать - drape
 обогащать - enrich
@@ -3384,7 +3313,6 @@ glaze (глэйз) - глазурь
 постигать - comprehend grasp, overtake
 подпольный - underground
 серовато-коричневый - dun
-заградить - block  bar
 буревестник - petrel
 неразложимый - infrangible, irresolvable
 дождливый - rainy
@@ -3478,7 +3406,6 @@ glaze (глэйз) - глазурь
 выкалывать - put out, cut out
 ах - ah!
 солдатский - soldier's
-наставлять - put place set, piece  add, aim level, instruct, teach
 революция - revolution
 спрыгнуть - jump down
 серб - Serb
@@ -3540,7 +3467,6 @@ glaze (глэйз) - глазурь
 лежащий - decumbent, recumbent
 изьезженный - beaten, bumpy
 дракон - dragon
-шарахнуться - rush  recoil, shy, plop
 подорожник - plantain ribwort
 пытливый - inquisitive searching
 размеренный - measured
@@ -3554,7 +3480,6 @@ glaze (глэйз) - глазурь
 за последнее время - lately recently
 подкаменщик - bullhead
 верховная власть - supreme power
-подсчитывать - count  compute
 добраться - get to reach
 медея - medea
 штоф - quart bottle, damask
@@ -3586,7 +3511,6 @@ glaze (глэйз) - глазурь
 пользователь - client
 подробный - detailed full-length
 пролетка - droshky
-отьехать - drive  depart
 закиснуть - turn sour
 блеять - bleat
 недра - bosom entrails
@@ -3647,7 +3571,6 @@ glaze (глэйз) - глазурь
 рассказчик - narrator, storyteller
 скалка - rolling pin
 взнос - payment, fee
-затравить - bait  course chase down
 антагонизм - antagonism
 штатный - staff
 шестикратный - sextuple
@@ -3669,7 +3592,6 @@ glaze (глэйз) - глазурь
 брошюровать - stitch
 и не говори - yes of course sure!
 апостол - apostle
-прятать - hide  conceal
 карачи - karachi
 оцепеневший - torpid
 осязание - sense of touch
@@ -3719,7 +3641,6 @@ glaze (глэйз) - глазурь
 гватемала - guatemala
 резервуар - reservoir
 потратить - spend, waste
-раскинуть - spread, throw out, pitch  set up
 медицинский - medical, medicinal
 полировать - polish burnish
 каллиграфия - calligraphy, penmanship
@@ -3739,7 +3660,6 @@ glaze (глэйз) - глазурь
 грязнуть - sink
 реальность - reality
 переспросить - repeat one's question
-потеть - sweat  perspire
 нефть - oil
 каракуля - scrawl
 громила - hoodlum
@@ -3806,7 +3726,6 @@ glaze (глэйз) - глазурь
 сосланный - deportee
 надзор - supervision, surveillance
 братоубийство - fratricide
-переполнить - overfill  cram, overcrowd
 гильза - case, shell
 несущественный - immaterial, inessential, unessential
 недоразумение - misunderstanding
@@ -3875,7 +3794,6 @@ glaze (глэйз) - глазурь
 узкоколейный - narrow-gauge
 упадочный - decadent, depressive
 осока - sedge
-поскупиться - be stingy  stint
 остыть - cool
 вчерашний - yesterday's yesterday
 турция - Turkey
@@ -3940,7 +3858,6 @@ glaze (глэйз) - глазурь
 кораблекрушение - shipwreck
 мазохизм - masochism
 филадельфия - philadelphia
-продукция - production  output
 повеса - lothario, playboy
 нагрубить - say rude things
 истовый - true, grave, zealous
@@ -3970,7 +3887,6 @@ glaze (глэйз) - глазурь
 онкология - oncology
 натыкаться - run against across
 вавилон - Babylon
-намекнуть - allude  hint
 сень - shade, shelter
 вскоре - soon before long
 пантомима - mummery, pantomime
@@ -3982,7 +3898,6 @@ glaze (глэйз) - глазурь
 рента - rent, revenue, annuity
 опечатывать - seal
 последовательный - consistent, successive
-посягать - encroach  attempt
 корь - measles
 стратег - strategist
 суп - soup
@@ -4041,7 +3956,6 @@ glaze (глэйз) - глазурь
 белый свет - world
 пекарь - baker
 срубить - cut down fell, carpenter build
-поиски - search  quest
 эгоистический - selfish
 перебежать - run over, desert
 взять обратно - withdraw
@@ -4121,7 +4035,6 @@ glaze (глэйз) - глазурь
 дескриптор - descriptor
 заявление - declaration statement, petition application
 соломинка - straw
-наложить - lay  apply, put  set, impose, leave, fill, pack load
 голосовой - vocal
 христианин - Christian
 талия - waist
@@ -4149,7 +4062,6 @@ glaze (глэйз) - глазурь
 кладка - laying work
 окружить - surround
 понятие - idea notion, concept, comprehension
-ошибиться - be mistaken make a mistake  err, miss
 поддержать - support, back up, uphold, maintain
 влиять - influence
 драповый - cloth
@@ -4162,7 +4074,6 @@ glaze (глэйз) - глазурь
 работа - work, labor toil, assignment task
 приветствие - greeting welcome
 практик - practical man, expert
-рассчитываться - settle accounts get even  pay off, count off
 неудержимый - irrepressible
 венчание - wedding
 утрудить - trouble bother
@@ -4207,7 +4118,6 @@ glaze (глэйз) - глазурь
 безлюдный - deserted uninhabited
 робость - shyness timitidy
 шнур - cord
-закупоривать - cork  bung
 обман зрения - optical illusion
 трескотня - crackle, rattle, chirp, gabble
 прометей - prometheus
@@ -4226,7 +4136,6 @@ glaze (глэйз) - глазурь
 пересадить - transplant, graft, make change seats
 свить - wind twist, build
 средоточие - center
-посещение - visit  call
 тем более - the more so
 иттербий - ytterbium
 питательный - nutritious nourishing
@@ -4234,7 +4143,6 @@ glaze (глэйз) - глазурь
 жалюзи - jalousie, louver
 бордо - claret
 покупной - purchasing, purchase
-запоздать - be late  be tardy
 наличие - presence
 компиляция - compilation
 кутеж - binge, razzle-dazzle
@@ -4327,7 +4235,6 @@ glaze (глэйз) - глазурь
 подкладывать - lay, add, enclose, foist
 нормативный - normative
 свистящий - sibilant, stridulous, whistling
-услуга - service  favor
 выпрямитель - rectifier
 сопрано - soprano
 иегова - jehovah
@@ -4390,7 +4297,6 @@ glaze (глэйз) - глазурь
 подступать - approach, rise, press
 модуль - mod, module
 отходы - waste
-читать - read recite, give  deliver lecture, teach
 соприкосновение - contact touch
 задумывать - conceive
 нетерпимый - intolerant, intolerable
@@ -4472,7 +4378,6 @@ glaze (глэйз) - глазурь
 шмыгнуть - whisk scurry slip
 публичная женщина - prostitute
 корреспонденция - correspondence
-вдвойне - twice  doubly
 знакомить - introduce, acquaint
 мочевой пузырь - bladder
 паз - groove, mortise
@@ -4484,7 +4389,6 @@ glaze (глэйз) - глазурь
 подсудимый - defendant
 отечество - motherland fatherland one's country
 ослеплять - blind, dazzle
-вглядываться - peer  look narrowly
 пресс-папье - paperweight
 варить - cook boil, brew, digest
 привлечь - draw attract, engage, call, bring
@@ -4603,7 +4507,6 @@ glaze (глэйз) - глазурь
 затаить - conceal hide, hold, bear
 найденный - found
 заучивать - memorize
-расторгнуть - break  annul, dissolve sever
 шевелить - stir move, turn
 покровительствовать - patronize, protect
 вытрясти - shake out
@@ -4641,7 +4544,6 @@ glaze (глэйз) - глазурь
 перекрещенный - contralateral
 очищать - clean, clear, peel, purify, evacuate quit, empty
 опечатать - seal
-выигрывать - win  gain benefit
 проломить - break, fracture
 трио - trio
 панамский пролив - Panama Canal
@@ -4664,10 +4566,8 @@ glaze (глэйз) - глазурь
 лацкан - lapel
 училище - school
 подменивать - substitute change
-дорожить - esteem  value
 эмигрантка - emigrant, emigre
 смять - rumple press, knead wrinkle, trample
-слабый - weak  feeble, faint, infirm, delicate, flabby, poor
 затуманивать - fog, dim
 распорядительный - circumspect efficient
 щетина - bristle
@@ -4743,7 +4643,6 @@ glaze (глэйз) - глазурь
 свитер - sweater
 опилки - sawdust
 одеревенелый - numb
-правый - right  right-hand
 кровоподтек - bruise
 трубочка - tubule
 тоннаж - tonnage
@@ -4895,7 +4794,6 @@ glaze (глэйз) - глазурь
 сосед - neighbor
 горелка - burner
 скороговорка - tongue twister, rapid speech sputter
-испытывать - try  test, experience undergo feel
 отделяться - secede
 негр - Negro
 костлявый - scrawny raw-boned
@@ -5083,7 +4981,6 @@ glaze (глэйз) - глазурь
 возлагать надежды на - rest one's hopes upon
 клятвопреступление - perjury
 моча - urine
-поддакивать - say yes  consent
 триктрак - backgammon
 компостировать - punch
 кислая капуста - sauerkraut
@@ -5104,7 +5001,6 @@ glaze (глэйз) - глазурь
 поблизости - hereabout, thereabouts
 впрыскивание - injection
 предприимчивый - enterprising
-эпос - epic  epos
 бреющий полет - low-level flight
 впрягать - harness put to
 зонтик - umbrella, sunshade
@@ -5170,7 +5066,6 @@ glaze (глэйз) - глазурь
 развитой - developed, intelligent, advanced
 италия - Italy
 прицветник - bract
-происхождение - origin  descent
 моржовый - walrus
 наука - science, lesson
 повлиять - influence
@@ -5205,18 +5100,14 @@ glaze (глэйз) - глазурь
 косогор - slope
 лыжница - skier
 телка - heifer
-загибать - bend fold  turn
 гончар - potter
 зачесывать - comb
 представление - performance, presentation, representation
 наложить вето - veto
 господство - rule, supremacy
 познания - knowledge
-простирать - stretch  extend
-щипать - pinch tweak  nip, bite, twitch, pluck, browse
 скрыть - hide conceal
 всунуть - put slip
-загнуть - bend fold  turn
 пашня - tillage field
 лечебный - medical
 подскочить - run, jump up
@@ -5312,7 +5203,6 @@ glaze (глэйз) - глазурь
 осквернить - profane desecrate defile
 законодательный - legislative
 горошина - pea, dot
-потребность - need want  requirement
 птичник - aviary
 порознь - asunder
 рекордсмен - champion
@@ -5470,7 +5360,6 @@ glaze (глэйз) - глазурь
 крикливый - shrill, clamorous, loud
 вдохновение - inspiration
 отрешение - dismissal removal, renunciation
-прохладный - cool  fresh
 непромокаемый - waterproof
 хам - cad boor churl
 никогда - never
@@ -5484,9 +5373,7 @@ glaze (глэйз) - глазурь
 бремя - burden load
 вклинить - wedge in
 вольность - liberty, freedom
-защита - defense  protection cover, maintenance
 со - from, since, with, for, about, with, of, to
-проволочка - delay  protraction
 водоворот - whirlpool eddy
 идеологический - ideologic
 напудрить - powder
@@ -5510,12 +5397,9 @@ glaze (глэйз) - глазурь
 вяжущий - astringent
 чудной - queer odd strange, funny
 впалый - hollow sunken
-как раз - just  the very
-договаривать - finish  speak
 многотомный - voluminous
 машинальный - mechanical perfunctory
 прибавь - add
-загромождать - block  cumber crowd, overload
 чутье - instinct, scent flair
 утробный - fetal, uterine
 летчица - aviator flier pilot airman
@@ -5538,7 +5422,6 @@ glaze (глэйз) - глазурь
 молодожены - newly wedded couple
 лапа - paw
 выкрутасы - flourishes scrolls, dodges subterfuges
-сумма - sum  amount
 инквизитор - inquisitor
 закоченеть - grow numb stiffen
 карать - punish
@@ -5741,7 +5624,6 @@ glaze (глэйз) - глазурь
 ошалелый - crazy mad
 затоптать - trample tread
 будущность - futurity future
-обвинять - accuse  charge, find guilty
 картежник - gambler
 подвигать - move, push
 устать - get tired
@@ -5760,7 +5642,6 @@ glaze (глэйз) - глазурь
 учебный - sparring
 проповедовать - preach
 преувеличение - exaggeration
-плакать - weep  cry
 мордастый - jowly
 стрелец - sagittarius
 шпиговать - lard
@@ -5834,7 +5715,6 @@ glaze (глэйз) - глазурь
 нависший - beetle, beetling
 истощенный - effete, emaciated, impoverished, spent
 мелочность - pettiness paltriness
-накладывать - lay  apply, put  set, impose, leave, fill, pack load
 испустить последний вздох - give up the ghost
 целомудренный - chaste
 фараон - faro, pharaoh
@@ -5852,7 +5732,6 @@ glaze (глэйз) - глазурь
 азотный - nitric
 по душам - heart-to-heart
 банальный - banal trite
-приличие - decency  decorum
 обветшалый - decayed
 адмирал - admiral
 невооруженный - unarmed
@@ -5860,7 +5739,6 @@ glaze (глэйз) - глазурь
 дешевка - cheapness low price
 адский - hellish, infernal, sulphurous
 полнозвучный - orotund, rotund
-ошибаться - be mistaken make a mistake  err, miss
 перестроить - rebuild reconstruct, reorganize, regroup
 докладная - memorandum report
 тина - ooze
@@ -5968,14 +5846,12 @@ glaze (глэйз) - глазурь
 операционный - operating
 офицерский - office
 измученный - chivied, exhausted
-обвинить - accuse  charge, find guilty
 вигвам - wigwam
 душистый - fragrant, sweet
 ни дать ни взять - exactly like
 громкоговоритель - loudspeaker, megaphone
 дружба - friendship
 обгонять - distance outstrip
-запаздывать - be late  be tardy
 будущее - future
 миля - mile
 снисходительный - indulgent, condescending
@@ -6215,7 +6091,6 @@ glaze (глэйз) - глазурь
 узорчатый - figured, pattern
 нерасположение - dislike
 совместный - joint combined, co
-сообщить - communicate  report, inform, impart
 санскритский - sanskrit
 дидактический - didactic
 несомненный - doubtless
@@ -6398,13 +6273,11 @@ glaze (глэйз) - глазурь
 колдун - sorcerer magician wizard
 клык - tusk, canine fang
 бокс - boxing
-награда - reward  recompense, decoration
 сонливый - sleepy
 фронт - front
 берилл - beryl
 неподходящий - unsuitable
 терпкий - tart
-огорчить - grieve  afflict vex distress
 разменять - change
 прорезать - cut
 загудеть - buzz, honk, hoot whistle
@@ -6431,7 +6304,6 @@ glaze (глэйз) - глазурь
 друг - cully
 неученый - illiterate
 побуждающий - stimulant
-политбюро - Politburo  Political Bureau
 тактик - tactician
 предупредительный - preventive, obliging
 полумрак - twilight semi-darkness
@@ -6602,7 +6474,6 @@ glaze (глэйз) - глазурь
 разжевать - chew
 клеенчатый - oilcloth
 размыкать - open
-обедать - have dinner  dine
 напев - melody tune
 сарафан - sarafan
 хмурый - gloomy sullen, cloudy
@@ -6745,7 +6616,6 @@ glaze (глэйз) - глазурь
 до тех пор - so long as
 подмастерье - journeyman
 южный - south, southerly
-залежаться - lie long  stale
 коллега - colleague
 белка - squirrel
 покуситься - attempt, encroach
@@ -6875,7 +6745,6 @@ glaze (глэйз) - глазурь
 воспалять - inflame
 поп - priest
 макрокоманда - macro
-прошлый - past  last
 хиросима - hiroshima
 португальский - Portuguese
 личина - mask guise
@@ -6960,13 +6829,11 @@ glaze (глэйз) - глазурь
 неперелетный - resident
 парнишка - guy lad youngster
 атаман - hetman
-спинной - spinal, vertebral  back
 наклон - inclination, slope
 претенциозный - pretentious
 губной - labial
 припухать - swell
 индия - India
-склонный - inclined  disposed
 пожертвовать - sacrifice, give
 ликующий - exultant, gleeful, jubilant
 аэронавигация - aerial navigation
@@ -6991,7 +6858,6 @@ glaze (глэйз) - глазурь
 конопля - hemp
 уход - departure, care tendance, nursing
 мышь - mouse
-рассекать - cut  dissect hew cleave, swish
 диетврач - dietician, dietitian
 снизойти - condescend
 натянутый - strained forced affected far-fetched, tense bad
@@ -7052,13 +6918,11 @@ glaze (глэйз) - глазурь
 сладострастие - voluptuousness
 зимовка - wintering, hibernation, winter hut
 рассудительность - judiciousness
-болезнь - sickness  illness, disease, disorder, sick
 выродиться - degenerate
 прославление - apotheosis
 комиссар - commissar, commissioner
 бескорыстие - unselfishness
 войти в пословицу - become a proverbial
-должный - due  proper
 клин - wedge, gusset
 облокачиваться - lean one's elbows
 вывинчивать - unscrew
@@ -7084,7 +6948,6 @@ glaze (глэйз) - глазурь
 могущественный - mighty powerful
 обозревать - survey, review
 вставной - put in
-молить - implore  entreat beseech
 метка-заполнитель - placeholder
 подагра - gout, podagra
 неистощимый - inexhaustible
@@ -7094,7 +6957,6 @@ glaze (глэйз) - глазурь
 дурацкий - foolish silly, fool's
 передатчик - transmitter
 тосканец - tuscan
-подмешивать - mix  adulterate
 обугливать - char
 принц - prince
 укомплектовывать - complete fill, supply
@@ -7160,7 +7022,6 @@ glaze (глэйз) - глазурь
 бейрут - beirut
 церемонный - ceremonious
 умерщвлять - kill destroy, mortify
-сообщать - communicate  report, inform, impart
 николай - Nicholas
 сатирический - satirical
 броква - rutabaga
@@ -7191,7 +7052,6 @@ glaze (глэйз) - глазурь
 хоронить - bury
 фарс - farce
 хитрец - cunning fellow dodger
-стремиться - aspire  strive, rush
 триста - three hundred
 грива - mane
 умалчивать - pass over in silence
@@ -7312,7 +7172,6 @@ glaze (глэйз) - глазурь
 полезные ископаемые - treasures of the soil
 австрийский - Austrian
 зашнуровать - lace
-напоминать - remind  dun
 клик - cry shout, shriek
 припадание - crouch
 бляха - metal plate badge
@@ -7398,7 +7257,6 @@ glaze (глэйз) - глазурь
 лудить - tin
 сквер - square park
 посредник - mediator intermediary middleman
-расторгать - break  annul, dissolve sever
 каверзный - tricky
 ударный - percussion, percussive
 происшествие - incident occurrence event
@@ -7613,7 +7471,6 @@ glaze (глэйз) - глазурь
 ежемесячный - monthly
 упрощать - simplify
 лавровый - laurel
-сходство - similarity  likeness
 метионин - methionine
 напыщенность - bombast, flatulence
 загородка - fence enclosure, partition
@@ -7633,7 +7490,6 @@ glaze (глэйз) - глазурь
 толстяк - fat man
 сверлильный - drilling
 телесный - corporal, corporeal, flesh-colored
-закричать - cry  shout, scream
 разносчик - peddler hawker, boy man, messenger
 испытующий - searching
 эпидемия - epidemic
@@ -7688,12 +7544,10 @@ glaze (глэйз) - глазурь
 ведомость - list roll, bulletin
 вымокать - wet through get wet
 предотвращать - avert prevent
-вглядеться - peer  look narrowly
 свинарник - pigsty
 гепард - cheetah
 неуместность - impropriety, inaptitude
 запачкать - soil
-прогулять - shirk  play truant
 египетский - Egyptian
 правка - proofreading, stropping
 неограниченный - absolute, illimitable, indefinite
@@ -7789,7 +7643,6 @@ glaze (глэйз) - глазурь
 посреди - amid in the middle
 несостоятельный - needy, insolvent, unsound baseless
 поручить - charge, commission bid tell, entrust
-пробежать - run  pass, cover, skim
 бронепоезд - armored train
 сферический - globular, spheric, spherical
 также не - neither nor
@@ -7833,7 +7686,6 @@ glaze (глэйз) - глазурь
 мастерской - masterly
 поступить на военную службу - enlist join
 обилие - abundance wealth
-разговаривать - talk  converse speak
 метель - snowstorm
 ямочка - dimple
 прополоскать - rinse, gargle
@@ -7843,7 +7695,6 @@ glaze (глэйз) - глазурь
 волокнистый - fibrous
 одержимость - obsession
 протяжный - drawling lingering
-пробегать - run  pass, cover, skim
 трюм - hold
 перепел - quail
 закипание - simmer
@@ -7874,7 +7725,6 @@ glaze (глэйз) - глазурь
 аквариум - aquarium
 откровение - revelation
 прихоть - whim freak
-профессия - profession  calling trade
 коала - koala
 кадриль - quadrille
 балл - grade mark, point
@@ -7911,8 +7761,6 @@ glaze (глэйз) - глазурь
 малообщительный - unsociable
 оставшийся - residuary
 милостыня - alms
-закупить - buy  purchase
-закупорить - cork  bung
 василий - Basil
 стог - stack rick
 промокательная бумага - blotting paper
@@ -8037,7 +7885,6 @@ glaze (глэйз) - глазурь
 затрепетать - tremble, quiver shiver, flicker, palpitate
 духовник - confessor
 папка - folder, card-board
-позаботиться - care  take care of look after, worry be anxious
 демон - daemon, demon, incubus
 лыжник - skier
 покров - cover, hearse cloth
@@ -8059,7 +7906,6 @@ glaze (глэйз) - глазурь
 гобелен - gobelin, tapestry
 рассрочка - instalments
 шиш - fig
-намек - allusion  hint
 дефис - hyphen
 обманщик - trickster
 непростительный - unpardonable
@@ -8075,7 +7921,6 @@ glaze (глэйз) - глазурь
 создаваться - arise form
 заносчивый - arrogant presumptuous
 барышничать - buy up practise usury
-уезжать - leave  go
 плетень - wicker fence
 кинематический - kinematic
 гадливый - squeamish
@@ -8127,7 +7972,6 @@ glaze (глэйз) - глазурь
 материнство - maternity
 спичка - match
 сбрасывать - throw off drop shed, discard
-прикладывать - apply  put, enclose, affix
 софья - Sophia
 гамак - hammock
 осложнять - complicate
@@ -8158,7 +8002,6 @@ glaze (глэйз) - глазурь
 рекорд - record
 философ - philosopher
 рубанок - plane
-уставить - place, cover  fill, fix
 флоэма - phloem
 утрата - loss
 теперь - now at present
@@ -8177,7 +8020,6 @@ glaze (глэйз) - глазурь
 искатель - finder, selector
 полый - cored, hollow
 язычник - pagan
-посодействовать - assist help cooperate, contribute  further promote
 приковать - chain fetter, arrest captivate
 бесовщина - devilry
 невыразительный - inexpressive
@@ -8218,7 +8060,6 @@ glaze (глэйз) - глазурь
 пересчитать - re-count, count
 хруст - crackle, crunch
 арифметический - arithmetic
-предугадывать - guess  foresee
 одесса - odessa
 настичь - overtake, find catch
 заколдовать - enchant, bewitch charm
@@ -8275,7 +8116,6 @@ glaze (глэйз) - глазурь
 иждивенец - dependent
 скатерть - tablecloth
 мексиканец - Mexican
-спрашивать - ask  inquire, demand, be taken to account
 отчалить - unmoor, push off, sail away
 рассвести - dawn
 согласованный - agreed, concerted, coordinate
@@ -8356,8 +8196,6 @@ glaze (глэйз) - глазурь
 разгибать - unbend straighten
 испарить - evaporate
 как сыр в масле - in clover
-напряжение - tension  strain exertion, effort, close attention
-надобность - need  necessity, affair matter
 игумен - abbot superior
 преднамеренный - premeditated deliberate
 принадлежащий - belonging
@@ -8434,7 +8272,6 @@ glaze (глэйз) - глазурь
 телефотография - telephotography
 колыбельная - lullaby
 благодать - blessing
-рассвет - dawn  daybreak
 сборник - collection, symposium
 дурманить - stupefy
 скоба - cramp
@@ -8471,9 +8308,7 @@ glaze (глэйз) - глазурь
 сосулька - icicle
 лотерея - lottery
 вчерне - in the rough, in a draft
-поздравлять - congratulate  wish, send one's compliments
 откровенный - frank candid open outspoken
-ошибка - mistake  error fault
 стокгольм - Stockholm
 провялить - dry sun
 близкий - near close
@@ -8584,7 +8419,6 @@ glaze (глэйз) - глазурь
 ходульный - stilted
 подснежник - snowdrop
 неприступный - inaccessible, impregnable, unapproachable haughty
-пастух - herder  shepherd
 одеревенеть - stiffen, grow numb
 гладиолус - gladiola, gladiolus
 отпирательство - disavowel
@@ -8735,7 +8569,6 @@ glaze (глэйз) - глазурь
 массив - massif
 повышение - rise, promotion
 на предмет - for the purpose of
-залеживаться - lie long  stale
 развинчивать - unscrew
 радушие - kindliness, hospitality
 фтор - fluor, fluorine
@@ -8748,9 +8581,7 @@ glaze (глэйз) - глазурь
 лохматый - shaggy disheveled
 чиновник - official, bureaucrat
 непредубежденный - unbiased
-разгораться - kindle  flame blaze up
 простаивать - stand, stay
-загрязнять - soil pollute  infect
 ввязываться - meddle interfere, get involved
 во избежание - to avoid
 украшать - adorn, decorate, trim, embellish
@@ -8933,7 +8764,6 @@ glaze (глэйз) - глазурь
 мелочный мелочной - petty paltry
 коктейль - cocktail
 бубен - tambourine
-пресыщать - surfeit  satiate
 конденсат - condensate
 слой - layer stratum, coat
 разрозненный - odd, isolated
@@ -9122,7 +8952,6 @@ glaze (глэйз) - глазурь
 купель - font
 программист - programmer
 опытный - experiment, empirical, experienced
-предусматривать - foresee, provide  stipulate
 выкормить - bring up rear breed
 зарождающийся - incipient
 шлаковый - slag
@@ -9140,7 +8969,6 @@ glaze (глэйз) - глазурь
 озерный - lacustrine
 истолочь - pound
 кепи - cap
-пролететь - fly  pass
 крылатый - winged
 зашифровывать - cipher, encipher
 волокитство - flirtation
@@ -9232,13 +9060,11 @@ glaze (глэйз) - глазурь
 папский - apostolic, papal, popish
 числовой - numeral, numerical
 брыкнуть - kick
-скучать - be bored, long  miss
 сурьма - antimony
 переиздать - republish
 проблематичный - problematic
 держать нос по ветру - be a timeserver
 сутолока - turmoil
-сосчитать - count, consider regard  hold think
 обьявление - announcement notice, advertisement, declaration
 кровеносный - blood
 арестованный - remand
@@ -9255,7 +9081,6 @@ glaze (глэйз) - глазурь
 буквальный - literal verbal
 катастрофа - catastrophe
 предназначить - destine
-томиться - pine  languish
 приставка - prefix
 лосьон - lotion
 шелест - rustle
@@ -9382,7 +9207,6 @@ glaze (глэйз) - глазурь
 полоз - runner
 помолвка - betrothal engagement
 почетный - honorary, honorable, of honor
-клубить - puff  whirl coil
 измеритель - meter measure measuring instrument
 вечерняя заря - evening glow
 военно-морской флот - navy
@@ -9408,7 +9232,6 @@ glaze (глэйз) - глазурь
 сообразоваться - conform
 сертификат - certificate
 китобой - whaler
-жилистый - sinewy stringy  wiry
 лепта - mite
 оранжерея - greenhouse
 вольнослушатель - auditor irregular student
@@ -9428,7 +9251,6 @@ glaze (глэйз) - глазурь
 регулярный - regular
 бедуин - bedouin
 безделье - idleness
-огорчать - grieve  afflict vex distress
 заменимый - replaceable exchangeable
 за счет - at the expense
 прочить - designate
@@ -9449,7 +9271,6 @@ glaze (глэйз) - глазурь
 усмехаться - smile grin
 отсекать - cut off
 сгребать - rake up, shovel
-просачиваться - ooze  percolate
 продлевать - prolong
 некстати - inopportunely, inappropriately malapropos off the point
 колчедан - pyrites
@@ -9479,7 +9300,6 @@ glaze (глэйз) - глазурь
 заручаться - secure
 предыдущий - preceding previous
 сфера - sphere, field realm
-спрятать - hide  conceal
 турник - horizontal bar
 причинить - cause do
 снежный ком - snowball
@@ -9516,7 +9336,6 @@ glaze (глэйз) - глазурь
 криволинейный - curvilinear
 интимный - intimate
 путешественник - traveler
-увольнять - dismiss, give, dispense  spare
 раздевальня - checkroom cloakroom
 подделать - forge
 кушетка - lounge
@@ -9547,7 +9366,6 @@ glaze (глэйз) - глазурь
 тоскующий - wistful
 изьян - defect, stain, loss
 самарий - samarium
-восхищаться - be delighted  admire
 дешевое - brummagem
 онежское озеро - Lake Onega
 лентяйничанье - loll
@@ -9561,7 +9379,6 @@ glaze (глэйз) - глазурь
 обсидиан - obsidian
 предвкусить - foretaste
 невральный - neural
-среди - among, in the middle  amid
 господский - seignorial lord's master's, manor
 фонематический - phonemic
 устранить - remove, eliminate
@@ -9603,7 +9420,6 @@ glaze (глэйз) - глазурь
 поднять на смех - ridicule
 тревога - alarm
 конструкция - design, construction
-бесплатный - free  gratuitous
 приобщиться - join
 напиваться - drink quench one's thirst have enough, get drunk
 неведомый - unknown
@@ -9643,7 +9459,6 @@ glaze (глэйз) - глазурь
 затвердить - memorize learn
 динамомашина - dynamo
 занятый - occupied busy engaged
-отгрызать - gnaw  pick
 однорукий - one-armed
 обмазывать - besmear, plaster coat cement
 родительский - parental
@@ -9674,7 +9489,6 @@ glaze (глэйз) - глазурь
 безбородый - beardless
 подстилать - spread
 притеснитель - oppressor
-отчаяться - despair  despond
 малосодержательный - vapid
 библиотека - library
 уложить - put, lay, pack, place, cover
@@ -9699,7 +9513,6 @@ glaze (глэйз) - глазурь
 обвинение - accusation charge, indictment, prosecution
 ловля - catching, fishing
 прослойка - streak layer
-питать - nourish  feed, cherish  bear
 барыня - lady, mistress, madam ma'am
 полевой бинокль - field glass
 недуг - ailment infirmity
@@ -9712,7 +9525,6 @@ glaze (глэйз) - глазурь
 бродяга - tramp vagabond
 омылять - saponify
 молиться - pray
-питьевой - drinking  drinkable
 строка - line
 развращать - deprave debauch corrupt
 красота - beauty
@@ -9775,7 +9587,6 @@ glaze (глэйз) - глазурь
 водоросли - algae
 петух - rooster cock
 перемешать - mix, confuse
-выиграть - win  gain benefit
 вершина - peak summit
 акрополь - acropolis
 жуть - dismay dread
@@ -9794,7 +9605,6 @@ glaze (глэйз) - глазурь
 постоянство - constancy
 яхта - yacht
 прямоугольный - rectangular
-приколотить - nail  fasten
 расцарапывать - scratch
 уклад - mode way, form
 машина - car, machine
@@ -10004,7 +9814,6 @@ glaze (глэйз) - глазурь
 ароматический - aromatic fragrant
 неискренний - insincere
 корчиться - squirm, writhe
-единоличный - individual  personal
 сонный - sleeping, sleepy drowsy, soporific
 интернационал - International
 фагоцит - phagocyte
@@ -10087,7 +9896,6 @@ glaze (глэйз) - глазурь
 португалия - Portugal
 повелительный - imperative
 наморщить - wrinkle frown, distort
-высиживать - sit  stay, hatch
 растоптать - tread down
 информбюро - Information Bureau Cominform
 уроженец - native
@@ -10146,7 +9954,6 @@ glaze (глэйз) - глазурь
 уставляться - stare
 материковый - continental
 фольклорный - folklore
-принадлежать - belong  pertain
 челка - quiff
 подвергаться - go through, incur
 зачатие - conception
@@ -10167,7 +9974,6 @@ glaze (глэйз) - глазурь
 настояние - insistence urgent request
 выбывать - leave withdraw drop out
 исполнительный комитет - executive committee
-необходимость - necessity  need
 неяркий - dull dim, mediocre
 насидеть - brood hatch
 побои - whipping
@@ -10192,7 +9998,6 @@ glaze (глэйз) - глазурь
 афанасий - Athanasius
 смирно - shun
 поговаривать - speak, say
-обрубать - hew  lop
 тесто - dough paste
 коммодор - commodore
 вальсировать - waltz
@@ -10213,7 +10018,6 @@ glaze (глэйз) - глазурь
 поприще - field
 недалекий - near close, short, not far, recent, dull stupid
 помериться - cope try conclusions with
-обрубить - hew  lop
 панда - panda
 регалии - regalia
 чтение - reading, recital
@@ -10316,7 +10120,6 @@ glaze (глэйз) - глазурь
 фотограф - photographer
 отклонение - deviation deflection, digression, rejection
 узы - bonds ties
-доводить - see, lead, bring, drive  make
 милиционер - militiaman, policeman
 эгоист - egoist
 поголовно - without exception
@@ -10357,7 +10160,6 @@ glaze (глэйз) - глазурь
 затапливать - light a fire, flood, sink
 чешуйчатый - scaly, squamous
 перерастать - grow develop, overgrow
-разлучать - separate  part
 основанный - founded
 молитвенник - prayer book
 должностной - official
@@ -10378,7 +10180,6 @@ glaze (глэйз) - глазурь
 кудахтанье - cluck
 материалистический - materialistic
 повседневный - everyday, daily
-пасти - graze  pasture
 насытить - satisfy, saturate
 потасовка - scuffle, thrashing
 мечтательный - dreamy
@@ -10561,7 +10362,6 @@ glaze (глэйз) - глазурь
 мускулатура - musculature
 наотрез - bluntly categorically
 иезуит - Jesuit
-прогуливать - shirk  play truant
 похороны - funeral burial
 пристойность - propriety
 удаляться - retire withdraw, move away
@@ -10571,9 +10371,7 @@ glaze (глэйз) - глазурь
 непроизвольный - involuntary
 чертовский - devilish
 ремень - strap, belt
-уехать - leave  go
 переносица - bridge
-пылать - blaze flare  flame, glow burn, rage
 остричь - cut, crop, shear, pare
 наперстянка - digitalis, foxglove
 английская булавка - safety pin
@@ -10593,7 +10391,6 @@ glaze (глэйз) - глазурь
 сразить - smite, overwhelm, overtake
 компендиум - compendium
 калькутта - calcutta
-намекать - allude  hint
 взбудоражить - excite
 витой - coiled
 кусковой - lump
@@ -10661,7 +10458,6 @@ glaze (глэйз) - глазурь
 лачуга - hovel hut
 без чувств - unconscious senseless
 эксплуататор - exploiter
-налагать - lay  apply, put  set, impose, leave, fill, pack load
 понтификат - pontificate
 аполитичный - indifferent to politics
 вышка - tower
@@ -10825,7 +10621,6 @@ glaze (глэйз) - глазурь
 вихрь - whirlwind
 водворять - settle, install, establish
 перенос - transfer carrying over, sum carried over, syllabification
-раскидывать - spread, throw out, pitch  set up
 загробный мир - the other world
 накипь - scum, scale deposit
 издалека - from afar, afar off
@@ -10847,7 +10642,6 @@ glaze (глэйз) - глазурь
 гортань - larynx
 бедняга - poor fellow wretch
 заманить - lure decoy entice
-сознать - realize  see
 простота - simplicity, naivete', silliness
 экспансивный - effusive, expansive
 демократия - democracy
@@ -10888,7 +10682,6 @@ glaze (глэйз) - глазурь
 триумф - triumph
 овод - gadfly
 чудесный - wonderful marvelous, miraculous
-к тому  - in addition  moreover, add to this
 сбыть - sell market, get rid of, fall
 необратимый - irreversible
 перигелий - perihelion
@@ -10897,12 +10690,10 @@ glaze (глэйз) - глазурь
 андрей - Andrew
 правосудие - justice
 пенсия - pension
-плоский - flat  plain level
 костюмированный бал - fancy ball
 мозжечок - cerebellum
 производительный - productive
 изложить - state set forth expound expose
-молебен - thanksgiving  Te Deum
 глазной врач - oculist
 непропеченный - soggy
 программирование - programming
@@ -10920,11 +10711,9 @@ glaze (глэйз) - глазурь
 авторское право - copyright
 вслед - after behind following
 сема - seme
-распасться - fall to pieces, decay, disintegrate, break up  split
 телега - cart telega
 учреждать - found constitute, establish introduce
 албанка - Albanian
-разлучить - separate  part
 приладить - fit
 анти - anti
 палисадник - front garden
@@ -11038,7 +10827,6 @@ glaze (глэйз) - глазурь
 выполнимый - doable, manageable
 поштучно - apiece
 между прочим - by the way incidentally, among other things
-переработка - working  processing, remaking
 ювелирный - jeweller'
 залив - gulf bay
 хождение - going walking, circulation
@@ -11110,7 +10898,6 @@ glaze (глэйз) - глазурь
 заповедный - forbidden reserved, secret, dear, intimate inmost
 синтез - synthesis
 графит - graphite
-содействовать - assist help cooperate, contribute  further promote
 хрусталь - crystal
 декольтированный - low-necked
 начальник - chief, superintendent, warden
@@ -11189,7 +10976,6 @@ glaze (глэйз) - глазурь
 олененок - fawn
 рекордсменка - champion
 приключение - adventure
-семилетний - seven-year  of seven
 опаловый - opalescent
 ельник - fir wood
 пожертвование - donation
@@ -11233,7 +11019,6 @@ glaze (глэйз) - глазурь
 стихотворение - poem
 досыта - one's fill
 колхозница - collective farmer
-отьезжать - drive  depart
 пристройка - addition, annex
 воспринимать - take, conceive
 латышка - Lett
@@ -11380,8 +11165,6 @@ glaze (глэйз) - глазурь
 слабость - weakness, infirmity
 личинка - larva, maggot
 благоухающий - odoriferous, odorous
-ухаживать - nurse look after, court  woo
-неспособный - incapable  unfit
 отсадка - jigging
 навык - experience skill, habit
 по правде говоря - to tell the truth
@@ -11406,7 +11189,6 @@ glaze (глэйз) - глазурь
 заклепывать - rivet
 набор - enlistment levy, enrolment, set, typesetting, taking
 домашний стол - plain fare
-шкура - skin  hide
 звонок - bell, ring, the bell rings
 хозяйка - mistress, landlady, hostess, housewife
 китобойный - whaler
@@ -11518,7 +11300,6 @@ glaze (глэйз) - глазурь
 боком - sideways
 чугунный - cast-iron
 оснащение - equipment
-воспылать - blaze flare  flame, glow burn, rage
 совершеннолетний - of age
 оперившийся - fledged
 стряхнуть - shake off
@@ -11600,7 +11381,6 @@ glaze (глэйз) - глазурь
 бессердечный - heartless unfeeling callous
 кабриолет - gig
 святоша - hypocrite
-шарахаться - rush  recoil, shy, plop
 взбираться - climb
 промысел - trade business, field, works
 мышление - thought thinking
@@ -11609,7 +11389,6 @@ glaze (глэйз) - глазурь
 обворожительный - charming fascinating
 повинность - duty
 самодвижущийся - automobile
-окончание - end close termination completion  conclusion
 рекрут - dogface, rookie
 шпалера - trellis, lane
 нектар - nectar
@@ -11637,7 +11416,6 @@ glaze (глэйз) - глазурь
 копейка - kopeck
 оскалить - show
 венера - venus
-звонить - ring  chime peal, telephone call up
 шах - shah
 трусики - trunks shorts
 избирательный участок - polling place
@@ -11754,7 +11532,6 @@ glaze (глэйз) - глазурь
 вступление - entry entrance, accession, beginning, introduction
 обратно - back, conversely
 несовершенолетие - infancy
-усмотрение - discretion  judgment
 цыпленок - chicken
 девчонка-сорванец - hoyden
 высеребрить - silver
@@ -11841,7 +11618,6 @@ glaze (глэйз) - глазурь
 откуда ни возьмись - all of a sudden
 надломать - crack break, shatter
 президиум - presidium
-посягнуть - encroach  attempt
 информационный - informative
 предместье - suburb
 пористость - porosity
@@ -11864,7 +11640,6 @@ glaze (глэйз) - глазурь
 ожерелье - necklace
 терн - sloe
 просушивать - dry
-равновесие - balance  equilibrium
 разъезд - turnout
 ползать - creep crawl
 расследование - investigation inquiry into
@@ -11932,7 +11707,6 @@ glaze (глэйз) - глазурь
 изразец - tile
 шанс - chance prospect
 переиначить - alter modify, distort
-заботиться - care  take care of look after, worry be anxious
 карательный - punitive
 топаз - topaz
 джоуль - joule
@@ -11951,16 +11725,13 @@ glaze (глэйз) - глазурь
 супружество - matrimony wedlock
 румяна - rouge
 слоистый - stratiform, flaky
-тухлый - bad  rotten
 декабрь - December
 приверженец - adherent
 караулить - guard watch
 откопать - dig up unearth
-договорить - finish  speak
 чрево - womb
 мантисса - mantissa
 зяблик - chaffinch
-обмести - sweep  dust
 пастернак - parsnip
 рейн - Rhine
 вшивать - sew in
@@ -12049,7 +11820,6 @@ glaze (глэйз) - глазурь
 постель - bed
 комплекс - complex
 баронесса - baroness
-прислуживать - wait on  serve
 поступательный - progressive
 спартанский - spartan
 алексей - Alexis
@@ -12071,7 +11841,6 @@ glaze (глэйз) - глазурь
 немезида - nemesis
 заволочь - cover overcast, get cloudy
 возрасти - grow up, increase rise
-упрочивать - consolidate  stabilize
 конвоировать - convoy
 деликатесы - delicatessen
 статистический - statistical
@@ -12097,7 +11866,6 @@ glaze (глэйз) - глазурь
 строптивый - obstinate refractory
 хвалить - praise
 редко - rarely, seldom
-обметать - sweep  dust
 опущение - omission
 очистить - clean, clear, peel, purify, evacuate quit, empty
 писание - writing, Scripture
@@ -12199,7 +11967,6 @@ glaze (глэйз) - глазурь
 образование - formation, constitution, education
 излучить - radiate
 нарцисс - narcissus
-договариваться - agree  arrange
 весить - weigh
 харчевня - tavern
 жестокий - cruel, terrible dreadful fierce grim, rigorous violent
@@ -12211,14 +11978,12 @@ glaze (глэйз) - глазурь
 вгибать - inflect
 насест - roost
 танк - tank
-трещина - split  crack cleft crevice fissure, chap
 заблеять - bleat
 взыскание - levy collecting, punishment reprimand
 отмерять - measure
 пятак - five-kopeck coin
 вымащивать - pave
 мочь - could
-искривлять - bend  crook, distort disfigure
 своевременный - timely
 руна - rune
 поляриметр - polarimeter
@@ -12445,7 +12210,6 @@ glaze (глэйз) - глазурь
 упражнять - exercise
 ограждение - enclosure, protection
 обеднеть - grow poor
-затекать - flow, swell, be numb asleep  bloodshot
 поминутно - every minute, constantly
 викторианский - victorian
 погибнуть - perish
@@ -12462,7 +12226,6 @@ glaze (глэйз) - глазурь
 бухгалтер - bookkeeper
 отеческий - fatherly, paternal
 превратность - vicissitude
-дремать - doze  slumber
 преподавать - teach
 развеваться - flutter, stream
 царствовать - reign rule, prevail
@@ -12610,7 +12373,6 @@ glaze (глэйз) - глазурь
 лазить - climb, creep
 серый - gray, grey
 вычеркнуть - strike out obliterate
-завидовать - envy  be envious
 обнять - embrace hug clasp
 бежевый - beige
 прицепка - coupling
@@ -12677,7 +12439,6 @@ glaze (глэйз) - глазурь
 бифштекс - steak
 выполоскать - rinse, gargle
 вулканизм - volcanism
-урожайность - yield  productivity
 отопление - heating
 топор - ax
 сани - sled
@@ -12763,7 +12524,6 @@ glaze (глэйз) - глазурь
 припасы - supplies stores
 душ - shower, douche
 гляди - lo
-пересылать - send  transmit, forward
 мода - fashion vogue
 безличный - impersonal
 сочувствующий - sympathizer
@@ -12879,7 +12639,6 @@ glaze (глэйз) - глазурь
 запугать - intimidate
 налетать - fly, swoop down, raid attack, fall, rush squall
 отмеривать - measure
-раскланяться - bow  greet, take leave
 пояснительный - explanatory
 твердить - reiterate repeat, talk, practice
 отомкнуть - unlock open
@@ -12962,8 +12721,6 @@ glaze (глэйз) - глазурь
 нагрузить - load embark
 бессознательный - unconscious
 музей - museum
-лакомиться - enjoy relish  eat with delight, be fond of dainties
-кроме - except besides  apart from, but
 пятнышко - speck, speckle
 калория - calorie
 рычание - growl, snarl
@@ -13034,7 +12791,6 @@ glaze (глэйз) - глазурь
 профилактический - prophylactic
 подсказывать - prompt
 достоинство - dignity, merit advantage, worth value
-желать - wish  desire, love
 взрывной - explosive
 летать - fly
 рукоятка - haft, hilt, manubrium, stele
@@ -13146,7 +12902,6 @@ glaze (глэйз) - глазурь
 прирожденный - born
 вагон - car
 раздвоиться - bifurcate
-обьявлять - declare  tell, announce proclaim, advertise, express
 толстокожий - thick-skinned
 одушевить - animate inspire
 мертвый - dead
@@ -13232,7 +12987,6 @@ glaze (глэйз) - глазурь
 окуляр - eyepiece
 отпить - drink
 наседать - set, sit down, cover, press
-зерно - grain  corn seed
 набить - stuff fill, fix on, shoot, print
 пробег - run race
 фотоаппарат - camera
@@ -13498,7 +13252,6 @@ glaze (глэйз) - глазурь
 василек - cornflower
 галл - gaul
 младенческий - infantile, infantine
-уставлять - place, cover  fill, fix
 торговаться - bargain
 караван - caravan
 греческий - Greek
@@ -13577,7 +13330,6 @@ glaze (глэйз) - глазурь
 невыносимый - unbearable intolerable
 приносить - bring, yield, make
 разыскивать - seek search
-размышление - reflection  thought
 сьежиться - shrink, be shy
 бутылочка - small bottle
 разный - various different diverse
@@ -13629,7 +13381,6 @@ glaze (глэйз) - глазурь
 пропитывать - soak
 теплая встреча - warm welcome
 довольствие - ration allowance
-киносьемка - shooting  filming
 синеватый - bluish
 пролог - prologue
 химиотерапия - chemotherapy
@@ -13651,7 +13402,6 @@ glaze (глэйз) - глазурь
 каким образом - how
 пелена - shroud
 метаморфоза - metamorphosis
-переработать - work  process, remake
 зебра - zebra
 намокать - get wet
 видоизменять - modify, transfigure
@@ -13698,7 +13448,6 @@ glaze (глэйз) - глазурь
 заросли - spinney, thicket
 добрый вечер - good evening!
 ион - ion
-разрезать - cut  slit
 суслик - gopher, suslik
 вращение - rotation
 баллон - balloon
@@ -13729,7 +13478,6 @@ glaze (глэйз) - глазурь
 преобразовывать - reform reorganize, transform
 столовый - table, dinner
 подсчет - calculation computation cast
-прилагать - enclose, apply, take  make
 стремительность - dash, impetuosity
 омолаживать - rejuvenate
 опознать - identify
@@ -13737,7 +13485,6 @@ glaze (глэйз) - глазурь
 тискать - squeeze press, print
 грубиян - chuff, churl, curmudgeon, tike, twerp
 добавочный - accessory, adventitious, appendicular, plus
-ускользнуть - slip  escape
 кисловатый - sourish
 лукавить - dissemble dodge
 картотека - card index
@@ -13779,7 +13526,6 @@ glaze (глэйз) - глазурь
 одинаковый - equal identical the same
 энциклопедический - encyclopedic
 юмористический - humorous, comic
-укусить - bite  sting
 опьянеть - get drunk
 бескровие - anemia
 панацея - panacea
@@ -13863,7 +13609,6 @@ glaze (глэйз) - глазурь
 разграничение - delimitation
 радиотелеграф - radiotelegraph
 задеть за больное место - touch on the raw
-затравливать - bait  course chase down
 глубокоуважаемый - dear
 выбежать - run out
 раздваивать - bifurcate
@@ -13949,7 +13694,6 @@ glaze (глэйз) - глазурь
 прибрать к рукам - appropriate
 смола - resin, pitch, tar
 сахарная болезнь - diabetes
-левый - left  left-hand, wrong
 доброжелательный - benevolent
 состязаться - compete vie contend
 гражданин - citizen
@@ -13970,7 +13714,6 @@ glaze (глэйз) - глазурь
 информировать - inform
 аккорд - chord
 озлобление - exasperation
-одержимый - obsessed  afflicted
 окликать - call hail
 мазь - ointment, grease
 виселица - gallows gibbet
@@ -14005,7 +13748,6 @@ glaze (глэйз) - глазурь
 резон - reason
 платеж - payment
 хорошеть - grow prettier
-доливать - fill  add
 дефицит - deficit
 камелия - camellia
 бессчетный - innumerable
@@ -14144,7 +13886,6 @@ glaze (глэйз) - глазурь
 цикл - cycle, course set
 бездушный - soulless, heartless
 расформировывать - deactivate, disband, disembody
-переговорить - talk over  discuss
 олений - cervine, reindeer
 аккомпанировать - accompany
 втулка - plug
@@ -14197,7 +13938,6 @@ glaze (глэйз) - глазурь
 вогнутый - concave, dished
 педиатр - pediatrician, pediatrist
 вист - whist
-председательствовать - preside  be in the chair
 кредитор - creditor
 недобросовестный - unfair, unprincipled, careless
 цитировать - quote
@@ -14218,7 +13958,6 @@ glaze (глэйз) - глазурь
 глазго - glasgow
 несчастливый - infelicitous
 снасти - tackle
-смотря - it depends  according
 опрометчивый - rash precipitate
 шхуна - schooner
 несколько - a few some several, somewhat
@@ -14342,7 +14081,6 @@ glaze (глэйз) - глазурь
 раскутать - unwind unwrap
 постановщик - stage manager director
 пещеристый - cavernous
-напомнить - remind  dun
 резец - incisor
 подзорная труба - spyglass
 задник - backdrop
@@ -14469,7 +14207,6 @@ glaze (глэйз) - глазурь
 девятьсот - nine hundred
 забредить - rave talk deliriously
 лама - lama, llama
-заграждать - block  bar
 шпинат - spinach
 оледенеть - freeze ice, grow numb, chill
 облава - battue, raid
@@ -14620,7 +14357,6 @@ glaze (глэйз) - глазурь
 шнырять - poke about
 сушка - drying, ring-shaped cracknel
 мракобесие - obscurantism
-натравить - set  incite
 добираться - get to reach
 судак - pike perch
 приветливый - affable
@@ -14654,7 +14390,6 @@ glaze (глэйз) - глазурь
 грешник - sinner
 банда - gang
 глухонемой - deaf-mute
-вырезка - cutting  clipping, carving, engraving, tenderloin
 перешивать - make over alter
 конспект - conspectus, epitome, precis
 суматоха - turmoil fuss
@@ -14693,7 +14428,6 @@ glaze (глэйз) - глазурь
 подлетать - fly
 краевой - marginal
 вилы - pitchfork
-отгрызть - gnaw  pick
 шило - awl, bodkin, bradawl, prod
 агрессия - aggression
 приспешник - accomplice
@@ -14808,7 +14542,6 @@ glaze (глэйз) - глазурь
 краденый - stolen
 безудержный - unrestrained, impetuous
 макака - macaque, toque
-предусмотреть - foresee, provide  stipulate
 порабощать - enslave subjugate
 изведывать - learn know see, experience
 оплодотворить - fertilize fecundate
@@ -14860,7 +14593,6 @@ glaze (глэйз) - глазурь
 польский - Polish
 навязывать - impose, obtrude
 селен - selenium
-бегство - flight  escape stampede
 масть - color, suit
 прибить - fasten nail, beat, throw
 переброска - transference
@@ -14902,7 +14634,6 @@ glaze (глэйз) - глазурь
 забрюзжать - grumble growl grouch
 поплавок - float
 мещанский - bourgeois Philistine
-высидеть - sit  stay, hatch
 отмерить - measure
 пунический - punic
 ювелир - jeweller
@@ -14920,16 +14651,13 @@ glaze (глэйз) - глазурь
 запросто - plainly unceremoniously
 яркий - bright
 акционерный - joint-stock
-участие - participation, interest  sympathy
 обладание - possession
 середина - middle, center, mean
 перепродавать - resell
 танцевать - dance
 неблагоприятный - unfavorable negative
-переполнять - overfill  cram, overcrowd
 одер - oder
 привлекательный - attractive
-втройне - three times  trebly
 дешеветь - cheapen become cheaper
 острога - gaff, leister
 обрекать - doom
@@ -14947,7 +14675,6 @@ glaze (глэйз) - глазурь
 переводчица - translator, interpreter
 откачать - pump out
 оттуда - from there
-поддакнуть - say yes  consent
 отцовский - paternal, fatherly
 умеренный - moderate temperate
 атрибут - apanage, appanage
@@ -15020,7 +14747,6 @@ glaze (глэйз) - глазурь
 мгла - darkness, mist haze
 богохульство - blasphemy
 не раз - repeatedly
-пахать - plow  till
 взбегать - run up
 балагурить - joke crack jokes
 пума - cougar, puma
@@ -15048,7 +14774,6 @@ glaze (глэйз) - глазурь
 всенародно - in public
 так ему и надо - it serves him right
 стриженый - bobbed short-haired, shorn, trimmed
-жадный - greedy  avaricious
 савояр - savoyard
 провод - wire line, cable, lead
 монооксид - monoxide
@@ -15083,7 +14808,6 @@ glaze (глэйз) - глазурь
 вынашивать - wear out, evolve bring forth, train, nurse
 покидать - leave quit, abandon desert
 высококачественный - high quality
-каркнуть - croak  caw
 обычный - customary usual habitual
 кочевник - nomad
 мелодраматический - melodramatic, transpontine
@@ -15094,7 +14818,6 @@ glaze (глэйз) - глазурь
 нашептывать - earwig
 брать боем - take by assault
 до конца - completely
-отчаиваться - despair  despond
 ознаменовать - mark commemorate celebrate
 молодеть - grow younger
 колос - ear
@@ -15113,7 +14836,6 @@ glaze (глэйз) - глазурь
 можжевельник - juniper
 спасение - rescue, redemption
 графин - decanter carafe
-искусственный - artificial, false  imitation
 католичка - Catholic
 метаморфоз - metamorphose
 вспрыскивать - sprinkle, wet, inject
@@ -15182,7 +14904,6 @@ glaze (глэйз) - глазурь
 барс - panther
 шрам - scar
 самообладание - self-control
-долговечный - perennial  durable
 здравствуй - hello! hi! good morning!, how do you do?
 перелезать - climb over
 рыскать - rove run about
@@ -15197,7 +14918,6 @@ glaze (глэйз) - глазурь
 посмертный - posthumous
 летаргический - lethargic
 представать - appear
-замахиваться - lift one's arm  threaten
 пестрый - variegated parti-colored motley, gay
 миссия - mission, legation
 челн - boat, canoe
@@ -15355,7 +15075,6 @@ glaze (глэйз) - глазурь
 кустарь - craftsman
 ругань - abuse
 доверенный - deputed, proxy, agent
-оберегать - guard  protect
 доказывать - prove, argue
 четверо - four
 двуствольное ружье - double-barreled gun
@@ -15436,7 +15155,6 @@ glaze (глэйз) - глазурь
 торжественный - solemn, festive, triumphant
 стержень - core, pivot
 трубчатый - tubular
-чернильница - inkwell  inkstand
 нищенский - beggarly
 надсмотрщик - supervisor
 как бы ни было - be that as it may
@@ -15535,7 +15253,6 @@ glaze (глэйз) - глазурь
 семисотый - seven hundredth
 уступ - ledge, projection, step, terrace
 излучение - emission, radiating
-долить - fill  add
 ресурсы - resources
 перечислять - enumerate
 канак - kanaka
@@ -15570,7 +15287,6 @@ glaze (глэйз) - глазурь
 составление - composition
 на сторону - abroad
 застегнуть - button, buckle clasp hook
-соответствовать - correspond conform  agree comply
 сброд - rabble riff-raff
 фактура - invoice
 лаос - laos
@@ -15578,7 +15294,6 @@ glaze (глэйз) - глазурь
 подушка - pillow, cushion pad
 стихия - element
 лишать жизни - commit murder
-убедить - convince  persuade
 толкучка - second-hand market
 запеть - start singing strike up
 приступать - set about start begin, proceed, approach
@@ -15629,14 +15344,12 @@ glaze (глэйз) - глазурь
 навязчивый - obsessive
 иглу - igloo
 обогатить - enrich
-срок - term  date deadline, time  period
 шмель - bumblebee
 исключено - impossible
 каракуль - astrakhan
 бредить - rave talk deliriously
 артерия - artery
 опера - opera
-издевательство - derision  scorn scoff
 интеграл - integral
 раскол - split schism
 балка - beam, hollow
@@ -15649,7 +15362,6 @@ glaze (глэйз) - глазурь
 фронтон - gable, pediment
 освободитель - liberator
 несменяемый - irremovable
-пообедать - have dinner  dine
 взморье - seashore seaside
 топливо - fuel
 свора - pack
@@ -15664,7 +15376,6 @@ glaze (глэйз) - глазурь
 отвечающий - respondent
 ленинградец - Leningrader
 пессимистический - pessimistic
-совершить - accomplish, commit, make, strike  effect, celebrate do
 доскональный - thorough
 монетный - monetary
 отсталость - backwardness
@@ -15723,8 +15434,6 @@ glaze (глэйз) - глазурь
 лепетать - babble prattle
 породистый - highbred
 жертвователь - donor
-вникать - penetrate  fathom
-дорогой - dear  expensive
 саботировать - sabotage, shirk
 испестрить - mottle speckle variegate, stud, interlard
 заворчать - grumble growl
@@ -15891,7 +15600,6 @@ glaze (глэйз) - глазурь
 мутный - feculent, roily, turbid
 горестный - sad sorrowful
 пировать - feast banquet
-допускать - admit  concede, allow, tolerate, suppose, make
 каноэ - canoe
 шерстяной - wool
 боты - overshoes
@@ -15921,7 +15629,6 @@ glaze (глэйз) - глазурь
 всезнающий - omniscient
 на меху - fur-lined
 телескоп - telescope
-закупать - buy  purchase
 рожь - rye
 прокармливать - support nourish, feed
 жираф - camelopard, giraffe
@@ -16071,7 +15778,6 @@ glaze (глэйз) - глазурь
 титулованный - titled, titular
 полька - Pole, polka
 уродование - deformation
-откликнуться - respond  answer, comment
 отразить - repel ward off, refute, reflect mirror
 дурачиться - fool play tricks
 замечать - notice, mark, observe remark, reprove
@@ -16101,7 +15807,6 @@ glaze (глэйз) - глазурь
 хорошенький - pretty
 вдумчивый - thoughtful
 плазма - plasma
-вдуматься - ponder  reflect  dive
 оперение - plumage
 холм - hill
 флот - fleet, marine, navy, force
@@ -16172,14 +15877,12 @@ glaze (глэйз) - глазурь
 непоправимый - irreparable
 погибший - lost
 более или менее - more or less
-обвертывать - wrap  envelop
 морщина - wrinkle
 покушаться - attempt, encroach
 музыковедение - musicology
 стыдить - shame make ashamed
 хихикать - chuckle giggle titter
 безвозвратный - irretrievable
-предупредить - forestall anticipate  prevent, warn, give notice
 аэропорт - airport
 снежинка - snowflake
 побрататься - fraternize
@@ -16246,7 +15949,6 @@ glaze (глэйз) - глазурь
 слуга - servant
 башка - coco, cocoanut, nob, noddle
 шарикоподшипник - ball bearing
-приколачивать - nail  fasten
 подшивать - sew on, hem, file
 размахнуть - swing sway dangle, brandish, gesticulate
 молекула - molecule
@@ -16258,7 +15960,6 @@ glaze (глэйз) - глазурь
 кулич - Easter cake
 баловень - darling pet
 мускус - musk
-нахватывать - snatch  pick up
 с первого взгляда - on the face of it, at once
 неукротимый - indomitable
 легион - legion
@@ -16306,7 +16007,6 @@ glaze (глэйз) - глазурь
 бритва - razor
 подшутить - play a trick
 при всем том - for all that
-проверять - examine check  control
 низвергнуть - throw
 барышник - forestaller, horsedealer
 склеенный - agglutinate
@@ -16323,7 +16023,6 @@ glaze (глэйз) - глазурь
 пол - flooring, sex
 пассажирский - passenger
 блаженство - bliss
-спросить - ask  inquire, demand, be taken to account
 лягушка - frog
 послушание - obedience
 гестапо - gestapo
@@ -16394,7 +16093,6 @@ glaze (глэйз) - глазурь
 шакал - jackal
 во всеуслышание - in public
 падать - fall, tumble
-допустить - admit  concede, allow, tolerate, suppose, make
 геоцентрический - geocentric
 пломбировать - seal
 понимаю - I see
@@ -16418,7 +16116,6 @@ glaze (глэйз) - глазурь
 старинный - ancient antique, old, longstanding
 шелуха - peel husk
 простуживать - chill
-совершенствовать - perfect  improve polish up
 полиция - police
 отдавливать - crush
 судостроение - shipbuilding
@@ -16551,7 +16248,6 @@ glaze (глэйз) - глазурь
 подножие - foot bottom, pedestal
 во-первых - first
 таращиться - goggle
-пресытить - surfeit  satiate
 натурщик - model
 драгоценности - jewelry
 контрибуция - contribution
@@ -16570,7 +16266,6 @@ glaze (глэйз) - глазурь
 убежище - shelter refuge, asylum
 заблуждающийся - aberrant, wrong-headed
 императорский - imperial
-разгореться - kindle  flame blaze up
 гидродинамический - hydrodynamic
 извилистый - winding tortuous
 полпред - ambassador
@@ -16625,7 +16320,6 @@ glaze (глэйз) - глазурь
 воссоединение - reunion
 хрипение - rattle
 бархатистый - velvety
-запинаться - stumble  falter, pause hesitate
 студеный - cold
 искромсать - hack mangle
 кафедра - platform pulpit lecturing desk, chair cathedra
@@ -16695,7 +16389,6 @@ glaze (глэйз) - глазурь
 скупость - avarice
 кровь - blood
 проспект - avenue, prospectus
-загромоздить - block  cumber crowd, overload
 таиться - hide
 театр - theater, theatre
 неистовствовать - rage
@@ -16833,7 +16526,6 @@ glaze (глэйз) - глазурь
 благозвучие - euphony sonority
 сочельник - Eve
 шефство - patronage sponsorship
-работать - work  function, labor toil, be open
 заседание - session, sitting
 бодрствующий - wakeful, waking
 морозный - frosty
@@ -16903,7 +16595,6 @@ glaze (глэйз) - глазурь
 древовидный - dendriform, dendritic, dendroid
 иной - other different, some many a
 тантал - tantalum, tantalus
-падкий - greedy  mad
 основоположник - founder
 инструмент - instrument
 прислонять - lean
@@ -16951,7 +16642,6 @@ glaze (глэйз) - глазурь
 законовед - jurist jurisprudent
 несовершенный - imperfect
 участвовать - participate take part
-запылать - blaze flare  flame, glow burn, rage
 раздвигать - part separate move apart, pull out
 китай - China
 шестеро - six
@@ -16962,7 +16652,6 @@ glaze (глэйз) - глазурь
 высохший - dried up withered
 протеже - protege
 рассказ - story tale narrative, short novel
-указание - instruction  direction, indication
 вдыхание - inhalation
 планировка - planning, leveling
 лисица - fox, tod
@@ -17062,7 +16751,6 @@ glaze (глэйз) - глазурь
 обгорать - scorch
 скручивание - torsion, wring
 местонахождение - location position
-позволение - permission  leave
 подкова - horseshoe
 ржавчина - rust
 лучина - chip spill
@@ -17084,7 +16772,6 @@ glaze (глэйз) - глазурь
 громкий - loud
 закабалить - enslave
 похвальный - creditable, laudable, meritorious, praiseworthy
-каркать - croak  caw
 проколоть - pierce stick stab
 насиживать - brood hatch
 симфония - symphony
@@ -17156,7 +16843,6 @@ glaze (глэйз) - глазурь
 отважный - valiant brave
 ушибить - hurt bruise
 сейсмограф - seismograph
-наслаждаться - enjoy  delight
 спереди - in front
 в то же время - at the same time
 штучный - piece
@@ -17239,7 +16925,6 @@ glaze (глэйз) - глазурь
 этнический - ethnic, ethnical
 портальный - gantry, portal
 боксит - bauxite
-пролетать - fly  pass
 передел - repartition
 физкультура - physical culture, gymnastics
 возникновение - rise origin
@@ -17264,7 +16949,6 @@ glaze (глэйз) - глазурь
 тесный - narrow, tight, close, intimate
 лейка - watering pot can
 в недоумении - at a loss
-порука - bail  security, guarantee, responsibility
 испечь - bake, scorch
 выуживать - fish out
 моховой - mossy
@@ -17280,7 +16964,6 @@ glaze (глэйз) - глазурь
 обедня - mass
 предплюсна - instep
 мтс - , machine and tractor station
-древний - ancient  antique, old
 выправка - correction, carriage
 погода - weather
 укрепление - bastion, consolidation
@@ -17302,7 +16985,6 @@ glaze (глэйз) - глазурь
 раздражить - irritate provoke, vex annoy
 грязезащитное крыло - fender mudguard
 бар - saloon bar
-дарить - give  present
 несоответствие - discrepancy
 превосходить - excel surpass
 воспитать - bring up, educate
@@ -17350,7 +17032,6 @@ glaze (глэйз) - глазурь
 буйный - impetuous violent vehement, unbridled, exuberant
 литься - flow pour, spread, sound
 мрачность - gloom
-обвернуть - wrap  envelop
 рдеть - redden flush
 сбросить - throw off drop shed, discard
 тем самым - thereby
@@ -17421,7 +17102,6 @@ glaze (глэйз) - глазурь
 фильтровать - filter
 резвый - frisky sportive frolicsome, quick, lively
 пересесть - take another seat change seats, change
-склонность - inclination  disposition
 керамика - ceramics
 гладь - smoothness
 повар - cook
@@ -17605,7 +17285,6 @@ glaze (глэйз) - глазурь
 виртуозность - virtuosity
 машинистка - typist
 прорубить - cut
-оберечь - guard  protect
 обольщать - blandish, seduce
 выталкивать - push out
 изгонять - drive out, oust, expel, exile banish
@@ -17704,7 +17383,6 @@ glaze (глэйз) - глазурь
 хихиканье - chuckle, giggle
 приписка - postscript, addition
 ересь - heresy
-чаяние - expectation  hope dream
 вылепить - model
 спеленать - swaddle
 подношение - gift
@@ -17729,11 +17407,9 @@ glaze (глэйз) - глазурь
 преданность - devotion
 бродяжничество - vagrancy
 приращение - increase, taking
-вникнуть - penetrate  fathom
 подветренный - leeward
 пола - skirt tail
 интересовать - interest
-простереть - stretch  extend
 неотвратимый - unavoidable, fatal
 авантюристка - adventuress
 дорожать - become dearer rise in price
@@ -17767,7 +17443,6 @@ glaze (глэйз) - глазурь
 расширение - widening enlargement, expansion
 крикунья - bawler clamorer, tattler
 завоевать - conquer, win gain
-совершать - accomplish, commit, make, strike  effect, celebrate do
 отсечь - cut off
 выделанный - wrought
 изнурить - fatigue exhaust waste
@@ -17843,7 +17518,6 @@ glaze (глэйз) - глазурь
 соблазн - temptation
 успеваемость - progress
 скрываться - disappear, hide
-урезать - cut  curtail
 английский ключ - monkey wrench
 охладеть - cool down
 постоялый двор - inn
@@ -17872,7 +17546,6 @@ glaze (глэйз) - глазурь
 падучая - epilepsy
 причинный - causal
 свалиться - fall down
-просочиться - ooze  percolate
 актриса - actress
 огородничество - trucking market gardening
 объемный - volumetric
@@ -17968,7 +17641,6 @@ glaze (глэйз) - глазурь
 доложить - report, announce
 пересечение - intersection
 акции - stock
-противовоздушный - anti-aircraft  air-raid
 поросенок - young pig
 перегрузка - overload, overwork
 прильнуть - cling nestle
@@ -17992,7 +17664,6 @@ glaze (глэйз) - глазурь
 проветрить - air ventilate
 требование - claim, demand, requisition
 форточка - window leaf
-сознавать - realize  see
 десятиборье - decathlon
 худшее - worse
 подражать - imitate
@@ -18005,7 +17676,6 @@ glaze (глэйз) - глазурь
 вверять - entrust commit give in charge
 оптометрия - optometry
 стенографист - stenographer
-уверять - assure, make believe  persuade
 задний - back hind, reverse
 разъедать - corrode, erode
 спиртной - alcoholic strong
@@ -18188,7 +17858,6 @@ glaze (глэйз) - глазурь
 овечий - sheep
 шириться - widen spread
 больше всего - most of all, above all
-перерабатывать - work  process, remake
 мебель - furniture
 подчиненный - subordinate
 поперек - across crosswise, in
@@ -18208,7 +17877,6 @@ glaze (глэйз) - глазурь
 симпатия - sympathy
 стенка - wall
 размахивать - swing sway dangle, brandish, gesticulate
-уповать - trust  hope
 заключение - confinement imprisonment, conclusion
 каприз - whim caprice
 сирена - siren
@@ -18298,7 +17966,6 @@ glaze (глэйз) - глазурь
 возраст - age
 пантеон - pantheon
 март - March
-насладиться - enjoy  delight
 бсср - , Byelorussian Soviet Socialist Republic
 ушибать - hurt bruise
 незначительный - insignificant
@@ -18333,7 +18000,6 @@ glaze (глэйз) - глазурь
 унизить - humble humiliate abase
 конфузливый - bashful shy
 дамба - dam dike
-угостить - treat  entertain
 сват - matchmaker
 урановый - uranium
 искажение - distortion
@@ -18363,7 +18029,6 @@ glaze (глэйз) - глазурь
 деревенеть - stiffen, grow numb
 слизь - slime, mucus phlegm
 недействующий - inofficious, inoperable
-способность - ability  talent, faculty, capacity, power, quality
 простата - prostate
 бирючина - privet
 нажимать - press push, stress
@@ -18451,7 +18116,6 @@ glaze (глэйз) - глазурь
 опрометью - headlong at top speed
 фреска - fresco
 разгадка - solution
-подмешать - mix  adulterate
 крепление - tier
 подоконник - windowsill
 фрак - dress coat

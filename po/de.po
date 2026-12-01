@@ -210,5 +210,5 @@ msgstr "Nicht genügend eindeutige Antworten: {n} von {wanted}. Fügen Sie Wört
 msgid "Oh, you found the secret page!"
 msgstr "Oh, du hast die Geheimseite gefunden!"
 
-msgid "Made with the help of Claude (claude.ai)"
-msgstr ""
+msgid "About data (about.js) was not found next to this page."
+msgstr "Die Daten für „Über“ (about.js) wurden neben dieser Seite nicht gefunden."

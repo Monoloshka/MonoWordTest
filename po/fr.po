@@ -181,7 +181,7 @@ msgid "Report a problem"
 msgstr "Signaler un problème"
 
 msgid "Made with the help of Claude"
-msgstr ""
+msgstr "Créé avec l’aide de Claude"
 
 msgid "Modified by ChatGPT"
 msgstr "Modifié par ChatGPT"
@@ -210,5 +210,5 @@ msgstr "Pas assez de réponses uniques : {n} sur {wanted}. Ajoutez des entrées 
 msgid "Oh, you found the secret page!"
 msgstr "Oh, vous avez trouvé la page secrète !"
 
-msgid "Made with the help of Claude (claude.ai)"
-msgstr "Créé avec l’aide de Claude"
+msgid "About data (about.js) was not found next to this page."
+msgstr "Les données « À propos » (about.js) sont introuvables à côté de cette page."

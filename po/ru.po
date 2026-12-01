@@ -210,5 +210,5 @@ msgstr "Недостаточно уникальных ответов: {n} из {
 msgid "Oh, you found the secret page!"
 msgstr "О, вы нашли секретную страницу!"
 
-msgid "Made with the help of Claude (claude.ai)"
-msgstr ""
+msgid "About data (about.js) was not found next to this page."
+msgstr "Данные «О программе» (about.js) не найдены рядом с этой страницей."

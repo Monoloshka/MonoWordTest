@@ -1079,8 +1079,10 @@
   });
   on($('langImportBtn'), 'click', function (e) { stopEvent(e); try { $('langFile').click(); } catch (err) {} });
   on($('langFile'), 'change', function () {
-    var l = $('langFile').files;
-    if (l && l.length) { importLangFiles(l); }
+    var l = $('langFile').files, arr = [];
+    // copy first: clearing the input below empties the live FileList while the files are still being read one by one
+    for (var i = 0; l && i < l.length; i++) { arr.push(l[i]); }
+    if (arr.length) { importLangFiles(arr); }
     try { $('langFile').value = ''; } catch (e) { }
   });
   on($('theme'), 'change', function () { saveSetting('theme', $('theme').value); applyTheme(); });
@@ -1182,7 +1184,7 @@
   }
   function addSessionLangs() {
     if (!CLI || !CLI.langText) { return; }
-    try { sessionLangs = langsFromData(JSON.parse(String(CLI.langText).replace(/^\\uFEFF/, ''))); }
+    try { sessionLangs = langsFromData(JSON.parse(String(CLI.langText).replace(/^﻿/, ''))); }
     catch (e) { sessionLangs = []; }
     if (!sessionLangs.length) { console.warn('--lang: the file has no usable language data'); }
   }

@@ -210,5 +210,5 @@ msgstr "Бірегей жауаптар жеткіліксіз: {n}/{wanted}. С
 msgid "Oh, you found the secret page!"
 msgstr "О, сіз құпия бетті таптыңыз!"
 
-msgid "Made with the help of Claude (claude.ai)"
-msgstr ""
+msgid "About data (about.js) was not found next to this page."
+msgstr "«Бағдарлама туралы» деректері (about.js) осы беттің жанынан табылмады."
