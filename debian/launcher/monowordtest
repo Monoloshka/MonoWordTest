@@ -1,11 +1,41 @@
 #!/bin/sh
-# Open MonoWordTest in the default web browser.
+# Open MonoWordTest in the default web browser, or (--serve) run its web server with Node.js.
 set -e
+APP=/usr/share/monowordtest
+serve=0
+for a in "$@"; do
+  [ "$a" = "--" ] && break
+  [ "$a" = "--serve" ] && serve=1
+done
+if [ "$serve" = 0 ]; then
+  for a in "$@"; do
+    case "$a" in
+      --) break ;;
+      --port|--port=*|--host|--host=*|--interface|--interface=*|-4|-6|--ipv4-only|--ipv6-only|--prefer-ipv4|--prefer-ipv6)
+        echo "monowordtest: --port, --host, --interface, -4, -6, --prefer-ipv4 and --prefer-ipv6 only work together with --serve" >&2
+        echo "Try --help for usage." >&2
+        exit 2 ;;
+    esac
+  done
+fi
+if [ "$serve" = 1 ]; then
+  NODE=$(command -v nodejs || command -v node || true)
+  if [ -z "$NODE" ]; then
+    echo "monowordtest: --serve needs Node.js (sudo apt install nodejs)" >&2
+    exit 1
+  fi
+  exec "$NODE" "$APP/desktop/serve.js" "$@"
+fi
 case "${1:-}" in
   -h|--help)
-    echo "Usage: monowordtest"
-    echo "Opens MonoWordTest in the default web browser."
-    echo "Language files to import (+ button): /usr/share/monowordtest/languages/"
+    echo "Usage: monowordtest              open the game in the default web browser"
+    echo "       monowordtest --serve [--port N] [--host ADDR] [--interface NAME] [-4|-6|--prefer-ipv4|--prefer-ipv6] [--open PATH|URL]..."
+    echo "                                 run the game as a web server (HTTP; no graphical session needed)"
+    echo "       monowordtest --serve --help   all web server options"
+    echo "Language files to import (+ button): $APP/languages/"
+    exit 0 ;;
+  -V|--version)
+    sed -n 's/^ *"version": *"\([^"]*\)".*/MonoWordTest \1/p' "$APP/package.json" | head -n 1
     exit 0 ;;
 esac
-exec xdg-open /usr/share/monowordtest/index.html
+exec xdg-open "$APP/index.html"

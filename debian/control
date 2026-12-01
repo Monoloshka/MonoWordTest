@@ -12,7 +12,7 @@ Rules-Requires-Root: no
 Package: monowordtest
 Architecture: all
 Depends: xdg-utils, ${misc:Depends}
-Recommends: www-browser
+Recommends: www-browser, nodejs
 Description: translation guessing game
  MonoWordTest shows a word and several possible translations; pick the
  right one. Dictionaries are plain text files where every line looks like
@@ -21,3 +21,6 @@ Description: translation guessing game
  .
  The game runs in the default web browser and needs no network access.
  A built-in Russian <-> English dictionary is included.
+ .
+ "monowordtest --serve" runs it as a small HTTP server (with Node.js, no
+ graphical session needed), so other computers and phones can play it.

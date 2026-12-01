@@ -1,4 +1,6 @@
 index.html usr/share/monowordtest
+package.json usr/share/monowordtest
+desktop/serve.js desktop/cli.js desktop/loader.js desktop/mo.js desktop/logger.js usr/share/monowordtest/desktop
 ads.js usr/share/monowordtest
 about.js usr/share/monowordtest
 sounds.js usr/share/monowordtest

@@ -1,0 +1,22 @@
+# Example systemd unit: MonoWordTest as a web server for the local network (HTTP only).
+#   sudo cp monowordtest-web.service /etc/systemd/system/ && sudo systemctl enable --now monowordtest-web
+#   sudo systemctl reload monowordtest-web      # re-read the dictionaries given with --open
+# ExecStart below is for the native Debian package (needs nodejs). For the Electron packages use
+# /opt/MonoWordTest/monowordtest (deb/rpm/pacman); an AppImage needs --appimage-extract-and-run before --serve.
+[Unit]
+Description=MonoWordTest web server
+After=network-online.target
+Wants=network-online.target
+
+[Service]
+ExecStart=/usr/games/monowordtest --serve --port 8080 --open /srv/monowordtest
+ExecReload=/bin/kill -HUP $MAINPID
+DynamicUser=yes
+ProtectSystem=strict
+ProtectHome=yes
+PrivateTmp=yes
+NoNewPrivileges=yes
+Restart=on-failure
+
+[Install]
+WantedBy=multi-user.target

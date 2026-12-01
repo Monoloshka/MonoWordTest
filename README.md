@@ -152,6 +152,38 @@ packaging/linux/monowordtest-flatpak --open ~/vocab --log ~/.var/app/io.github.M
 Or grant access explicitly with `flatpak run --filesystem=/home/you/vocab:ro io.github.Monoloshka.MonoWordTest --open /home/you/vocab`.
 The application cannot bypass Flatpak's file permissions.
 
+## Web server (`--serve`)
+
+`monowordtest --serve` runs the game as a small HTTP server instead of opening a window, so phones, tablets and other
+computers on the network can play it in a browser. It needs **no graphical session**: on Linux the Electron packages run
+the server with the bundled Electron as plain Node.js (`ELECTRON_RUN_AS_NODE`), and the native Debian package uses the
+system `nodejs`. Only HTTP is served; put a reverse proxy (nginx, Caddy ...) in front of it for HTTPS.
+
+```sh
+monowordtest --serve                                   # port 8080, every address (IPv4 and IPv6)
+monowordtest --serve --port 3000 --open ~/vocab        # dictionaries loaded for every visitor
+monowordtest --serve --interface eth0 --prefer-ipv4    # only the addresses of one network interface
+monowordtest --serve --host 127.0.0.1 --port 0         # this computer only, any free port
+monowordtest --serve -6 --host ::                      # IPv6 only
+monowordtest --serve --help                            # all options
+```
+
+* `--port N` (0-65535, default 8080; `0` picks a free port). Ports below 1024 need root rights or `CAP_NET_BIND_SERVICE`.
+* `--host ADDR|NAME` listens on one address or host name; `--interface NAME` on the addresses of a network interface
+  (IPv6 link-local addresses get their `%NAME` scope). Both can be repeated and combined.
+* `-4`/`--ipv4-only`, `-6`/`--ipv6-only`: one address family only. `--prefer-ipv4`/`--prefer-ipv6`: both, the preferred
+  one is required and listed first, the other one is used when available. Default: both, at least one must work.
+* `--open PATH|URL` dictionaries are offered to every visitor; `SIGHUP` (`systemctl reload`) reads them again.
+  `--lang`, `--noimage`, `--nosound`, `--font`, `--nokeyboard`, `--nomouse` apply to every visitor, `--log FILE` also records requests.
+* The addresses to open are printed on start. `Ctrl+C`/`SIGTERM` stop the server. Exit codes: 0 stopped, 1 cannot listen
+  (the reason is printed, e.g. port in use), 2 wrong options.
+* Only the game's own files are served (GET/HEAD); nothing is ever written to disk.
+* AppImage on a system without FUSE: `./MonoWordTest-*.AppImage --appimage-extract-and-run --serve`.
+  The Electron libraries (`libnss3`, `libgtk-3-0` ...) must be installed even when no display is used.
+* Flatpak: `flatpak run io.github.Monoloshka.MonoWordTest --serve`; Snap: `monowordtest --serve` (`network-bind` plug).
+* `packaging/linux/monowordtest-web.service` is an example systemd unit (dynamic user, read-only system).
+* `tools/test_serve.sh COMMAND` checks all of this without a display (used by the Linux and Debian workflows).
+
 ## Keyboard, zoom, reload, copy
 
 * Answers are numbered; keys 1-9 (and 0 for the 10th, which is labelled 10) pick one. Browser/app shortcuts with Ctrl/Alt/Meta are never touched.
@@ -239,7 +271,8 @@ sudo apt install ../monowordtest_0.0.1-1_all.deb
 
 It is **not** suitable for Debian main as it is: the ads (third-party banners, referral links), the Claude/ChatGPT logos,
 the minified SheetJS and the word list of unknown origin are not DFSG-free (see `debian/copyright`).
-The Electron command-line options (`--open`, `--lang`, `--log` ...) are not available in this package.
+The Electron window options (`--open`, `--lang`, `--log` ...) are not available in this package, but the web server
+(`monowordtest --serve ...`, see above) is, with the recommended `nodejs`.
 
 ## Stores and repositories
 
@@ -367,7 +400,8 @@ can be run again alone:
 | `web.yml` | web zip, languages zip, single `MonoWordTest.html` |
 | `windows-10-11.yml`, `windows-7-8.yml`, `windows-msi.yml`, `windows-xp-vista.yml` | Windows packages |
 | `macos.yml` | `.app` zip, `.dmg`, `.pkg` |
-| `linux.yml`, `linux-snap.yml`, `flatpak.yml` | Linux packages |
+| `linux.yml`, `linux-snap.yml`, `flatpak.yml` | Linux packages (`linux.yml` also tests `--serve` headless) |
+| `debian.yml` | the native Debian package from `debian/`: lintian, install, `--serve` test with the system Node.js |
 | `flathub.yml` | the Flathub manifest, built and linted the way Flathub does it (manual only) |
 | `openwrt.yml` | `.ipk` and `.apk` |
 | `android.yml`, `ios.yml` | Android `.apk`, unsigned iOS `.ipa` |

@@ -29,6 +29,8 @@ jobs:
     uses: ./.github/workflows/macos.yml
   linux:
     uses: ./.github/workflows/linux.yml
+  debian:
+    uses: ./.github/workflows/debian.yml
   linux-snap:
     uses: ./.github/workflows/linux-snap.yml
   openwrt:

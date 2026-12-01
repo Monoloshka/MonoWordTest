@@ -31,6 +31,13 @@ jobs:
       - run: sudo apt-get update && sudo apt-get install -y rpm libarchive-tools
       - run: npm install --no-audit --no-fund
       - run: npx electron-builder --linux AppImage deb pacman tar.gz --${{ matrix.arch }} --publish never
+      # Web server mode (--serve) must work without any graphical session: test it on the headless runner,
+      # from the source tree with Node.js and through the packaged launcher (Electron as plain Node.js).
+      - name: Web server test (headless)
+        if: matrix.arch == 'x64'
+        run: |
+          sh tools/test_serve.sh node desktop/serve.js
+          sh tools/test_serve.sh dist/linux-unpacked/monowordtest
       # AppImageHub / software centres: put the AppStream metadata into the AppImage and name the desktop entry
       # after the app ID it points to. electron-builder cannot do this itself, so the x64 AppImage is unpacked and
       # packed again with appimagetool (AppImageHub only tests x86_64; the arm64 AppImage stays as built).

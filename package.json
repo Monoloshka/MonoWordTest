@@ -78,7 +78,8 @@
       "confinement": "strict",
       "plugs": [
         "default",
-        "removable-media"
+        "removable-media",
+        "network-bind"
       ]
     },
     "flatpak": {

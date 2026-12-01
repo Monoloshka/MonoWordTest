@@ -1,0 +1,30 @@
+name: Build Debian package (native)
+
+# The Debian/PPA package (debian/): builds it with dpkg-buildpackage, checks it with lintian,
+# installs it and tests "monowordtest --serve" with the system Node.js on a headless runner.
+on:
+  workflow_dispatch:
+  workflow_call:
+
+permissions:
+  contents: read
+
+jobs:
+  debian:
+    name: Debian package
+    runs-on: ubuntu-24.04
+    steps:
+      - uses: actions/checkout@v7
+      - run: sudo apt-get update -qq && sudo apt-get install -y -qq debhelper python3-pil lintian nodejs curl
+      - run: dpkg-buildpackage -b -us -uc
+      - run: lintian --fail-on error ../monowordtest_*.deb
+      - run: sudo apt-get install -y ../monowordtest_*.deb
+      - name: Launcher
+        run: |
+          /usr/games/monowordtest --help
+          /usr/games/monowordtest --version
+      - name: Web server test (headless, system Node.js)
+        run: sh tools/test_serve.sh /usr/games/monowordtest
+      - run: cp ../monowordtest_*.deb .
+      - uses: actions/upload-artifact@v7
+        with: { retention-days: 3, name: 'debian-native-package', path: 'monowordtest_*.deb' }

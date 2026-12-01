@@ -4,6 +4,17 @@ monowordtest \- translation guessing game
 .SH SYNOPSIS
 .B monowordtest
 .RB [ \-\-help ]
+.br
+.B monowordtest \-\-serve
+.RB [ \-\-port
+.IR N ]
+.RB [ \-\-host
+.IR ADDR ]...
+.RB [ \-\-interface
+.IR NAME ]...
+.RB [ \-4 | \-6 | \-\-prefer\-ipv4 | \-\-prefer\-ipv6 ]
+.RB [ \-\-open
+.IR PATH|URL ]...
 .SH DESCRIPTION
 .B monowordtest
 opens MonoWordTest in the default web browser (via
@@ -27,13 +38,66 @@ button next to the language list, from
 .TP
 .BR \-h ", " \-\-help
 Show a short help text and exit.
+.TP
+.BR \-V ", " \-\-version
+Show the version and exit.
+.SH WEB SERVER
+.B \-\-serve
+runs the game as an HTTP server instead of opening a browser. It uses
+.BR nodejs (1)
+and needs no graphical session, so it also works on a server or in a container.
+Other computers and phones then play it in their web browser. Only the game's own
+files are served. There is no HTTPS: put a reverse proxy in front of it for that.
+.TP
+.BI \-\-port " N"
+TCP port, default 8080. 0 picks any free port (printed at start).
+Ports below 1024 need root rights or CAP_NET_BIND_SERVICE.
+.TP
+.BI \-\-host " ADDR|NAME"
+Listen only on this IP address or host name. Repeatable.
+Without \-\-host and \-\-interface the server listens on all addresses.
+.TP
+.BI \-\-interface " NAME"
+Listen on the addresses of this network interface, e.g. eth0, wlan0 or lo. Repeatable.
+IPv6 link-local addresses are used with their interface (fe80::...%eth0).
+.TP
+.BR \-4 ", " \-\-ipv4\-only
+Use IPv4 only.
+.TP
+.BR \-6 ", " \-\-ipv6\-only
+Use IPv6 only.
+.TP
+.B \-\-prefer\-ipv4
+IPv4 must work; IPv6 is added when available. IPv4 addresses are listed first.
+.TP
+.B \-\-prefer\-ipv6
+IPv6 must work; IPv4 is added when available. IPv6 addresses are listed first.
 .PP
-The command line options of the Electron build
-.RB ( \-\-open ", " \-\-lang ", " \-\-log " ...)"
-are not available in this package.
+Without one of these four options both IPv4 and IPv6 are used, whichever is available.
+.TP
+.BI \-\-open " PATH|URL"
+Give these dictionaries (files, folders or http(s) URLs) to every visitor. Repeatable.
+Send SIGHUP to reload them.
+.TP
+.BI \-\-lang " CODE|FILE"
+Interface language for every visitor.
+.TP
+.BI \-\-log " FILE"
+Append diagnostics and one line per request to FILE.
+.PP
+.BR \-\-font ", " \-\-noimage ", " \-\-nosound ", " \-\-nokeyboard " and " \-\-nomouse
+change the game for every visitor, as in the desktop app.
+Stop the server with Ctrl+C or SIGTERM.
+.SH EXAMPLES
+.nf
+monowordtest \-\-serve
+monowordtest \-\-serve \-\-port 8080 \-\-interface eth0 \-\-prefer\-ipv6 \-\-open ~/vocab
+monowordtest \-\-serve \-\-host 127.0.0.1 \-\-port 0
+.fi
 .SH FILES
 .TP
 .I /usr/share/monowordtest/
 The game (HTML and JavaScript).
 .SH SEE ALSO
-.BR xdg\-open (1)
+.BR xdg\-open (1),
+.BR nodejs (1)

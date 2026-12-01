@@ -16,7 +16,7 @@ finish-args:
   - --env=ELECTRON_OZONE_PLATFORM_HINT=auto
   # sound effects
   - --socket=pulseaudio
-  # only for "--open https://..." (dictionaries given by URL on the command line); the game itself never goes online
+  # "--open https://..." (dictionaries given by URL) and the optional web server (--serve); the game itself never goes online
   - --share=network
   # Files are opened through the file chooser portal, so no --filesystem access is requested.
 
@@ -76,4 +76,6 @@ modules:
       - type: script
         dest-filename: monowordtest.sh
         commands:
+          # --serve (web server) runs the bundled Electron as plain Node.js: no display needed
+          - 'for a in "$@"; do [ "$a" = "--" ] && break; if [ "$a" = "--serve" ]; then ELECTRON_RUN_AS_NODE=1 exec /app/main/monowordtest /app/main/resources/app/desktop/serve.js "$@"; fi; done'
           - exec zypak-wrapper /app/main/monowordtest "$@"

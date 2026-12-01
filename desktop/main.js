@@ -32,13 +32,20 @@ let parsed=parseArgs(argsFromProcess());
 if(parsed.opts.help){fs.writeSync(1,helpText(version));process.exit(0);}
 if(parsed.opts.version){fs.writeSync(1,'MonoWordTest '+version+'\n');process.exit(0);}
 if(parsed.errors.length){fs.writeSync(2,parsed.errors.map(x=>'monowordtest: '+x).join('\n')+'\nTry --help for usage.\n');process.exit(2);}
+// Web server mode: no window. (The Linux builds run desktop/serve.js with ELECTRON_RUN_AS_NODE=1 before Electron starts,
+// so it also works without a graphical session; this path is for Windows, macOS and "npm start -- --serve".)
+const serveMode=parsed.opts.serve;
+if(serveMode){
+ if(app.dock)app.dock.hide();
+ require('./serve').start(argsFromProcess(),{exit:code=>app.exit(code)}).catch(e=>{try{fs.writeSync(2,'monowordtest: '+e.message+'\n');}catch(_){}app.exit(e.exitCode||1);});
+}
 function installNoImage(){   // session.defaultSession exists only after the app is ready
  if(!parsed.opts.noimage)return;
  require('electron').session.defaultSession.webRequest.onBeforeRequest({urls:['*://*/*','file://*/*']},(details,callback)=>{callback({cancel:details.resourceType==='image'});});
 }
 const t0=Date.now();
-const lock=app.requestSingleInstanceLock();
-if(!lock){app.quit();}
+const lock=serveMode?false:app.requestSingleInstanceLock();   // a server may run next to the windowed game
+if(!lock&&!serveMode){app.quit();}
 const log=createLogger({file:parsed.opts.log,tty:!!process.stderr.isTTY});
 let nativeLangs=null,language={code:parsed.opts.lang,text:null},openedFiles=[],mainWindow=null;
 try{const dir=process.env.MWT_LOCALE_DIR||(process.env.FLATPAK_ID?'/app/share/locale':path.join(app.getAppPath(),'build','locale'));if(dir)nativeLangs=loadLangs(dir);}catch(e){log.warn('locale load failed:',e.message);}
