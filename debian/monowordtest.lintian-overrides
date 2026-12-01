@@ -1,0 +1,2 @@
+# index.html is the application itself, not documentation.
+monowordtest: package-contains-documentation-outside-usr-share-doc [usr/share/monowordtest/index.html]

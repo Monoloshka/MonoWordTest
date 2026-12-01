@@ -1,0 +1,39 @@
+.TH MONOWORDTEST 6 "December 2026" "monowordtest 0.0.1" "Games"
+.SH NAME
+monowordtest \- translation guessing game
+.SH SYNOPSIS
+.B monowordtest
+.RB [ \-\-help ]
+.SH DESCRIPTION
+.B monowordtest
+opens MonoWordTest in the default web browser (via
+.BR xdg\-open (1)).
+The game shows a word and several possible translations; pick the right one.
+.PP
+Dictionaries are chosen inside the game with
+.BR Browse... " or " Folder... .
+A text dictionary has one entry per line in the form
+.IP
+word \- translation
+.PP
+(space, hyphen, space). CSV files and spreadsheets (.xlsx, .xls, .ods; columns A
+and B) are read too. A built-in Russian \(<> English dictionary is included.
+.PP
+The interface is in English. Other languages are imported with the
+.B +
+button next to the language list, from
+.IR /usr/share/monowordtest/languages/ .
+.SH OPTIONS
+.TP
+.BR \-h ", " \-\-help
+Show a short help text and exit.
+.PP
+The command line options of the Electron build
+.RB ( \-\-open ", " \-\-lang ", " \-\-log " ...)"
+are not available in this package.
+.SH FILES
+.TP
+.I /usr/share/monowordtest/
+The game (HTML and JavaScript).
+.SH SEE ALSO
+.BR xdg\-open (1)

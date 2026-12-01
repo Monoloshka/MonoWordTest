@@ -1,0 +1,21 @@
+# Generated from sources in this tree (dictionary.txt, ads/, about/) by
+# tools/build_*.py; debian/rules regenerates them in override_dh_auto_build.
+monowordtest source: source-is-missing [about.js]
+monowordtest source: source-is-missing [ads.js]
+monowordtest source: source-is-missing [dictionary.js]
+monowordtest source: source-contains-prebuilt-javascript-object [about.js]
+monowordtest source: source-contains-prebuilt-javascript-object [ads.js]
+monowordtest source: source-contains-prebuilt-javascript-object [dictionary.js]
+# Single-file build of index.html + the files above (tools/build_single.py);
+# not installed by this package.
+monowordtest source: source-is-missing [MonoWordTest.html]
+# Hand-written source; the long line is an inline SVG logo.
+monowordtest source: source-is-missing [index.html]
+# Hand-written sources for the Android and Electron builds; not installed.
+monowordtest source: source-is-missing [android-extra/secret.html]
+monowordtest source: source-is-missing [tools/after-pack.js]
+monowordtest source: source-contains-prebuilt-javascript-object [tools/after-pack.js]
+# SheetJS Community Edition 0.18.5, shipped minified by upstream on purpose.
+# Source: https://git.sheetjs.com/sheetjs/sheetjs/src/tag/v0.18.5
+monowordtest source: source-is-missing [vendor/xlsx.full.min.js]
+monowordtest source: source-contains-prebuilt-javascript-object [vendor/xlsx.full.min.js]

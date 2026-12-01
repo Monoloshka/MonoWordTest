@@ -1,0 +1,23 @@
+Source: monowordtest
+Section: games
+Priority: optional
+Maintainer: Monoloshka (Dmitriy Yakovenko) <140126129+Monoloshka@users.noreply.github.com>
+Build-Depends: debhelper-compat (= 13), python3, python3-pil
+Standards-Version: 4.7.0
+Homepage: https://github.com/Monoloshka/MonoWordTest
+Vcs-Browser: https://github.com/Monoloshka/MonoWordTest
+Vcs-Git: https://github.com/Monoloshka/MonoWordTest.git
+Rules-Requires-Root: no
+
+Package: monowordtest
+Architecture: all
+Depends: xdg-utils, ${misc:Depends}
+Recommends: www-browser
+Description: translation guessing game
+ MonoWordTest shows a word and several possible translations; pick the
+ right one. Dictionaries are plain text files where every line looks like
+ "word - translation"; CSV and spreadsheet files (.xlsx, .xls, .ods) are
+ read too, and a side of a line may be a picture.
+ .
+ The game runs in the default web browser and needs no network access.
+ A built-in Russian <-> English dictionary is included.

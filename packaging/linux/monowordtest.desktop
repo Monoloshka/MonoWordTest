@@ -1,0 +1,15 @@
+[Desktop Entry]
+Type=Application
+Name=MonoWordTest
+Comment=Translation guessing game
+Comment[ru]=Игра на угадывание перевода слов
+Comment[uk]=Гра на вгадування перекладу слів
+Comment[kk]=Сөздердің аудармасын табу ойыны
+Comment[de]=Spiel zum Erraten von Wortübersetzungen
+Comment[fr]=Jeu pour deviner la traduction des mots
+Comment[es]=Juego para adivinar la traducción de palabras
+Exec=monowordtest
+Icon=monowordtest
+Terminal=false
+Categories=Education;Languages;
+Keywords=vocabulary;translation;dictionary;quiz;

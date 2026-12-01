@@ -1,0 +1,10 @@
+index.html usr/share/monowordtest
+ads.js usr/share/monowordtest
+about.js usr/share/monowordtest
+sounds.js usr/share/monowordtest
+dictionary.js usr/share/monowordtest
+sounds/*.mp3 usr/share/monowordtest/sounds
+vendor/xlsx.full.min.js usr/share/monowordtest/vendor
+languages/*.json usr/share/monowordtest/languages
+debian/launcher/monowordtest usr/games
+packaging/linux/monowordtest.desktop usr/share/applications

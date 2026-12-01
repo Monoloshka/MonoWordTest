@@ -1,0 +1,11 @@
+#!/bin/sh
+# Open MonoWordTest in the default web browser.
+set -e
+case "${1:-}" in
+  -h|--help)
+    echo "Usage: monowordtest"
+    echo "Opens MonoWordTest in the default web browser."
+    echo "Language files to import (+ button): /usr/share/monowordtest/languages/"
+    exit 0 ;;
+esac
+exec xdg-open /usr/share/monowordtest/index.html

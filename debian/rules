@@ -1,0 +1,27 @@
+#!/usr/bin/make -f
+
+export PYTHONDONTWRITEBYTECODE=1
+
+%:
+	dh $@
+
+# Regenerate the embedded data files from their sources instead of
+# trusting the committed copies.
+override_dh_auto_build:
+	python3 tools/build_ads.py
+	python3 tools/build_about.py
+	python3 tools/build_sounds.py
+	python3 tools/build_dictionary.py
+
+override_dh_auto_install:
+	set -e; for s in 16 24 32 48 64 128 256 512; do \
+	  install -D -m 644 build/icons/$${s}x$${s}.png \
+	    debian/monowordtest/usr/share/icons/hicolor/$${s}x$${s}/apps/monowordtest.png; \
+	done
+
+override_dh_auto_test:
+
+# template.json is a starting point for translators, not a language.
+override_dh_install:
+	dh_install
+	rm -f debian/monowordtest/usr/share/monowordtest/languages/template.json

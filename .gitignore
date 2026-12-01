@@ -8,3 +8,8 @@ ads.text.js
 build/locale/
 __pycache__/
 *.py[cod]
+debian/.debhelper/
+debian/monowordtest/
+debian/files
+debian/*.substvars
+debian/debhelper-build-stamp

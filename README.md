@@ -222,6 +222,25 @@ Windows 95/98/Me/2000 have no modern runtime: use the web zip in an old browser,
 Wine/Proton: the exe detects Wine and turns off GPU acceleration and the Chromium sandbox automatically.
 None of these CI builds have been run yet; expect to fix small things on the first run (experimental jobs are allowed to fail without stopping the rest).
 
+## Debian source package (`debian/`)
+
+Besides the Electron `.deb` built by CI, `debian/` builds a native Debian/Ubuntu/Mint package the Debian way
+(`debhelper`, `dpkg-buildpackage`). It installs the web version to `/usr/share/monowordtest` and a `monowordtest`
+command (and menu entry) that opens it in the default browser via `xdg-open`, so it does not need Electron.
+The embedded data files (`dictionary.js`, `ads.js`, `about.js`, `sounds.js`) are regenerated from their sources during the build.
+
+```sh
+sudo apt install build-essential debhelper python3-pil lintian
+git archive --prefix=monowordtest-0.0.1/ -o ../monowordtest_0.0.1.orig.tar.gz HEAD -- . ':!debian'
+dpkg-buildpackage -us -uc
+lintian -EviIL +pedantic ../monowordtest_0.0.1-1_amd64.changes
+sudo apt install ../monowordtest_0.0.1-1_all.deb
+```
+
+It is **not** suitable for Debian main as it is: the ads (third-party banners, referral links), the Claude/ChatGPT logos,
+the minified SheetJS and the word list of unknown origin are not DFSG-free (see `debian/copyright`).
+The Electron command-line options (`--open`, `--lang`, `--log` ...) are not available in this package.
+
 ## OpenWrt (LuCI: Services > MonoWordTest)
 
 The router only serves the static files; the game runs in the browser of the PC/phone that opens LuCI.
