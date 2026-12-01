@@ -53,7 +53,7 @@ modules:
     sources:
       - type: dir
         path: ../..
-        skip: [.git, .flatpak-builder, flatpak-build, flatpak-repo, node_modules, dist]
+        skip: [.git, .flatpak-builder, builddir, repo, node_modules, dist]
       # Flathub submission instead of the "dir" source above:
       # - type: git
       #   url: https://github.com/Monoloshka/MonoWordTest.git
