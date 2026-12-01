@@ -18,7 +18,7 @@ jobs:
     runs-on: ubuntu-24.04
     continue-on-error: true
     steps:
-      - uses: actions/checkout@v7
+      - uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1 # v7
       - uses: ./.github/actions/generate
       - name: Assemble NW.js bundle
         run: |
@@ -26,6 +26,8 @@ jobs:
           VER=$(node -p "require('./package.json').version")
           NW=nwjs-v0.14.7-win-ia32
           curl -fsSL -o nw.zip "https://dl.nwjs.io/v0.14.7/${NW}.zip"
+          # NW.js publishes no checksums for this old release: this is the hash of the file the builds have always used
+          echo "94102e3af3f7e23ec19bfb0be10408337f3ccda80801b6191a91fd986795b682  nw.zip" | sha256sum -c -
           unzip -q nw.zip
           mkdir -p "$NW/package.nw"
           sh tools/stage_web.sh "$NW/package.nw"
@@ -43,12 +45,12 @@ jobs:
             # rcedit calls a command named "wine64"; Ubuntu only installs "wine"
             command -v wine64 >/dev/null || sudo ln -sf "$(command -v wine || echo /usr/lib/wine/wine64)" /usr/local/bin/wine64
             export WINEPREFIX="$RUNNER_TEMP/wineprefix" WINEARCH=win64
-            npm install --no-audit --no-fund --no-save rcedit@5
+            npm install --no-audit --no-fund --no-save rcedit@5.0.2
             WINEDEBUG=-all node -e "require('rcedit').rcedit('$NW/nw.exe',{icon:'app.ico'}).then(()=>console.log('icon replaced'),e=>{console.error(e);process.exit(1)})"
           ) || echo "::warning::could not replace the NW.js icon in MonoWordTest.exe"
           mv "$NW/nw.exe" "$NW/MonoWordTest.exe"
           mv "$NW" MonoWordTest-winxp-vista
           mkdir out
           zip -qr "out/MonoWordTest-${VER}-winxp-vista-ia32.zip" MonoWordTest-winxp-vista
-      - uses: actions/upload-artifact@v7
+      - uses: actions/upload-artifact@cf430e030ddbb5b0abf93d22962f4752f3646cd9 # v7
         with: { retention-days: 3, name: MonoWordTest-winxp-vista, path: out/*.zip }

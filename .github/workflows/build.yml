@@ -47,13 +47,13 @@ jobs:
     permissions:
       contents: write
     steps:
-      - uses: actions/download-artifact@v8
+      - uses: actions/download-artifact@9000827ccba6bdab643e8b6fd33ac0654aef8333 # v8
         with:
           pattern: MonoWordTest-*
           merge-multiple: true
           path: release
       - run: ls -la release
-      - uses: actions/checkout@v7
+      - uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1 # v7
         with: { path: src }
       # AUR (monowordtest-bin): PKGBUILD + .SRCINFO with the real checksums of this release.
       # Push the two files of aur-monowordtest-bin-<version>.tar.gz to ssh://aur@aur.archlinux.org/monowordtest-bin.git
@@ -68,7 +68,7 @@ jobs:
           S=$(sha256sum src.tar.gz | cut -d' ' -f1)
           python3 src/tools/make_aur.py --version "$V" --x64 "$X" --arm64 "$A" --src "$S" --out aur
           tar czf "release/aur-monowordtest-bin-$V.tar.gz" -C aur PKGBUILD .SRCINFO
-      - uses: softprops/action-gh-release@v3
+      - uses: softprops/action-gh-release@88b783939ccdbabad21b9a37510aed7fad5f2e60 # v3
         with:
           files: release/*
           generate_release_notes: true

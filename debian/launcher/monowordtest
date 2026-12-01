@@ -11,8 +11,8 @@ if [ "$serve" = 0 ]; then
   for a in "$@"; do
     case "$a" in
       --) break ;;
-      --port|--port=*|--host|--host=*|--interface|--interface=*|-4|-6|--ipv4-only|--ipv6-only|--prefer-ipv4|--prefer-ipv6)
-        echo "monowordtest: --port, --host, --interface, -4, -6, --prefer-ipv4 and --prefer-ipv6 only work together with --serve" >&2
+      --port|--port=*|--host|--host=*|--interface|--interface=*|--allow-host|--allow-host=*|-4|-6|--ipv4-only|--ipv6-only|--prefer-ipv4|--prefer-ipv6)
+        echo "monowordtest: --port, --host, --interface, --allow-host, -4, -6, --prefer-ipv4 and --prefer-ipv6 only work together with --serve" >&2
         echo "Try --help for usage." >&2
         exit 2 ;;
     esac

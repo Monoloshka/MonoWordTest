@@ -58,6 +58,8 @@ curl -fsS "$U/dictionary.js" > /dev/null && curl -fsS "$U/sounds.js" > /dev/null
 [ "$(code "$U/../../etc/passwd")" = 404 ] && [ "$(code --path-as-is "$U/../../etc/passwd")" = 404 ] && ok "path traversal -> 404" || bad "traversal"
 [ "$(code "$U/desktop/main.js")" = 404 ] && [ "$(code "$U/package.json")" = 404 ] && ok "only the game's files are served" || bad "internal files are reachable"
 [ "$(code -I "$U/")" = 200 ] && ok "HEAD" || bad "HEAD"
+[ "$(code -H 'Host: rebind.example.com' "$U/")" = 421 ] && ok "unknown Host name -> 421 (DNS rebinding)" || bad "Host check"
+[ "$(code -H 'Host: localhost:18471' "$U/")" = 200 ] && [ "$(code -H "Host: $(hostname):18471" "$U/")" = 200 ] && ok "localhost and this computer's name are accepted" || bad "Host localhost/hostname"
 ET=$(curl -fsSI "$U/ads.js" | tr -d '\r' | sed -n 's/^[Ee][Tt]ag: //p')
 [ -n "$ET" ] && [ "$(code -H "If-None-Match: $ET" "$U/ads.js")" = 304 ] && ok "ETag -> 304" || bad "ETag"
 if [ -n "$(ip -6 addr show lo 2>/dev/null | grep '::1')" ]; then
@@ -92,9 +94,14 @@ if [ -n "$(ip -6 addr show lo 2>/dev/null | grep '::1')" ]; then
 	start p6 "$@" --serve --prefer-ipv6 --interface lo --port 18474
 	head -n 2 "$T/p6.out" | tail -n 1 | grep -q 'http://\[' && ok "--prefer-ipv6 --interface lo: IPv6 address listed first" || bad "--prefer-ipv6 order"
 fi
-start rnd "$@" --serve --host 127.0.0.1 --port 0
+mkdir "$T/v2"; printf 'PNGDATA' > "$T/outside.png"; printf 'PNGDATA' > "$T/v2/inside.png"; ln -s "$T/outside.png" "$T/v2/link.png"
+printf 'inside.png - inside\nlink.png - link\none - один\ntwo - два\n' > "$T/v2/list.txt"
+start rnd "$@" --serve --host 127.0.0.1 --port 0 --allow-host game.example.org --open "$T/v2/list.txt"
 RP=$(sed -n 's#^  http://127.0.0.1:\([0-9]*\)/$#\1#p' "$T/rnd.out" | head -n 1)
 [ -n "$RP" ] && [ "$(code "http://127.0.0.1:$RP/")" = 200 ] && ok "--port 0 picks a free port ($RP)" || bad "--port 0"
+[ "$(code -H 'Host: game.example.org' "http://127.0.0.1:$RP/")" = 200 ] && [ "$(code -H 'Host: other.example.org' "http://127.0.0.1:$RP/")" = 421 ] && ok "--allow-host" || bad "--allow-host"
+L=$(curl -fsS "http://127.0.0.1:$RP/mwt-files.json")
+echo "$L" | grep -q 'inside.png' && ! echo "$L" | grep -q 'link.png' && ok "a picture symlinked out of the dictionary folder is not served" || bad "symlinked picture: $L"
 set +e
 "$@" --serve --interface no-such-if0 > /dev/null 2> "$T/noif.err"; rc=$?
 set -e

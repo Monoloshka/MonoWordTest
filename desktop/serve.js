@@ -195,6 +195,25 @@ function explain(e, a, port) {
   }
 }
 
+/* ---------- Host header check (DNS rebinding) ----------
+   A web page elsewhere could point its own domain name at this server's address and then read it with the
+   visitor's browser. Only requests naming an IP address, localhost, this computer or an allowed name are answered. */
+function hostChecker(o) {
+  if (o.allowHost.indexOf('*') >= 0) return () => true;
+  const names = new Set(['localhost']);
+  const add = n => { n = String(n || '').toLowerCase().replace(/\.$/, ''); if (n) names.add(n); };
+  const me = os.hostname();
+  add(me); add(me + '.local'); add(me.split('.')[0]); add(me.split('.')[0] + '.local');
+  o.host.forEach(add); o.allowHost.forEach(add);
+  return header => {
+    if (header === undefined) return true;                       // HTTP/1.0 without Host
+    let h = String(header).toLowerCase().trim();
+    if (/^\[[0-9a-f:.]+(%[^\]]*)?\](:\d+)?$/.test(h)) return true; // [IPv6]:port
+    h = h.replace(/:\d+$/, '').replace(/\.$/, '');
+    return net.isIP(h) !== 0 || names.has(h) || /\.localhost$/.test(h);
+  };
+}
+
 /* ---------- the server ---------- */
 async function start(argv, hooks) {
   hooks = hooks || {};
@@ -217,6 +236,7 @@ async function start(argv, hooks) {
   let visitor = await loadVisitorData(o, log);
   const addrs = await planAddresses(o);
 
+  const hostOk = hostChecker(o), refusedHosts = new Set();
   const sockets = new Set();
   function handler(req, res) {
     const remote = (req.socket.remoteAddress || '?').replace(/^::ffff:/, '');
@@ -226,6 +246,13 @@ async function start(argv, hooks) {
     if (req.method !== 'GET' && req.method !== 'HEAD') {
       res.writeHead(405, { 'Allow': 'GET, HEAD', 'Content-Type': 'text/plain; charset=utf-8' });
       res.end('405 Method Not Allowed\n'); logLine(405); return;
+    }
+    if (!hostOk(req.headers.host)) {
+      res.writeHead(421, { 'Content-Type': 'text/plain; charset=utf-8' });
+      res.end('421 Misdirected Request: unknown host name. Open the game by IP address, or start the server with --allow-host NAME.\n');
+      const hn = String(req.headers.host).slice(0, 200);
+      if (!refusedHosts.has(hn) && refusedHosts.size < 100) { refusedHosts.add(hn); log.warn('refused requests for host ' + JSON.stringify(hn) + ' from ' + remote + ' (use --allow-host to accept it)'); }
+      logLine(421); return;
     }
     let p;
     try { p = decodeURIComponent(String(req.url).split('?')[0].split('#')[0]); } catch (_) {

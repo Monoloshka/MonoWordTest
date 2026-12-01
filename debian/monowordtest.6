@@ -75,6 +75,15 @@ IPv6 must work; IPv4 is added when available. IPv6 addresses are listed first.
 .PP
 Without one of these four options both IPv4 and IPv6 are used, whichever is available.
 .TP
+.BI \-\-allow\-host " NAME"
+Also answer requests for this host name (repeatable;
+.B *
+accepts any name).
+By default only IP addresses, localhost, this computer's name and the
+.B \-\-host
+names are accepted, which protects against DNS rebinding.
+Needed behind a reverse proxy that passes its own host name.
+.TP
 .BI \-\-open " PATH|URL"
 Give these dictionaries (files, folders or http(s) URLs) to every visitor. Repeatable.
 Send SIGHUP to reload them.

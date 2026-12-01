@@ -14,7 +14,7 @@ monowordtest source: source-is-missing [index.html]
 # Hand-written sources for the Android and Electron builds; not installed.
 monowordtest source: source-is-missing [tools/after-pack.js]
 monowordtest source: source-contains-prebuilt-javascript-object [tools/after-pack.js]
-# SheetJS Community Edition 0.18.5, shipped minified by upstream on purpose.
-# Source: https://git.sheetjs.com/sheetjs/sheetjs/src/tag/v0.18.5
+# SheetJS Community Edition 0.20.3, shipped minified by upstream on purpose.
+# Source: https://git.sheetjs.com/sheetjs/sheetjs/src/tag/v0.20.3
 monowordtest source: source-is-missing [vendor/xlsx.full.min.js]
 monowordtest source: source-contains-prebuilt-javascript-object [vendor/xlsx.full.min.js]

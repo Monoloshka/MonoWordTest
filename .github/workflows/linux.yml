@@ -22,9 +22,9 @@ jobs:
       matrix:
         arch: [x64, arm64]
     steps:
-      - uses: actions/checkout@v7
+      - uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1 # v7
       - uses: ./.github/actions/generate
-      - uses: actions/setup-node@v7
+      - uses: actions/setup-node@949feb2413d6458794dcd2491c4babbbce0c15c1 # v7
         with: { node-version: '${{ env.NODE_VERSION }}' }
       - name: Icons (all sizes from build/icon.png)
         run: sudo apt-get update -qq && sudo apt-get install -y python3-pil && python3 tools/make_icons.py
@@ -38,6 +38,14 @@ jobs:
         run: |
           sh tools/test_serve.sh node desktop/serve.js
           sh tools/test_serve.sh dist/linux-unpacked/monowordtest
+      # The window must open with Chromium's sandbox when the system allows it, and without it where it does not.
+      - name: Window test (Xvfb, Chromium sandbox on and off)
+        if: matrix.arch == 'x64'
+        run: |
+          sudo apt-get install -y -qq xvfb
+          MWT_NO_SANDBOX=1 sh tools/test_window.sh dist/linux-unpacked/monowordtest nosandbox
+          sudo sysctl -w kernel.apparmor_restrict_unprivileged_userns=0 || true
+          sh tools/test_window.sh dist/linux-unpacked/monowordtest sandbox
       # AppImageHub / software centres: put the AppStream metadata into the AppImage and name the desktop entry
       # after the app ID it points to. electron-builder cannot do this itself, so the x64 AppImage is unpacked and
       # packed again with appimagetool (AppImageHub only tests x86_64; the arm64 AppImage stays as built).
@@ -49,7 +57,8 @@ jobs:
           IMG=$(ls dist/MonoWordTest-*-linux-x86_64.AppImage dist/MonoWordTest-*-linux-x64.AppImage 2>/dev/null | head -1)
           [ -n "$IMG" ] || { echo "no x64 AppImage found"; ls dist; exit 1; }
           sudo apt-get install -y -qq appstream desktop-file-utils
-          curl -fsSL -o appimagetool https://github.com/AppImage/appimagetool/releases/download/continuous/appimagetool-x86_64.AppImage
+          curl -fsSL -o appimagetool https://github.com/AppImage/appimagetool/releases/download/1.9.1/appimagetool-x86_64.AppImage
+          echo "ed4ce84f0d9caff66f50bcca6ff6f35aae54ce8135408b3fa33abfc3cb384eb0  appimagetool" | sha256sum -c -
           chmod +x appimagetool "$IMG"
           "$IMG" --appimage-extract >/dev/null
           DESK=$(ls squashfs-root/*.desktop | head -1)
@@ -67,5 +76,5 @@ jobs:
         run: |
           npx electron-builder --linux rpm --${{ matrix.arch }} --publish never || \
           npx electron-builder --linux rpm --${{ matrix.arch }} --publish never -c.rpm.compression=gzip
-      - uses: actions/upload-artifact@v7
+      - uses: actions/upload-artifact@cf430e030ddbb5b0abf93d22962f4752f3646cd9 # v7
         with: { retention-days: 3, name: 'MonoWordTest-linux-${{ matrix.arch }}', path: 'dist/MonoWordTest-*' }

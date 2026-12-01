@@ -17,8 +17,9 @@ const wine=underWine();
 app.disableHardwareAcceleration();
 if(wine){app.commandLine.appendSwitch('no-sandbox');app.commandLine.appendSwitch('disable-gpu');}
 if(process.platform==='linux'){
- // In the Flathub build zypak (zypak-wrapper) runs Chromium's sandbox inside the Flatpak sandbox, so it stays on there.
- if(!process.env.ZYPAK_BIN)app.commandLine.appendSwitch('no-sandbox');
+ // The sandbox is decided before Chromium starts: by the launcher written by tools/after-pack.js (MWT_SANDBOX=1 when it
+ // can work) or by zypak in the Flatpak builds. Only an unwrapped start ("npm start") turns it off here.
+ if(!process.env.ZYPAK_BIN&&process.env.MWT_SANDBOX!=='1'&&process.env.MWT_SANDBOX!=='0')app.commandLine.appendSwitch('no-sandbox');
  // The game needs no GPU. Run without the SwiftShader/Vulkan GPU process (it crashes on some systems/VMs/live sessions)
  // and without /dev/shm for shared memory (unusable on some systems).
  app.commandLine.appendSwitch('disable-gpu');
@@ -69,7 +70,7 @@ function createWindow(){
  const win=new BrowserWindow({
   width:960,height:680,minWidth:360,minHeight:480,show:false,autoHideMenuBar:true,title:'MonoWordTest',backgroundColor:nativeTheme.shouldUseDarkColors?'#1f1e1d':'#f4f3ee',
   icon:path.join(__dirname,'..','build','icon.png'),
-  webPreferences:{contextIsolation:true,nodeIntegration:false,devTools:false,preload:path.join(__dirname,'preload.js')}
+  webPreferences:{contextIsolation:true,nodeIntegration:false,sandbox:true,webSecurity:true,devTools:false,preload:path.join(__dirname,'preload.js')}
  });
  mainWindow=win;
  win.once('ready-to-show',()=>{log.info('first paint after',Date.now()-t0,'ms');win.show();});

@@ -7,7 +7,13 @@ function fetchUrl(url,redirects){
  return new Promise((resolve,reject)=>{
   const lib=/^https:/i.test(url)?https:http;
   const req=lib.get(url,{headers:{'User-Agent':'MonoWordTest'}},res=>{
-   if(res.statusCode>=300&&res.statusCode<400&&res.headers.location&&redirects>0){res.resume();resolve(fetchUrl(new URL(res.headers.location,url).toString(),redirects-1));return;}
+   if(res.statusCode>=300&&res.statusCode<400&&res.headers.location&&redirects>0){
+    res.resume();
+    let next;try{next=new URL(res.headers.location,url);}catch(_){reject(new Error('bad redirect'));return;}
+    // follow only to http(s), and never from https down to plain http
+    if(!/^https?:$/.test(next.protocol)||(/^https:/i.test(url)&&next.protocol!=='https:')){reject(new Error('refused redirect to '+next.protocol+'//'+next.host));return;}
+    resolve(fetchUrl(next.toString(),redirects-1));return;
+   }
    if(res.statusCode!==200){res.resume();reject(new Error('HTTP '+res.statusCode));return;}
    const chunks=[];let size=0;
    res.on('data',c=>{size+=c.length;if(size>LIMITS.file){req.destroy(new Error('file too large'));return;}chunks.push(c);});
@@ -39,7 +45,8 @@ async function loadTargets(targets,options){
    for(const side of sides){
     if(!IMG.test(side)||/^https?:\/\//i.test(side))continue;
     const target=path.resolve(dictDir,side),relPath=path.relative(dictDir,target);
-    if(relPath.startsWith('..')||path.isAbsolute(relPath))continue;
+    if(relPath.split(path.sep)[0]==='..'||path.isAbsolute(relPath))continue;
+    try{const real=path.relative(fs.realpathSync(dictDir),fs.realpathSync(target));if(real.split(path.sep)[0]==='..'||path.isAbsolute(real))continue;}catch(_){continue;}
     try{if(fs.existsSync(target)&&fs.statSync(target).isFile()&&!add(target,folderName+'/'+relPath.split(path.sep).join('/'),path.basename(target)))return;}catch(_){}
    }
   }

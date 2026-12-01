@@ -173,6 +173,10 @@ monowordtest --serve --help                            # all options
   (IPv6 link-local addresses get their `%NAME` scope). Both can be repeated and combined.
 * `-4`/`--ipv4-only`, `-6`/`--ipv6-only`: one address family only. `--prefer-ipv4`/`--prefer-ipv6`: both, the preferred
   one is required and listed first, the other one is used when available. Default: both, at least one must work.
+* `--allow-host NAME` (repeatable, `*` = any): requests are answered only when they name an IP address, `localhost`,
+  this computer's name (also `NAME.local`) or a `--host` name; other names get `421`. This stops DNS rebinding
+  (a web page elsewhere reading the server through the visitor's browser). Behind a reverse proxy that passes its own
+  host name, add that name with `--allow-host`.
 * `--open PATH|URL` dictionaries are offered to every visitor; `SIGHUP` (`systemctl reload`) reads them again.
   `--lang`, `--noimage`, `--nosound`, `--font`, `--nokeyboard`, `--nomouse` apply to every visitor, `--log FILE` also records requests.
 * The addresses to open are printed on start. `Ctrl+C`/`SIGTERM` stop the server. Exit codes: 0 stopped, 1 cannot listen
@@ -238,7 +242,7 @@ Commit the generated `ads.js` (run `python3 tools/build_ads.py` after changing a
 
 | Output | Runs on | Notes |
 |--------|---------|-------|
-| `...-win10-11-{x64,ia32,arm64}-portable.exe` | Windows 10/11, Wine, Proton, PortProton | Single file, no installer (Electron 33) |
+| `...-win10-11-{x64,ia32,arm64}-portable.exe` | Windows 10/11, Wine, Proton, PortProton | Single file, no installer (Electron 45) |
 | `...-win7-8-8.1-{x64,ia32}-portable.exe` | Windows 7/8/8.1, Wine, Proton, PortProton | Single file, no installer (Electron 22) |
 | `...-win-x64.msi` | Windows 10/11 | Installer package |
 | `...-winxp-vista-ia32.zip` | Windows XP/Vista | NW.js 0.14.7, experimental, a folder (not one file) |
@@ -289,7 +293,7 @@ so stores show the app as partly proprietary.
 
 | Store | What is prepared | What you do |
 |-------|------------------|-------------|
-| **Flathub** | `packaging/flatpak/io.github.Monoloshka.MonoWordTest.yml`: builds from source offline (Electron 33.4.11 release zip with checksum, runtime 26.08, zypak sandbox, file chooser portal, no filesystem access); workflow `flathub.yml` builds it and runs `flatpak-builder-lint` | Tag a release, replace the `type: dir` source by the git source (tag + commit) shown in the manifest, then open a pull request against `flathub/flathub` (branch `new-pr`) as described on docs.flathub.org/docs/for-app-authors/submission |
+| **Flathub** | `packaging/flatpak/io.github.Monoloshka.MonoWordTest.yml`: builds from source offline (Electron 45.5.0 release zip with checksum, runtime 26.08, zypak sandbox, file chooser portal, no filesystem access); workflow `flathub.yml` builds it and runs `flatpak-builder-lint` | Tag a release, replace the `type: dir` source by the git source (tag + commit) shown in the manifest, then open a pull request against `flathub/flathub` (branch `new-pr`) as described on docs.flathub.org/docs/for-app-authors/submission |
 | **KDE Discover** / GNOME Software | they read the same AppStream data: from Flathub, from the Snap Store, and from the Debian package (`debian/` installs it to `/usr/share/metainfo`) | nothing extra |
 | **Snap Store** | `package.json` -> `build.snap`: strict confinement, stable grade, summary, plugs `default` + `removable-media`; built by `linux-snap.yml` | `snapcraft register monowordtest` once, then `snapcraft upload --release=stable MonoWordTest-<v>-linux-*.snap`; fill in the store listing (description, screenshots, licence) from the metainfo file |
 | **AppImageHub** | `linux.yml` puts the metainfo into the x64 AppImage and names its desktop entry after the app ID; `packaging/appimagehub/MonoWordTest` is the submission file | After the first GitHub Release with the AppImage: fork `AppImage/appimage.github.io`, copy `packaging/appimagehub/MonoWordTest` to `data/MonoWordTest`, open a pull request; their CI then tests the AppImage |
@@ -322,6 +326,9 @@ packs them: the `.ipk` with OpenWrt's own `ipkg-build` script (pinned to the v24
 `apk mkpkg` (apk-tools 3, the tool OpenWrt uses). Packages are unsigned, hence `--allow-untrusted` for apk.
 The page is served from `/www/luci-static/resources/monowordtest/`, the LuCI view is
 `/www/luci-static/resources/view/monowordtest/main.js` (an iframe), the menu entry is in `/usr/share/luci/menu.d/`.
+The iframe is sandboxed (no `allow-same-origin`): the game shares the router's web address with LuCI, and the sandbox keeps
+anything opened in the game away from the LuCI login session. Because of that, settings and imported languages are not kept
+between visits on OpenWrt. Spreadsheet support (SheetJS) is not included in the router package.
 
 ## Download size
 
@@ -342,11 +349,19 @@ Electron packages contain a whole Chromium (about 70-100 MB each); the Android A
 Do not run `.py` files with `sh` in a shell that has no header: `import sys` would be executed by ImageMagick's `import`
 (a screenshot tool) and writes a huge file called `sys`. The tools in `tools/` now carry a header that makes `sh tools/x.py` work.
 
-## Linux: launcher with --no-sandbox
+## Linux: launcher and Chromium sandbox
 
 `tools/after-pack.js` (electron-builder `afterPack`) renames the real binary to `monowordtest.bin` and installs a small `monowordtest`
-launcher that starts it with `--no-sandbox` from the very beginning. Setting the switch later from `main.js` is too late: Chromium's sandbox
-stays half enabled, child processes fail with "Creating shared memory ... No such process", the window stays blank, and running as root aborts.
+launcher that decides about Chromium's sandbox before Chromium starts (deciding later from `main.js` leaves the sandbox half enabled:
+child processes fail with "Creating shared memory ... No such process" and the window stays blank).
+
+* The sandbox stays **on** when it can work: `chrome-sandbox` installed setuid root (deb, rpm, pacman packages) or unprivileged user
+  namespaces available (most systems; checked with `unshare`). This matters because the game opens dictionaries and spreadsheets
+  that may come from other people.
+* `--no-sandbox` is used only where the sandbox cannot start: running as root, inside Snap, or on systems that block user namespaces
+  (e.g. Ubuntu 24.04+ AppArmor rules for an AppImage). Ubuntu users can install the `.deb` instead, which keeps the sandbox.
+* `MWT_NO_SANDBOX=1 monowordtest` forces it off if a system still shows a blank window.
+* Flatpak builds use zypak, which runs the sandbox inside the Flatpak sandbox.
 
 ## Zoom
 

@@ -14,6 +14,7 @@ URL=${MWT_URL:-https://github.com/Monoloshka/MonoWordTest}
 MAINT=${MWT_MAINTAINER:-Monoloshka (Dmitriy Yakovenko)}
 DESC="MonoWordTest - translation guessing game (LuCI: Services > MonoWordTest)"
 IPKG_BUILD_URL="https://raw.githubusercontent.com/openwrt/openwrt/v24.10.0/scripts/ipkg-build"
+IPKG_BUILD_SHA256="60714afe9b93fd0d3ecfd2fcef7839928b1a99e826ae30e2e3c0e24f1efde474"
 
 HERE=$(cd "$(dirname "$0")" && pwd)
 ROOT=$(dirname "$HERE")
@@ -65,7 +66,7 @@ EOF
 	chmod 755 "$PKGDIR/CONTROL/postinst" "$PKGDIR/CONTROL/postrm"
 	chmod 644 "$PKGDIR/CONTROL/control"
 	# OpenWrt's own packaging script (pinned to the 24.10.0 tag) - guarantees the exact .ipk layout
-	if [ -n "${IPKG_BUILD:-}" ]; then cp "$IPKG_BUILD" "$WORK/ipkg-build"; else curl -fsSL -o "$WORK/ipkg-build" "$IPKG_BUILD_URL"; fi
+	if [ -n "${IPKG_BUILD:-}" ]; then cp "$IPKG_BUILD" "$WORK/ipkg-build"; else curl -fsSL -o "$WORK/ipkg-build" "$IPKG_BUILD_URL" && echo "$IPKG_BUILD_SHA256  $WORK/ipkg-build" | sha256sum -c - >/dev/null || { echo "ipkg-build download failed or checksum mismatch" >&2; exit 1; }; fi
 	chmod +x "$WORK/ipkg-build"
 	[ "$(id -u)" = 0 ] || echo "warning: not running as root - files inside the .ipk will not be owned by root" >&2
 	"$WORK/ipkg-build" "$PKGDIR" "$OUT"

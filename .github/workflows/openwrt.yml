@@ -17,7 +17,7 @@ jobs:
     name: OpenWrt .ipk (opkg) and .apk (apk-tools)
     runs-on: ubuntu-24.04
     steps:
-      - uses: actions/checkout@v7
+      - uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1 # v7
       - uses: ./.github/actions/generate
       - name: Version
         id: ver
@@ -33,9 +33,9 @@ jobs:
       - name: .apk (OpenWrt 25.12 and newer), built with Alpine's apk-tools 3
         continue-on-error: true
         run: |
-          docker run --rm -v "$PWD:/w" -w /w -e MWT_URL="https://github.com/${{ github.repository }}" alpine:edge \
+          docker run --rm -v "$PWD:/w" -w /w -e MWT_URL="https://github.com/${{ github.repository }}" alpine:edge@sha256:2dea97a48e36f00d50cb2bb9dda99384da355affd1e2041e85dcf20321d9cc83 \
             sh -c 'apk add --no-cache apk-tools >/dev/null && apk --version && sh openwrt/build.sh apk "$1" out && apk adbdump out/*.apk' sh "${{ steps.ver.outputs.v }}"
-      - uses: actions/upload-artifact@v7
+      - uses: actions/upload-artifact@cf430e030ddbb5b0abf93d22962f4752f3646cd9 # v7
         with:
           retention-days: 3
           name: MonoWordTest-openwrt

@@ -1,15 +1,15 @@
 'use strict';
 const fs = require('fs');
-const VALUE_OPTS = { '--log':'log', '--lang':'lang', '--font':'font', '--open':'open', '--port':'port', '--host':'host', '--interface':'iface' };
+const VALUE_OPTS = { '--log':'log', '--lang':'lang', '--font':'font', '--open':'open', '--port':'port', '--host':'host', '--interface':'iface', '--allow-host':'allowHost' };
 const FLAG_OPTS = { '--help':'help', '-h':'help', '--version':'version', '-V':'version', '--serve':'serve',
   '--noimage':'noimage', '--nosound':'nosound', '--nokeyboard':'nokeyboard', '--nomouse':'nomouse' };
 // address family choice of the web server (only one may be given)
 const IP_MODES = { '-4':'ipv4-only', '--ipv4-only':'ipv4-only', '-6':'ipv6-only', '--ipv6-only':'ipv6-only',
   '--prefer-ipv4':'prefer-ipv4', '--prefer-ipv6':'prefer-ipv6' };
-const REPEATABLE = { '--open':1, '--host':1, '--interface':1 };
+const REPEATABLE = { '--open':1, '--host':1, '--interface':1, '--allow-host':1 };
 function parseArgs(argv) {
   const opts={open:[],log:null,lang:null,font:null,help:false,version:false,noimage:false,nosound:false,nokeyboard:false,nomouse:false,
-    serve:false,port:null,host:[],iface:[],ip:null,unknown:[]};
+    serve:false,port:null,host:[],iface:[],allowHost:[],ip:null,unknown:[]};
   const errors=[]; let rest=false;
   for(let i=0;i<argv.length;i++){
     const a=String(argv[i]);
@@ -39,8 +39,8 @@ function parseArgs(argv) {
     if(!/^\d{1,5}$/.test(opts.port)||Number(opts.port)>65535)errors.push('--port must be a number from 0 to 65535 (0 = any free port)');
     else opts.port=Number(opts.port);
   }
-  if(!opts.serve&&(opts.port!==null||opts.host.length||opts.iface.length||opts.ip))
-    errors.push('--port, --host, --interface, -4, -6, --prefer-ipv4 and --prefer-ipv6 only work together with --serve');
+  if(!opts.serve&&(opts.port!==null||opts.host.length||opts.iface.length||opts.allowHost.length||opts.ip))
+    errors.push('--port, --host, --interface, --allow-host, -4, -6, --prefer-ipv4 and --prefer-ipv6 only work together with --serve');
   return {opts,errors};
 }
 function cleanFontName(name){const s=String(name||'').replace(/["'\\;{}<>\u0000-\u001f]/g,'').trim();return s.length&&s.length<=80?s:'';}
@@ -72,6 +72,9 @@ Web server (HTTP; no window, works without a graphical session):
       --prefer-ipv4     IPv4 must work, IPv6 is added when available; IPv4 addresses are listed first
       --prefer-ipv6     IPv6 must work, IPv4 is added when available; IPv6 addresses are listed first
                         (default: both, whichever is available)
+      --allow-host NAME accept requests for this host name too (repeatable; "*" = any name). By default only
+                        IP addresses, localhost, this computer's name (also NAME.local) and the --host names
+                        are accepted, which stops DNS rebinding. Needed behind a reverse proxy with its own name.
   With --serve, --open/--lang/--font/--noimage/--nosound/--nokeyboard/--nomouse apply to every visitor:
   the dictionaries given with --open are loaded into each visitor's game. kill -HUP <pid> reloads them.
   Stop the server with Ctrl+C (or SIGTERM). Requests are logged with --log FILE.
