@@ -236,7 +236,7 @@ The Claude badge is an unofficial vector approximation; check Anthropic's brand 
 ## Desktop / Android builds (GitHub Actions)
 
 `.github/workflows/build.yml` builds standalone apps (an optional alternative to the browser).
-Run it from the Actions tab ("Run workflow") or push a tag such as `v1.0.0` to also publish all files to a GitHub Release.
+Run it from the Actions tab ("Run workflow") or push a tag such as `v0.0.1` to also publish all files to a GitHub Release.
 Keep `version` in `package.json` equal to the tag (currently `v0.0.1`) and run `python3 tools/build_about.py` after changing it.
 Commit the generated `ads.js` (run `python3 tools/build_ads.py` after changing ads) and `build/icons/` (run `python3 tools/make_icons.py` after changing `build/icon.png`).
 
@@ -315,10 +315,10 @@ It needs `luci-base` (a working LuCI web interface). Installed size is about 720
 
 | Your OpenWrt | Package manager | Install |
 |--------------|-----------------|---------|
-| 24.10 and older | opkg | `opkg install /tmp/luci-app-monowordtest_1.0.0-r1_all.ipk` |
-| 25.12 and newer | apk | `apk add --allow-untrusted /tmp/luci-app-monowordtest-1.0.0-r1.apk` |
+| 24.10 and older | opkg | `opkg install /tmp/luci-app-monowordtest_0.0.1-r1_all.ipk` |
+| 25.12 and newer | apk | `apk add --allow-untrusted /tmp/luci-app-monowordtest-0.0.1-r1.apk` |
 
-Copy the file to the router first, e.g. `scp -O luci-app-monowordtest_1.0.0-r1_all.ipk root@192.168.1.1:/tmp/`
+Copy the file to the router first, e.g. `scp -O luci-app-monowordtest_0.0.1-r1_all.ipk root@192.168.1.1:/tmp/`
 (`-O` is needed when the router has no sftp-server). Then open LuCI -> **Services -> MonoWordTest**
 (press Ctrl+F5 or log in again if the entry is missing). Remove with `opkg remove luci-app-monowordtest`
 or `apk del luci-app-monowordtest`.
