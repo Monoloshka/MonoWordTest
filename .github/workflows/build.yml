@@ -3,7 +3,7 @@ name: Build packages
 # Builds every format at once. Each format also has its own workflow with its own "Run workflow" button
 # (web.yml, windows-*.yml, macos.yml, linux*.yml, openwrt.yml, android.yml, flatpak.yml, ios.yml), so a slow or failing format
 # (for example macOS runners that are busy) can be run again alone.
-# Run manually (Actions tab -> "Build packages" -> Run workflow) or push a tag like v1.0.0
+# Run manually (Actions tab -> "Build packages" -> Run workflow) or push a tag like v0.0.1
 # to build everything and attach it to a GitHub Release. Keep "version" in package.json in sync with the tag.
 # Flatpak and iOS are manual-only (flatpak.yml, ios.yml) and are not part of this run.
 on:
