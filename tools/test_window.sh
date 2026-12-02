@@ -8,8 +8,12 @@ APP=${1:?usage: test_window.sh APP [sandbox|nosandbox|any]}
 WANT=${2:-any}
 T=$(mktemp -d)
 PID=""
-cleanup() { [ -n "$PID" ] && kill "$PID" 2>/dev/null; pkill -f "$(dirname "$(readlink -f "$APP")")/monowordtest.bin" 2>/dev/null || true; rm -rf "$T"; }
+BIN=$(dirname "$(readlink -f "$APP")")/monowordtest.bin
+gone() { i=0; while pgrep -f "$BIN" >/dev/null; do i=$((i + 1)); [ $i -gt 40 ] && pkill -9 -f "$BIN"; [ $i -gt 60 ] && return 1; sleep 0.25; done; }
+cleanup() { [ -n "$PID" ] && kill "$PID" 2>/dev/null; pkill -f "$BIN" 2>/dev/null || true; gone || true; rm -rf "$T"; }
 trap cleanup EXIT
+# an app left over from an earlier run would be mistaken for this one
+pkill -f "$BIN" 2>/dev/null || true; gone || { echo "FAIL - an earlier instance does not stop"; exit 1; }
 xvfb-run -a "$APP" --log "$T/app.log" > "$T/out.txt" 2>&1 &
 PID=$!
 i=0
@@ -20,7 +24,6 @@ while ! grep -q 'first paint' "$T/app.log" 2>/dev/null; do
 	fi
 	sleep 0.5
 done
-BIN=$(dirname "$(readlink -f "$APP")")/monowordtest.bin
 MAIN=$(pgrep -f -o "$BIN" || true)
 [ -n "$MAIN" ] || { echo "FAIL - main process not found"; exit 1; }
 if tr '\0' '\n' < "/proc/$MAIN/cmdline" | grep -qx -- '--no-sandbox'; then GOT=nosandbox; else GOT=sandbox; fi

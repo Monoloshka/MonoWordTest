@@ -242,8 +242,8 @@ Commit the generated `ads.js` (run `python3 tools/build_ads.py` after changing a
 
 | Output | Runs on | Notes |
 |--------|---------|-------|
-| `...-win10-11-{x64,ia32,arm64}-portable.exe` | Windows 10/11, Wine, Proton, PortProton | Single file, no installer (Electron 45) |
-| `...-win7-8-8.1-{x64,ia32}-portable.exe` | Windows 7/8/8.1, Wine, Proton, PortProton | Single file, no installer (Electron 22) |
+| `...-win10-11-{x64,arm64}-portable.exe` | Windows 10/11, Wine, Proton, PortProton | Single file, no installer (Electron 45) |
+| `...-win7-8-8.1-{x64,ia32}-portable.exe` | Windows 7/8/8.1, also 32-bit Windows 10, Wine, Proton, PortProton | Single file, no installer (Electron 22) |
 | `...-win-x64.msi` | Windows 10/11 | Installer package |
 | `...-winxp-vista-ia32.zip` | Windows XP/Vista | NW.js 0.14.7, experimental, a folder (not one file) |
 | `...-mac-*.zip` (contains the `.app`), `.dmg`, `.pkg` | macOS, Intel + Apple Silicon | Unsigned: first launch needs right-click -> Open |
