@@ -15,7 +15,7 @@ APPID = 'io.github.Monoloshka.MonoWordTest'
 URL = 'https://github.com/Monoloshka/MonoWordTest'
 DESC = 'Guess the translation of words (vocabulary quiz with your own dictionaries)'
 # SheetJS is Apache-2.0; the built-in word list and the ad banners are not free (see LICENSE)
-LICENSES = ['Unlicense', 'Apache-2.0', 'LicenseRef-MonoWordTest-third-party']
+LICENSES = ['CC0-1.0', 'Apache-2.0', 'LicenseRef-MonoWordTest-third-party']
 DEPENDS = ['alsa-lib', 'at-spi2-core', 'gtk3', 'hicolor-icon-theme', 'libcups', 'libdrm', 'libxkbcommon', 'mesa', 'nss']
 OPTIONS = ['!strip', '!debug']
 

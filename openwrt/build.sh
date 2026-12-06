@@ -54,7 +54,7 @@ Version: $VER-r$REL
 Depends: luci-base
 Source: $URL
 SourceName: $PKG
-License: Unlicense
+License: CC0-1.0
 Section: luci
 Maintainer: $MAINT
 Architecture: all
@@ -78,7 +78,7 @@ apk)
 		--info "version:$VER-r$REL" \
 		--info "description:$DESC" \
 		--info "arch:noarch" \
-		--info "license:Unlicense" \
+		--info "license:CC0-1.0" \
 		--info "origin:$PKG" \
 		--info "url:$URL" \
 		--info "maintainer:$MAINT" \

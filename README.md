@@ -204,8 +204,9 @@ After editing the txt run `python3 tools/build_dictionary.py` (CI regenerates it
 
 ## License
 
-Not a licensed program, no copyright claimed: use the app and its code any way you like (public-domain / Unlicense text in `LICENSE`,
-with notes about third-party parts such as SheetJS in `vendor/`).
+**CC0 1.0 Universal** (public domain dedication, SPDX `CC0-1.0`): use, copy, change and distribute the app and its code
+any way you like. The full text is in `LICENSE`, followed by the parts with their own terms (SheetJS in `vendor/` is Apache-2.0;
+the ad banners, the Claude/ChatGPT/GitHub logos and the built-in word list are not covered).
 
 ## Robustness
 
@@ -292,7 +293,7 @@ Screenshots: `packaging/linux/screenshots/` (1280x720). On a new release add a `
 Check it with `appstreamcli validate --no-net packaging/linux/io.github.Monoloshka.MonoWordTest.metainfo.xml`.
 
 The metainfo declares the start-screen ads (OARS `money-advertising: moderate`) and the licence honestly as
-`Unlicense AND Apache-2.0 AND LicenseRef-proprietary` (the built-in word list of unknown origin and the ad banners are not free),
+`CC0-1.0 AND Apache-2.0 AND LicenseRef-proprietary` (the built-in word list of unknown origin and the ad banners are not free),
 so stores show the app as partly proprietary.
 
 | Store | What is prepared | What you do |

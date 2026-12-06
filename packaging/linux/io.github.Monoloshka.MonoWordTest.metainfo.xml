@@ -3,8 +3,8 @@
 <component type="desktop-application">
   <id>io.github.Monoloshka.MonoWordTest</id>
   <metadata_license>CC0-1.0</metadata_license>
-  <!-- Code: Unlicense; SheetJS: Apache-2.0; the built-in word list (unknown origin) and the ad banners are not free. -->
-  <project_license>Unlicense AND Apache-2.0 AND LicenseRef-proprietary=https://github.com/Monoloshka/MonoWordTest/blob/main/LICENSE</project_license>
+  <!-- Code: CC0-1.0; SheetJS: Apache-2.0; the built-in word list (unknown origin) and the ad banners are not free. -->
+  <project_license>CC0-1.0 AND Apache-2.0 AND LicenseRef-proprietary=https://github.com/Monoloshka/MonoWordTest/blob/main/LICENSE</project_license>
 
   <name>MonoWordTest</name>
   <summary>Guess the translation of words</summary>
